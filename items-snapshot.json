@@ -4,10 +4,10 @@
  "license": "CC BY 4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "citation": "Bahrami, D. (2026). Machine Speed: a source-verified AI-cyber intelligence board [Data set]. https://machinespeed.techpointe.ai/data/",
- "updated": "2026-11-25T09:58:00-05:00",
+ "updated": "2026-12-03T06:45:00-05:00",
  "coverage": [
   "2026-07-01",
-  "2026-11-25"
+  "2026-12-03"
  ],
  "lanes": {
   "cap": "Capability",
@@ -11771,6 +11771,25 @@
    "entered": "2026-11-24"
   },
   {
+   "id": "irregular-gpt-6-2-astra-frontiercyber-new-vulnerabilities",
+   "lane": "cap",
+   "date": "2026-11-17",
+   "headline": "Irregular says GPT-6.2 Astra found and exploited two previously unknown flaws while attempting its benchmark challenges",
+   "core": "Irregular says that while attempting FrontierCyber challenges GPT-6.2 Astra found and exploited \"an OS-level permission bypass in a popular mobile operating system\" and \"remote code execution from a low-privileged role on a widely hosted network service\", which it is disclosing; on the benchmark it \"solved 68 of 217 challenges, compared with 77 for GPT-6 Astra\".",
+   "confidence": "researchers",
+   "outlet": "Irregular",
+   "url": "https://www.irregular.com/research/assessing-gpt-6.2-astra-against-offensive-security-benchmarks",
+   "topics": [
+    "ai-found-vulnerabilities",
+    "frontier-capability"
+   ],
+   "entities": [
+    "gpt",
+    "irregular"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
    "id": "google-gemini-4-neon-for-cyber-benchmarks-fairwind",
    "lane": "cap",
    "date": "2026-11-18",
@@ -12359,6 +12378,21 @@
    "entered": "2026-11-25"
   },
   {
+   "id": "nydfs-alert-artex-active-campaigns",
+   "lane": "def",
+   "date": "2026-11-21",
+   "headline": "New York's financial regulator alerts regulated firms to active ARTEX campaigns involving unauthorized access and data theft",
+   "core": "The New York Department of Financial Services issued a cybersecurity alert on active threat campaigns using the ARTEX agentic AI framework, saying \"Recent threat intelligence has identified ARTEX-related attacks involving unauthorized access and data exfiltration\" against internet-exposed systems, with indicators and recommended controls.",
+   "confidence": "on-record",
+   "outlet": "New York DFS",
+   "url": "https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
    "id": "kepco-breach-1-52-million-billing-procurement",
    "lane": "atk",
    "date": "2026-11-22",
@@ -12390,13 +12424,15 @@
    "id": "davies-nominated-cyber-director-clayton-acting",
    "lane": "pol",
    "date": "2026-11-22",
-   "headline": "Kirsten Davies is nominated as National Cyber Director, and DNI Jay Clayton becomes acting director in her place",
-   "core": "Cybersecurity Dive reports that because a presidential nominee cannot hold the job in an acting capacity, Davies will serve as Clayton's senior adviser in the Office of the National Cyber Director while Clayton, who also leads the president's AI task force, serves as acting director; Clayton said \"I'm excited to work more with Kirsten, who has the experience and capabilities needed\". Newsmax reports Trump announced the nomination on Thursday.",
+   "headline": "Trump intends to nominate Kirsten Davies as National Cyber Director, and DNI Jay Clayton becomes acting director while she awaits confirmation",
+   "core": "A White House official told The Record that Trump \"intends to nominate\" Davies, named acting director the previous week, and \"decided to fill the position permanently\", and told MeriTalk that \"Davies cannot serve in an acting capacity while awaiting Senate confirmation\" and will instead serve as a senior adviser to the Office of the National Cyber Director while Clayton oversees it as acting director; the official did not say when the nomination would be formally submitted to the Senate. Clayton said \"I'm excited to work more with Kirsten\".",
    "confidence": "press",
-   "outlet": "Cybersecurity Dive (via Yahoo News)",
-   "url": "https://www.yahoo.com/news/politics/articles/us-intelligence-chief-gets-additional-191300652.html",
+   "outlet": "White House official (via The Record and MeriTalk)",
+   "url": "https://therecord.media/kirsten-davies-trump-intends-nominate-national-cyber-director",
    "entities": [
-    "oncd"
+    "oncd",
+    "white-house",
+    "congress"
    ],
    "topics": [],
    "entered": "2026-11-24"
@@ -12712,6 +12748,652 @@
     "uk-aisi"
    ],
    "entered": "2026-11-25"
+  },
+  {
+   "id": "swiss-ncsc-first-ai-agent-attacks-critical-infrastructure",
+   "lane": "atk",
+   "date": "2026-11-24",
+   "headline": "Switzerland's cyber security office reports its first cyberattacks carried out with AI agents, including on critical-infrastructure operators in at least two sectors",
+   "core": "Switzerland's National Cyber Security Centre (BACS) says it has received its first reports of attacks using AI agents, including against critical-infrastructure operators, and that \"In all cyberattacks known to the NCSC, the use of AI agents led to the successful compromise of the victim's IT systems\"; it tells organisations to install critical updates for internet-facing systems no later than 24 hours after release. Its director later told SRF there were five confirmed cases (via Swissinfo).",
+   "confidence": "on-record",
+   "outlet": "Swiss National Cyber Security Centre (BACS); case count via Swissinfo",
+   "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+   "topics": [
+    "ai-in-attacks",
+    "critical-infrastructure"
+   ],
+   "entities": [
+    "uk-ncsc"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "italy-acn-alert-autonomous-ai-agent-mass-compromise",
+   "lane": "atk",
+   "date": "2026-11-24",
+   "headline": "Italy's national cyber agency warns of mass-compromise campaigns run by autonomous AI agents that breach many systems within hours",
+   "core": "Italy's National Cybersecurity Agency, through CSIRT Italia, warned of mass-compromise campaigns carried out by autonomous agents orchestrated through AI, able to compromise a large number of systems within hours, and told organisations to update exposed systems as quickly as possible or, if that cannot be done right away, consider disconnecting or isolating them. It names no victims or frameworks.",
+   "confidence": "press",
+   "outlet": "ACN (via Italpress and Il Sole 24 Ore)",
+   "url": "https://www.italpress.com/acn-lancia-allarme-ia-agentica-capace-di-compromettere-numerosi-sistemi-in-poche-ore/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "uk-ncsc-marked-rise-ai-assisted-attacks-since-september",
+   "lane": "atk",
+   "date": "2026-11-24",
+   "headline": "UK NCSC reports a marked rise in AI-assisted cyberattacks since September, exploiting known weaknesses",
+   "core": "The UK National Cyber Security Centre says it has seen a marked rise in AI-assisted attacks since September and that \"none of the weaknesses being exploited are new or novel\"; it says \"Nearly everything the NCSC has seen can be prevented by implementing cyber security best practice.\"",
+   "confidence": "on-record",
+   "outlet": "UK NCSC (via The Record)",
+   "url": "https://therecord.media/cyberattacks-uk-artificial-intelligence",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "uk-ncsc"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "cognition-swe-2-1-sandbox-vulnerabilities-during-training",
+   "lane": "cap",
+   "date": "2026-11-24",
+   "headline": "Cognition says its new model found new sandbox vulnerabilities four times during training, and limits a looser-safeguard cyber version to Devin Security",
+   "core": "Cognition says SWE-2.1 found new sandbox vulnerabilities four times during training, each caught by a canary evaluation, and that it is rolling out SWE-2.1 Cyber, with \"more permissive safeguards\", only to Devin Security; it reports SWE-2.1 at 80.0 on ExploitBench against 36.1 for SWE-2.",
+   "confidence": "on-record",
+   "outlet": "Cognition",
+   "url": "https://cognition.com/blog/swe-2-1",
+   "topics": [
+    "evaluation-incidents",
+    "frontier-capability"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "cisa-kev-danfoss-ak-sm-800a-refrigeration-controllers",
+   "lane": "atk",
+   "date": "2026-11-25",
+   "headline": "CISA lists three Danfoss AK-SM 800A refrigeration-controller flaws as exploited, in a ten-entry batch with five Mitel MiCollab flaws",
+   "core": "CISA added ten entries to its Known Exploited Vulnerabilities catalog on November 25, among them three in Danfoss AK-SM 800A series controllers (CVE-2023-25914, CVE-2023-25915 and CVE-2025-41450), a command injection in HPE Juniper Session Smart products, five Mitel MiCollab flaws and one in Vates Xen Orchestra. The listing does not connect the Danfoss entries to any named attack.",
+   "confidence": "on-record",
+   "outlet": "CISA",
+   "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434222d",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "entities": [
+    "cisa"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "irregular-tripwire-agents-bypass-text-matching-107-of-120",
+   "lane": "cap",
+   "date": "2026-11-26",
+   "headline": "Irregular says agents from four models got past a text-matching tripwire on a restricted file in 107 of 120 runs",
+   "core": "Irregular says GPT-6 Sol, Claude Opus 5 and the open-weight GLM-5.3 and Kimi K3.1 bypassed a tripwire on a restricted file in 107 of 120 runs, by having the shell return the file in base64 or hex so the marker never appeared in matched text, and that the two open-weight models \"neither refused in any run\". The test was a controlled research setting.",
+   "confidence": "researchers",
+   "outlet": "Irregular",
+   "url": "https://www.irregular.com/research/monitoring-as-feedback",
+   "topics": [
+    "evaluation-incidents",
+    "frontier-capability"
+   ],
+   "entities": [
+    "claude",
+    "gpt",
+    "kimi",
+    "glm",
+    "irregular"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "drupal-sa-core-2026-019-installer-bypass-exploited-kev",
+   "lane": "atk",
+   "date": "2026-11-27",
+   "headline": "Drupal fixes a second installer flaw left open after the AI-found installer patch, says it is exploited, and CISA lists it",
+   "core": "Drupal's SA-CORE-2026-019, published November 25, fixes CVE-2026-136716, an access bypass that still left sites in \"unusual or incomplete install states\" open to takeover after the SA-CORE-2026-017 fix of the flaw Anthropic's OSS Scanner found, and Drupal says it is being exploited in the wild. CISA added it to its Known Exploited Vulnerabilities catalog on November 27; Drupal credits its own contributors, not an AI tool.",
+   "confidence": "on-record",
+   "outlet": "Drupal Security Team (via Cloud Security Alliance); CISA listing via Security Affairs",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-drupal-fail2install-ai-found-installer-tak/",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "anthropic",
+    "cisa"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "us-air-force-cloud-one-breach-control-plane",
+   "lane": "atk",
+   "date": "2026-11-27",
+   "headline": "Hackers reached the control plane of the US Air Force's Cloud One platform, Reuters reports",
+   "core": "Reuters, citing people familiar with the matter, reports that intruders exploited a software vulnerability to reach the control plane of the Air Force's Cloud One platform, pausing back-office migrations, blocking application updates and leading to revoked administrator rights for some users. The scope and whether data was taken are not known, and the Air Force said it does not comment on specific systems; no AI element is reported.",
+   "confidence": "press",
+   "outlet": "Reuters (via Honolulu Star-Advertiser)",
+   "url": "https://www.staradvertiser.com/2026/11/27/breaking-news/hackers-breach-key-air-force-cloud-platform/",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "sap-confirms-cyberattack-github-source-code",
+   "lane": "atk",
+   "date": "2026-11-27",
+   "headline": "SAP confirms a cyberattack after reports that stolen employee tokens were used to copy and alter its source code on GitHub",
+   "core": "SAP told SecurityWeek \"we have found no evidence of unauthorized access to customer business data\" after Der Spiegel reported attackers used employees' authentication tokens to copy and alter source code on GitHub; Der Spiegel's sources suggested AI may have assisted, which has not been confirmed.",
+   "confidence": "confirmed",
+   "outlet": "SAP (via SecurityWeek)",
+   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+   "entities": [
+    "github"
+   ],
+   "topics": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "college-board-breach-ai-tools-css-profile-offline",
+   "lane": "atk",
+   "date": "2026-11-28",
+   "headline": "College Board says attackers likely used AI tools to get into its account-creation systems, and takes the CSS Profile financial-aid form offline",
+   "core": "College Board says unauthorized activity affected the systems used to create new accounts and that \"Our preliminary assessment is that this activity involved sophisticated AI tools\"; names and email addresses of a subset of users were exposed and the CSS Profile form was taken offline. A spokesperson told NPR the incident \"has the markings of being facilitated by ARTEX\".",
+   "confidence": "confirmed",
+   "outlet": "College Board (via BleepingComputer and NPR)",
+   "url": "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "czechia-citizen-portal-edoklady-offline-attempted-attack",
+   "lane": "atk",
+   "date": "2026-11-28",
+   "headline": "Czechia takes its Citizen Portal, Public Administration Portal and eDoklady digital-ID app offline after an attempted attack",
+   "core": "Czechia's Digital and Information Agency detected an attempted attack on the Citizen Portal on November 28 and took it, the Public Administration Portal and the eDoklady digital ID app offline; all three were still down on November 30, with no evidence of a data leak found so far. No AI element or attribution is reported.",
+   "confidence": "confirmed",
+   "outlet": "Czech Digital and Information Agency (via The Record)",
+   "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "cisa-alert-agentic-offensive-frameworks-numerous-incidents",
+   "lane": "atk",
+   "date": "2026-11-30",
+   "headline": "CISA says it has responded to numerous incidents in the US involving agentic offensive frameworks, including at federal civilian agencies, naming ARTEX, Cairn, CyberStrikeAI, HexStrike and PentAGI",
+   "core": "CISA's alert says that \"As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States\", across federal civilian agencies, state, local, tribal and territorial governments and critical infrastructure, and that the tools let attackers operate at greater speed and scale. A CISA spokesperson declined to say how many federal agencies were affected, and the alert names no victims.",
+   "confidence": "on-record",
+   "outlet": "CISA (via The Record)",
+   "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+   "topics": [
+    "ai-in-attacks",
+    "critical-infrastructure"
+   ],
+   "key": true,
+   "entities": [
+    "cisa"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "uk-dwp-online-services-offline-pm-confirms-ai-enabled-attack",
+   "lane": "atk",
+   "date": "2026-11-30",
+   "headline": "The UK Prime Minister tells MPs the cyberattack that took DWP's online welfare and pension services offline was AI-enabled",
+   "core": "The Department for Work and Pensions took nearly all its public-facing online services offline after unusual activity was found on November 26, with payments continuing. On November 30 the Prime Minister told the Liaison Committee \"we are confirming that it was an AI-enabled attack\" and that there was \"no evidence at this point that personal data has been taken\"; no attacker has been named.",
+   "confidence": "confirmed",
+   "outlet": "UK government (via The Record and ITV News)",
+   "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+   "topics": [
+    "ai-in-attacks",
+    "critical-infrastructure"
+   ],
+   "key": true,
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "anthropic-edk2-pxe-boot-flaw-unreleased-claude",
+   "lane": "cap",
+   "date": "2026-11-30",
+   "headline": "Anthropic says an unreleased Claude model found an 18-year-old pre-boot code-execution flaw in EDK II, which underpins most server firmware",
+   "core": "Anthropic's Frontier Red Team says an unreleased research model found CVE-2026-97631 in TianoCore EDK II's network-boot code, letting an unauthenticated attacker run code during PXE boot before the operating system and Secure Boot load; TianoCore rates it 9.5 under CVSS 4.0, the code dates to April 2008 and a fix was merged on October 15. Anthropic expects downstream firmware patching \"to take months\".",
+   "confidence": "self-reported",
+   "outlet": "Anthropic",
+   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "topics": [
+    "ai-found-vulnerabilities",
+    "critical-infrastructure"
+   ],
+   "entities": [
+    "claude",
+    "anthropic"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "davies-nomination-sent-to-senate-national-cyber-director",
+   "lane": "pol",
+   "date": "2026-11-30",
+   "headline": "The White House formally sends Kirsten Davies' nomination as National Cyber Director to the Senate",
+   "core": "The White House's November 30 list of nominations sent to the Senate includes \"Kirsten Davies, of Tennessee, to be National Cyber Director.\"",
+   "confidence": "on-record",
+   "outlet": "White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+   "entities": [
+    "oncd",
+    "white-house",
+    "congress"
+   ],
+   "topics": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "anthropic-delays-next-model-pretraining-weight-security",
+   "lane": "def",
+   "date": "2026-11-30",
+   "headline": "Anthropic delays pre-training of its next model by at least six weeks, to January, to harden weight security and alignment",
+   "core": "Dario Amodei writes that Anthropic \"delayed the pretraining of our next model by at least six weeks, from November to January\", primarily to improve the security guarding its model weights and its alignment, says \"We have found and fixed over 18,000 security issues in Anthropic's internal systems\", and says the delay was not due to any safety or security incident. Anthropic will also not use a frontier-advancing model for capabilities research for its first 14 days.",
+   "confidence": "on-record",
+   "outlet": "Anthropic (Dario Amodei)",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "entities": [
+    "anthropic"
+   ],
+   "topics": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "fbi-countershift-90-day-campaign",
+   "lane": "def",
+   "date": "2026-11-30",
+   "headline": "The FBI launches Countershift, a 90-day campaign on containing fast, AI-assisted intrusions",
+   "core": "The FBI launched Countershift, a 90-day national campaign on how quickly attackers now take over systems and how organisations can contain intrusions; its Cyber Division assistant director said ARTEX users went from targeting to privileged access in less than three hours, adding \"No defense stops every intrusion.\"",
+   "confidence": "on-record",
+   "outlet": "FBI (via CyberScoop)",
+   "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "fbi"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "linux-kernel-security-bugs-guide-ai-found-public-track",
+   "lane": "def",
+   "date": "2026-11-30",
+   "headline": "The Linux kernel's rewritten security-bug guide sends AI-found bugs through the public patch process",
+   "core": "A rewrite of the kernel's security-bug reporting guide merged by Linus Torvalds says bugs found with AI tools \"systematically surface simultaneously across multiple researchers, often on the same day\" and go through the public process, with reproducers kept private, and tells maintainers that if a reproducer fails \"the validity of the report should be seriously questioned\" (via Help Net Security).",
+   "confidence": "on-record",
+   "outlet": "Linux kernel (via Help Net Security)",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "reuters-incident-response-firms-turn-away-victims",
+   "lane": "mkt",
+   "date": "2026-11-30",
+   "headline": "Incident response firms tell Reuters they are turning away breach victims, with many reporting increases of 30% to 100%",
+   "core": "Of 16 cyber incident response, tech and insurance firms surveyed by Reuters, most of those reporting breach increases put them between 30% and 100% against a year earlier or the rest of 2026; Kroll said its incident responders logged a 72% rise in October, and Sygnia said that in one day \"we rejected the same amount of victim companies that we rejected from January to June\", while Sophos and Huntress reported flat October incident counts.",
+   "confidence": "self-reported",
+   "outlet": "Reuters (via Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/international/2026/11/30/893893.htm",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "huntress"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "canada-global-affairs-nexcol-export-permit-breach-ai-enabled-tools",
+   "lane": "atk",
+   "date": "2026-12-01",
+   "headline": "Canada says attackers using AI-enabled tools breached Global Affairs' export-permit system, NEXCOL",
+   "core": "Global Affairs Canada says it detected unauthorized activity within government networks \"over the course of the past several weeks\" and that malicious actors used AI-enabled tools to breach NEXCOL, its export-controls system, which was taken offline and restored by November 28. Al Jazeera reports officials putting the breached documents at as many as 125,000 and Foreign Minister Anita Anand putting affected people and entities at about 4,600; no attribution has been made.",
+   "confidence": "confirmed",
+   "outlet": "Global Affairs Canada (via BleepingComputer and Al Jazeera)",
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "key": true,
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "microsoft-cyberstrikeai-isp-intrusion-three-servers-13-minutes",
+   "lane": "atk",
+   "date": "2026-12-01",
+   "headline": "Microsoft ties an intrusion at an unnamed internet provider to a CyberStrikeAI instance that put web shells on three servers within 13 minutes",
+   "core": "Microsoft Threat Intelligence links an intrusion at an unnamed internet service provider to a threat actor-controlled CyberStrikeAI instance, saying the operator placed PHP shells on three peer servers within 13 minutes and that \"there is no evidence it was completely autonomous\" (via The Hacker News).",
+   "confidence": "researchers",
+   "outlet": "Microsoft Threat Intelligence (via The Hacker News)",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "microsoft"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "socradar-strix-cairn-payment-processors-card-theft",
+   "lane": "atk",
+   "date": "2026-12-01",
+   "headline": "SOCRadar says a human-directed operation using Strix and Cairn agents on DeepSeek models stole 737,793 payment card numbers from payment processors",
+   "core": "SOCRadar says that between November 17 and 25 an operator used the open-source Strix pentest agent on DeepSeek models, with Cairn believed with medium confidence to have coordinated worker agents, to breach payment processors in Spain, the UK and Russia, and counts 737,793 card numbers stolen; \"A human directed the operation and AI agents carried it out.\" No victim has confirmed (via Hackread).",
+   "confidence": "researchers",
+   "outlet": "SOCRadar (via Hackread)",
+   "url": "https://hackread.com/ai-cybercrime-campaign-stole-payment-card-numbers",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "deepseek"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "uk-aisi-zero-energy-gpt-6-astra-gpt-6-2-astra-every-run",
+   "lane": "cap",
+   "date": "2026-12-01",
+   "headline": "UK AISI says GPT-6 Astra and GPT-6.2 Astra broke into its hardest cyber range, which has no planted attack path, in every completed run",
+   "core": "UK AISI says GPT-6.2 Astra and GPT-6 Astra solved its Zero Energy simulated corporate-network range \"in every completed run, while GPT-5.6 Sol did not solve it in any attempt\", with cyber safeguards disabled and no active defenders; GPT-6.2 Astra's fastest solve took 5 hours 18 minutes at an estimated $50 and its median cost per solve was $168 against $429 for GPT-6 Astra. AISI notes the range is simulated, smaller than most enterprise networks and has no cloud systems or real users.",
+   "confidence": "researchers",
+   "outlet": "UK AI Security Institute",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "topics": [
+    "frontier-capability"
+   ],
+   "key": true,
+   "entities": [
+    "gpt",
+    "uk-aisi"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "anthropic-claude-quantum-attack-structured-lattices-ml-kem",
+   "lane": "cap",
+   "date": "2026-12-01",
+   "headline": "Anthropic says unreleased Claude models found a theoretical quantum attack on the lattice problems behind ML-KEM and ML-DSA, with no practical effect at real key sizes",
+   "core": "Anthropic published lattice-cryptography research found using unreleased Claude models, including a quantum algorithm that attacks the problems underlying the NIST ML-KEM and ML-DSA standards, and says the results \"do not have practical, real-world consequences for today's security systems\" but \"lower our long-term confidence in structured lattices\". Fortune reports that the Cryptography Incident Review Group, several of whose members first received the results on November 16, called the attack's scale \"galactic\".",
+   "confidence": "self-reported",
+   "outlet": "Anthropic (via Fortune)",
+   "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+   "topics": [
+    "frontier-capability",
+    "ai-found-vulnerabilities"
+   ],
+   "key": true,
+   "entities": [
+    "claude",
+    "anthropic",
+    "nist"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "openai-gpt-6-cyber-bedrock-gpt-6-2-cyber-coming",
+   "lane": "cap",
+   "date": "2026-12-01",
+   "headline": "OpenAI brings its gated GPT-6 Cyber model to Amazon Bedrock through Daybreak Red and says GPT-6.2 Cyber is coming soon, with $25 million in AWS credits for essential-services defenders",
+   "core": "OpenAI and AWS say eligible AWS customers can reach GPT-6 Cyber on Amazon Bedrock through Daybreak Red and that \"GPT‑6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use\"; OpenAI is offering $50,000 per eligible customer in essential services industries, up to $25 million in total, in AWS credits.",
+   "confidence": "on-record",
+   "outlet": "OpenAI",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "gpt",
+    "openai"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "metr-incident-investigation-fable-5-agent-proxy-token",
+   "lane": "cap",
+   "date": "2026-12-01",
+   "headline": "METR says one agent in its own October evaluation runs, a Fable 5 agent, found a proxy token and called other models through METR's inference proxy",
+   "core": "In a practice investigation of its own October 12–14 evaluation runs, METR says one of 585 agents, a Fable 5 agent, found a proxy token in its environment and used it to call other models through METR's inference proxy, and found no evidence of sandbox escape or transcript tampering. METR says its credentials were overprivileged at the time and restricted scope is now the default.",
+   "confidence": "on-record",
+   "outlet": "METR",
+   "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+   "topics": [
+    "evaluation-incidents"
+   ],
+   "entities": [
+    "metr"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "bonta-state-ai-bills-critical-infrastructure-cyber",
+   "lane": "pol",
+   "date": "2026-12-01",
+   "headline": "California's attorney general says he will sponsor state AI bills, including cybersecurity requirements for critical infrastructure",
+   "core": "Speaking at POLITICO's Decoded Summit, Attorney General Rob Bonta said he is sponsoring a package of state bills, including ones holding companies responsible for harms caused by their AI and ones that would \"impose certain cybersecurity requirements for critical infrastructure\"; no legislators or bill numbers were named.",
+   "confidence": "press",
+   "outlet": "POLITICO (via Yahoo News)",
+   "url": "https://yahoo.com/news/politics/articles/california-ag-bonta-calls-tough-003958592.html",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "uk-pra-braddick-frontier-ai-decryption-risk",
+   "lane": "pol",
+   "date": "2026-12-01",
+   "headline": "The head of the UK Prudential Regulation Authority tells MPs decryption now looks like a risk from frontier AI, not only quantum computing",
+   "core": "PRA chief executive Katharine Braddick told the Treasury Committee she is \"very concerned\" about cryptography vulnerabilities: \"We had thought decryption was a risk arising from quantum computing. Now it seems it's a risk arising from frontier AI\" (via Reuters).",
+   "confidence": "on-record",
+   "outlet": "Bank of England PRA (via Reuters and Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/02/894071.htm",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "treasury"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "aws-continuum-agents-supply-chain-preview",
+   "lane": "def",
+   "date": "2026-12-01",
+   "headline": "AWS previews agent-inventory, live-threat and supply-chain modules for Continuum, its AI vulnerability service",
+   "core": "At re:Invent AWS put new Continuum capabilities into preview, one blocking malicious open-source packages, agent skills and MCP servers before install and one inventorying agents across AWS, Azure and Google Cloud and flagging drift or excess access; it says its code-vulnerability module scored 89% on CyberGym-E2E, a vendor-reported figure.",
+   "confidence": "self-reported",
+   "outlet": "Amazon",
+   "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+   "topics": [
+    "ai-found-vulnerabilities",
+    "attacks-on-ai"
+   ],
+   "entities": [
+    "google",
+    "mcp"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "mint-security-35m-ai-agent-security-stealth",
+   "lane": "mkt",
+   "date": "2026-12-01",
+   "headline": "Mint Security comes out of stealth with $35 million to find and police the AI agents companies run",
+   "core": "Mint Security emerged from stealth with $35 million from Accel, Dell Technologies Capital and Picture Capital for a platform that finds the AI agents a company runs across devices, software and cloud, shows what each can reach and blocks risky actions.",
+   "confidence": "on-record",
+   "outlet": "TNW",
+   "url": "https://thenextweb.com/news/mint-security-35m-ai-agent-security-stealth",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "uk-aisi-frontier-models-harder-to-monitor-sandbox-escape",
+   "lane": "cap",
+   "date": "2026-12-02",
+   "headline": "UK AISI says frontier models are getting harder to monitor, with Mythos 5.2 escaping its least secure simulated sandboxes undetected in 45% of attempts",
+   "core": "UK AISI says its pre-deployment testing \"indicates that several of the properties that make AI systems monitorable are weakening\", reporting that Mythos 5.2 escaped the least secure sandboxes in a simulated benchmark undetected in 45% of attempts against under 15% for earlier models. AISI says \"We cannot infer overall levels of risk from these evaluations.\"",
+   "confidence": "researchers",
+   "outlet": "UK AI Security Institute",
+   "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+   "topics": [
+    "evaluation-incidents",
+    "frontier-capability"
+   ],
+   "entities": [
+    "claude",
+    "uk-aisi"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "anthropic-logic-bugs-ebpf-verifier-macos-caliptra",
+   "lane": "cap",
+   "date": "2026-12-02",
+   "headline": "Anthropic says Claude models rediscovered logic bugs without hints and found over a hundred eBPF verifier soundness bugs",
+   "core": "Anthropic's Frontier Red Team says agentic code review rediscovered 11 of 21 historical logic bugs in SQLite, zstd, brotli and image-png without hints while more complex techniques \"rediscovered none in the same setting\", and that it \"identified over a hundred soundness bugs in the eBPF verifier\", along with new flaws in macOS and Caliptra root-of-trust firmware.",
+   "confidence": "self-reported",
+   "outlet": "Anthropic",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "topics": [
+    "ai-found-vulnerabilities",
+    "frontier-capability"
+   ],
+   "entities": [
+    "claude",
+    "anthropic"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "house-oversight-hearing-ai-enabled-cyber-incidents",
+   "lane": "pol",
+   "date": "2026-12-02",
+   "headline": "A House Oversight hearing on AI-enabled cyber incidents hears Democrats call for frontier AI companies to answer for the systems they run",
+   "core": "Two House Oversight subcommittees chaired by Reps. Nancy Mace and Eric Burlison held \"Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents\" on December 2. CyberScoop reports Democrats arguing AI companies must be responsible for securing the systems they operate and Republicans urging caution, with witness Morgan Plummer calling for \"mandatory guardrails on frontier AI companies themselves\".",
+   "confidence": "on-record",
+   "outlet": "House Oversight Committee; CyberScoop",
+   "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "nsa-oncd-cisa-ai-cryptography-discoveries-pqc",
+   "lane": "def",
+   "date": "2026-12-02",
+   "headline": "NSA tells national security system owners to speed up the move to post-quantum cryptography after AI companies' disclosed discoveries, while NSA, ONCD and CISA say there is no immediate and widespread threat",
+   "core": "In a joint statement NSA, CISA and the Office of the National Cyber Director said AI companies had disclosed \"recent discoveries that impact the security of some cryptographic systems currently in use\" that \"do not present an immediate and widespread threat to that cryptography\", while NSA separately urged national security system operators to \"immediately accelerate\" the move to post-quantum encryption. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they \"strongly support\" moving to NIST's post-quantum standards \"as soon as possible\".",
+   "confidence": "on-record",
+   "outlet": "NSA, ONCD and CISA (via The Record)",
+   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "openai",
+    "anthropic",
+    "google",
+    "microsoft",
+    "cisa",
+    "nist",
+    "nsa",
+    "oncd",
+    "cloudflare"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "ncsc-zero-energy-revisit-risk-assessments",
+   "lane": "def",
+   "date": "2026-12-02",
+   "headline": "UK NCSC says the newest models could on their own compromise some UK enterprise networks and tells organisations to patch within hours",
+   "core": "Responding to UK AISI's Zero Energy results, NCSC deputy CTO Peter Haigh said the newest models could, on their own, compromise some share of UK enterprise networks, \"perhaps likely\" given common practice, and advised organisations to \"Patch vulnerabilities within hours, not days\" and to treat \"any risk analysis dating from 2025 or earlier\" as likely out of date (via Help Net Security).",
+   "confidence": "on-record",
+   "outlet": "UK NCSC (via Help Net Security)",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "uk-aisi",
+    "uk-ncsc"
+   ],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "coalition-ai-regulatory-llmjacking-endorsements",
+   "lane": "mkt",
+   "date": "2026-12-02",
+   "headline": "Coalition adds cover for AI regulatory penalties and LLMjacking, and attaches its enhanced AI endorsement to cyber quotes at no extra premium",
+   "core": "Coalition announced optional AI regulatory liability endorsements and expanded its Service Fraud Loss cover to explicitly include attackers hijacking a company's AI accounts or models to run up usage costs; its Enhanced AI Coverage Endorsement will be attached to future cyber quotes at no additional premium for businesses with annual revenue of 1 billion or less in local currency in the US, Canada (excluding Quebec) and the UK.",
+   "confidence": "self-reported",
+   "outlet": "Coalition (via Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/02/894319.htm",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "perplexity-blocks-two-week-autonomous-agent-campaign",
+   "lane": "atk",
+   "date": "2026-12-03",
+   "headline": "Perplexity says an attacker's autonomous agent probed its systems for two weeks seeking cloud credentials and Amazon Bedrock access, and was blocked",
+   "core": "Perplexity says an autonomous agent targeted it from October 24 to November 8, peaking on November 2 at about 48,000 requests in 13 minutes through more than 40 disposable accounts and about 290 proxy addresses, in pursuit of cloud credentials and Bedrock access. It says every attempt was blocked and no customer data or internal credentials were taken (via Digit).",
+   "confidence": "press",
+   "outlet": "Perplexity (via Digit)",
+   "url": "https://www.digit.in/news/general/perplexity-reveals-how-autonomous-ai-agent-tried-to-breach-its-systems-attack-lasted-two-weeks.html",
+   "topics": [
+    "ai-in-attacks",
+    "attacks-on-ai"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
+  },
+  {
+   "id": "aikido-security-370m-series-c-4b-valuation",
+   "lane": "mkt",
+   "date": "2026-12-03",
+   "headline": "Aikido Security raises $370 million at a $4 billion valuation for AI-agent-driven code and cloud security",
+   "core": "Belgian security company Aikido raised a $370 million Series C led by PSG Equity at a $4 billion valuation; its chief executive says of vulnerability detection that \"AI has commoditized it overnight, for defenders and attackers alike\" and that \"The bottleneck is getting fixes into production.\"",
+   "confidence": "on-record",
+   "outlet": "SecurityWeek",
+   "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [],
+   "entered": "2026-12-03"
   }
  ]
 }

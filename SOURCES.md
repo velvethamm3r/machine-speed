@@ -95,6 +95,11 @@ capability and safety findings. Their own posts are `on-record` for disclosures 
     follow a 302 rather than treating it as a wall, and prefer the system card over the launch post — the launch page's
     safety section is qualitative and the numbers are only in the card. Whether this holds on the next unattended run
     is not established; one clean run is not a pattern, but the old note was being treated as one._
+  - _Note added 2026-12-03. **`red.anthropic.com/` now 302s to `anthropic.com/research/team/frontier-red-team`, which
+    opened with a dated list of Frontier Red Team posts** — the route to the November 30 EDK II and December 2 logic-bug
+    posts, neither of which surfaced on `anthropic.com/news`. Some Anthropic disclosures also appear only in Dario
+    Amodei's essays at https://darioamodei.com/ (the November 30 pre-training delay); its pages carry only a month, so
+    take the day from a dated outlet such as TechCrunch._
 - **xAI (Grok)** — News https://x.ai/news. `cap` `def`
 - **Google DeepMind** — Blog https://deepmind.google/discover/blog/ · CodeMender, Big Sleep, frontier safety. `cap` `def`
   - _Note added 2026-10-01. The frontier-model announcements are not on the discover blog: they are at
@@ -647,6 +652,8 @@ state legislation, governor and AG actions, and state/local incidents — cite t
     `oag.ca.gov/news/press-releases/<slug>` page then opened too. Use the `/media/news` listing to diff the day. This
     is how the Oct 1 investigative subpoena on OpenAI was found; note that the release says the subpoena was served
     "yesterday," so the service date and the announcement date differ by one day._
+- **New York DFS — industry letters** — https://www.dfs.ny.gov/industry_guidance/industry_letters/ (individual letters at `/industry_letters/<YYYYMMDD>-<slug>`). `def` `atk` `pol`
+  - _Added 2026-12-03. The state financial regulator's cyber alerts to regulated firms; its November 21 alert on active ARTEX campaigns opened first try and was not on the board, four days after the board carried FINRA's comparable warning on a single trade outlet. Dated in the URL._
 - **StateScoop** — state & local government technology and cyber news. https://statescoop.com/. `pol` `atk` `def`
 - **MS-ISAC / Center for Internet Security** — state, local, tribal & territorial incident coordination. https://www.cisecurity.org/ms-isac. `atk` `def`
 - **State cyber agencies & fusion centers** — when named in an event (e.g. California Cybersecurity Integration Center / Cal-CSIC). `def` `atk`
@@ -662,6 +669,10 @@ with NSA / FBI / DC3 / EPA / DOE and international partners). Watch these direct
   - _Added 2026-09-23. §9 covered the European Commission and ENISA but no financial-sector supervisor, and the cost was the usual one: the three ESAs' joint statement on ICT risks from frontier AI models (JC 2026 25, Jul 31) and the ESRB warning behind it (Jul 7) were fifty-four days old before this board saw them, and reached it through a law-firm summary rather than any listed channel — the source-gap signature the 2026-09-09 measurement identified. This is where EU financial regulators state supervisory expectations for frontier-AI cyber risk under DORA. Both hosts open first try and carry dated press releases linking the underlying documents._
 - **Five Eyes partners** — Australia ASD/ACSC https://www.cyber.gov.au/ · Canada CCCS https://www.cyber.gc.ca/ · New Zealand NCSC https://www.ncsc.govt.nz/ (usually co-signed on the joint advisories). `atk` `def`
 
+- **Swiss National Cyber Security Centre (BACS / NCSC)** — https://www.bacs.admin.ch/en/. `atk` `def` `pol`
+  - _Added 2026-12-03. Opened first try; its November 24 page on the first AI-agent attacks in Switzerland is the primary behind the Swissinfo reporting. Swissinfo (https://www.swissinfo.ch/eng/) carries the director's interviews with SRF in English, and its figures can differ from the office's page, so cite the page for findings and Swissinfo only for what the director said._
+- **Italy — ACN / CSIRT Italia** — https://www.acn.gov.it/ · https://www.csirt.gov.it/. `atk` `def` `pol`
+  - _Added 2026-12-03. acn.gov.it returned client errors on this run; **Italpress** (https://www.italpress.com/) carried the ACN alert text verbatim in Italian and **Il Sole 24 Ore English** (https://en.ilsole24ore.com/) summarised it. Press, so still a fallback._
 - **JPCERT/CC** — English blog https://blogs.jpcert.or.jp/en/ · alerts https://www.jpcert.or.jp/english/. `atk` `def`
   - _Added 2026-10-27. **The list had no Japanese CERT**, and Japan is now the second-largest national incident cluster
     this board carries: around twenty companies compromised, eight public breach disclosures across September and October,
@@ -680,6 +691,7 @@ Used to verify — never invent — a CVE, its CVSS or its status before it goes
 - **CVE.org** — https://www.cve.org/ (is the CVE actually assigned?). 
 - **NVD** — https://nvd.nist.gov/ (CVSS, status).
 - **GitHub Advisory Database** — https://github.com/advisories (GHSA records).
+- **CISA KEV bulletins on GovDelivery** — https://content.govdelivery.com/accounts/USDHSCISA/bulletins/. _Added 2026-12-03. CISA's own catalog-addition bulletins, dated and listing every CVE and vendor in a batch; opened first try while cisa.gov stayed blocked. This is CISA's own record, so a KEV listing sourced here is `on-record` without a press intermediary._
 - **VulnCheck** — https://vulncheck.com/blog (exploitation-in-the-wild data).
 - **OpenCVE** — https://app.opencve.io/cve/ (record, description, affected version range, assigning CNA). Added 2026-09-13. cve.org and nvd.nist.gov had been unreachable to this board's fetcher for six consecutive runs, so no CVE had been checked against any registry in that time; OpenCVE mirrors the same records and opens normally. Use it as the fallback registry, not the first choice — it carries no CVSS where none has been assigned, and it is a mirror, so a discrepancy with cve.org is resolved in cve.org's favour.
 - **CERT/CC Vulnerability Notes** — https://www.kb.cert.org/vuls/. Added 2026-09-13. The coordination record rather than the registry entry: it names the reporter, states whether the vendor responded and whether a patch exists, and is often the only account of a flaw in an unmaintained project. Opens normally. It is a primary, so prefer it to a press write-up of the same note.
