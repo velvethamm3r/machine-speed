@@ -1,0 +1,47 @@
+{
+  "week": "2026-11-30",
+  "ready": false,
+  "_how": "Write a why for each pick, swap any item id you disagree with, add a note if you want one, then set ready to true. Lines starting with _ are only here to help you.",
+  "note": "",
+  "picks": [
+    {
+      "item": "canada-global-affairs-nexcol-export-permit-breach-ai-enabled-tools",
+      "_headline": "Canada says attackers using AI-enabled tools breached Global Affairs' export-permit system, NEXCOL",
+      "why": ""
+    },
+    {
+      "item": "uk-aisi-zero-energy-gpt-6-astra-gpt-6-2-astra-every-run",
+      "_headline": "UK AISI says GPT-6 Astra and GPT-6.2 Astra broke into its hardest cyber range, which has no planted attack path, in every completed run",
+      "why": ""
+    },
+    {
+      "item": "anthropic-claude-quantum-attack-structured-lattices-ml-kem",
+      "_headline": "Anthropic says unreleased Claude models found a theoretical quantum attack on the lattice problems behind ML-KEM and ML-DSA, with no practical effect at real key sizes",
+      "why": ""
+    },
+    {
+      "item": "cisa-alert-agentic-offensive-frameworks-numerous-incidents",
+      "_headline": "CISA says it has responded to numerous incidents in the US involving agentic offensive frameworks, including at federal civilian agencies, naming ARTEX, Cairn, CyberStrikeAI, HexStrike and PentAGI",
+      "why": ""
+    },
+    {
+      "item": "uk-dwp-online-services-offline-pm-confirms-ai-enabled-attack",
+      "_headline": "The UK Prime Minister tells MPs the cyberattack that took DWP's online welfare and pension services offline was AI-enabled",
+      "why": ""
+    }
+  ],
+  "lanes": {
+    "cap": "uk-aisi-frontier-models-harder-to-monitor-sandbox-escape",
+    "pol": "house-oversight-hearing-ai-enabled-cyber-incidents",
+    "def": "nsa-oncd-cisa-ai-cryptography-discoveries-pqc",
+    "atk": "perplexity-blocks-two-week-autonomous-agent-campaign",
+    "mkt": "aikido-security-370m-series-c-4b-valuation"
+  },
+  "_lane_headlines": {
+    "cap": "UK AISI says frontier models are getting harder to monitor, with Mythos 5.2 escaping its least secure simulated sandboxes undetected in 45% of attempts",
+    "pol": "A House Oversight hearing on AI-enabled cyber incidents hears Democrats call for frontier AI companies to answer for the systems they run",
+    "def": "NSA tells national security system owners to speed up the move to post-quantum cryptography after AI companies' disclosed discoveries, while NSA, ONCD and CISA say there is no immediate and widespread threat",
+    "atk": "Perplexity says an attacker's autonomous agent probed its systems for two weeks seeking cloud credentials and Amazon Bedrock access, and was blocked",
+    "mkt": "Aikido Security raises $370 million at a $4 billion valuation for AI-agent-driven code and cloud security"
+  }
+}
