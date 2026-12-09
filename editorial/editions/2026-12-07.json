@@ -1,0 +1,39 @@
+{
+  "week": "2026-12-07",
+  "ready": false,
+  "_how": "Write a why for each pick, swap any item id you disagree with, add a note if you want one, then set ready to true. Lines starting with _ are only here to help you.",
+  "note": "",
+  "picks": [
+    {
+      "item": "uk-national-cyber-action-plan-ransomware-payment-ban",
+      "_headline": "The UK publishes its National Cyber Action Plan, with a ransomware payment ban for the public sector and critical infrastructure and £60 million cited for an AI-based Cyber Shield",
+      "why": ""
+    },
+    {
+      "item": "house-cr-extends-cisa-2015-information-sharing",
+      "_headline": "A House stopgap funding bill would extend the 2015 cyber information-sharing law three days before it lapses",
+      "why": ""
+    },
+    {
+      "item": "hashicorp-github-bot-accounts-secret-stealing-workflows",
+      "_headline": "Attackers used two HashiCorp bot accounts to push secret-stealing workflows to its GitHub repositories and took release keys and signing credentials, Aikido says",
+      "why": ""
+    },
+    {
+      "item": "exchange-server-zero-day-cve-2026-145693-exploited",
+      "_headline": "Microsoft warns an unpatched Exchange Server flaw that runs script through a crafted email in Outlook on the web is being exploited, and CISA lists it",
+      "why": ""
+    },
+    {
+      "item": "huntress-artex-four-incidents-270-commands-under-hour",
+      "_headline": "Huntress says it has seen ARTEX-linked activity in at least four incidents since mid-November, one agent running more than 270 commands in under an hour",
+      "why": ""
+    }
+  ],
+  "lanes": {
+    "pol": "uk-lords-accept-commons-csr-bill-register-nis-review"
+  },
+  "_lane_headlines": {
+    "pol": "The Lords drop their foreign-powers register and annual NIS review from the UK cyber resilience bill, offering a one-off statement instead, which now returns to the Commons"
+  }
+}
