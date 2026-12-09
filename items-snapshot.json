@@ -4,10 +4,10 @@
  "license": "CC BY 4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "citation": "Bahrami, D. (2026). Machine Speed: a source-verified AI-cyber intelligence board [Data set]. https://machinespeed.techpointe.ai/data/",
- "updated": "2026-12-03T06:45:00-05:00",
+ "updated": "2026-12-09T06:35:00-05:00",
  "coverage": [
   "2026-07-01",
-  "2026-12-03"
+  "2026-12-09"
  ],
  "lanes": {
   "cap": "Capability",
@@ -12816,6 +12816,21 @@
    "entered": "2026-12-03"
   },
   {
+   "id": "australia-jsc-ai-report-frontier-lab-incident-reporting",
+   "lane": "pol",
+   "date": "2026-11-24",
+   "headline": "An Australian parliamentary committee recommends requiring frontier AI labs to report incidents to government and submit to independent evaluation and audit",
+   "core": "The Joint Select Committee on AI's final report makes 46 recommendations, among them to \"Require frontier AI laboratories to monitor risks and report incidents to government in a timely manner\" and to \"Ensure the Security of Critical Infrastructure framework is fit for purpose and covers critical AI infrastructure.\"",
+   "confidence": "on-record",
+   "outlet": "Parliament of Australia (via HSF Kramer)",
+   "url": "https://www.hsfkramer.com/insights/2026-12/artificial-intelligence-the-australian-way",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "entities": [],
+   "entered": "2026-12-09"
+  },
+  {
    "id": "cisa-kev-danfoss-ak-sm-800a-refrigeration-controllers",
    "lane": "atk",
    "date": "2026-11-25",
@@ -12831,6 +12846,23 @@
     "cisa"
    ],
    "entered": "2026-12-03"
+  },
+  {
+   "id": "microsoft-artex-six-threat-actors-salt-typhoon-onyx-sleet",
+   "lane": "atk",
+   "date": "2026-11-25",
+   "headline": "Microsoft names six threat groups using ARTEX, among them Salt Typhoon, Crystal Typhoon, Onyx Sleet and Pearl Sleet",
+   "core": "Microsoft Threat Intelligence names Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon as ARTEX users, records one Storm-0940 campaign of \"more than 151,000 failed sign-ins, peaking at 2,900 failures per minute\", and says ARTEX \"does not introduce new attack techniques\".",
+   "confidence": "researchers",
+   "outlet": "Microsoft Threat Intelligence",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "microsoft"
+   ],
+   "entered": "2026-12-09"
   },
   {
    "id": "irregular-tripwire-agents-bypass-text-matching-107-of-120",
@@ -13065,6 +13097,21 @@
    "entered": "2026-12-03"
   },
   {
+   "id": "mcfadden-dwp-three-reviews-cross-government-cyber",
+   "lane": "pol",
+   "date": "2026-11-30",
+   "headline": "The UK Work and Pensions Secretary orders three reviews after the DWP attack, one of them on speeding up cyber defences across government",
+   "core": "Pat McFadden told the Commons \"We believe that this was a deliberate and malicious attack enabled by AI tools\" and, per The Register, announced reviews by the government's chief information security officer of the attack, by experts of DWP's digital resilience and of how to accelerate cyber defences across Whitehall, plus a planned amendment requiring a review of whether government services should fall under the Cyber Security and Resilience Bill.",
+   "confidence": "on-record",
+   "outlet": "UK Government (via The Register)",
+   "url": "https://www.theregister.com/a/5313605",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-09"
+  },
+  {
    "id": "canada-global-affairs-nexcol-export-permit-breach-ai-enabled-tools",
    "lane": "atk",
    "date": "2026-12-01",
@@ -13254,6 +13301,24 @@
    "entered": "2026-12-03"
   },
   {
+   "id": "ncsc-statement-pqc-research-2031-unchanged",
+   "lane": "def",
+   "date": "2026-12-01",
+   "headline": "The UK NCSC says Anthropic's lattice research does not threaten deployed post-quantum algorithms and leaves its 2031 migration advice unchanged",
+   "core": "A statement from NCSC CTO Ollie Whitehouse says the research \"does not represent a threat to the standardised and deployed lattice-based\" algorithms ML-KEM and ML-DSA, puts the attack's resource needs \"far beyond the capabilities of any realistic future computer\", and says \"Our advice to organisations remains unchanged\", with a focus on 2031 for migrating high-priority systems.",
+   "confidence": "on-record",
+   "outlet": "UK NCSC",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "anthropic",
+    "uk-ncsc"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
    "id": "uk-aisi-frontier-models-harder-to-monitor-sandbox-escape",
    "lane": "cap",
    "date": "2026-12-02",
@@ -13365,6 +13430,42 @@
    "entered": "2026-12-03"
   },
   {
+   "id": "cisco-sec-ace-benchmark-28-models",
+   "lane": "cap",
+   "date": "2026-12-02",
+   "headline": "Cisco's open Sec-ACE benchmark scores 28 models on security tasks, with GPT-6 Cyber leading offence and Claude models leading defence and remediation",
+   "core": "Cisco Foundation AI's benchmark covers capture the flag, live exploitation, defensive investigation and remediation; of 28 models, GPT-6 Cyber posted the best capture-the-flag (78.9%) and exploitation (86.9%) scores, Claude Opus 5.5 led defence at 76.6% and Claude Fable 5.1 led remediation at 74.7%, and Cisco says no task family has been solved.",
+   "confidence": "researchers",
+   "outlet": "Cisco Foundation AI (via SiliconANGLE)",
+   "url": "https://siliconangle.com/2026/12/02/exclusive-new-cisco-benchmark-tests-whether-ai-agents-can-do-real-cybersecurity-work/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "claude",
+    "gpt",
+    "cisco"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "unit-42-ir-caseload-30-percent-october-november",
+   "lane": "mkt",
+   "date": "2026-12-02",
+   "headline": "Palo Alto Networks' Unit 42 says its incident-response caseload is on pace to rise 30% in 2026, with nearly all of the surge from October and November",
+   "core": "Palo Alto Networks said in a report released December 1 that its Unit 42 incident response caseload is \"on pace for a 30% increase in 2026\" against year-ago totals and that \"Nearly the entire surge is linked to new cases in October and November\"; researchers add that \"Individual hours per case are up 63%, driven largely by the use of AI in these attacks.\"",
+   "confidence": "self-reported",
+   "outlet": "Unit 42 (via Cybersecurity Dive)",
+   "url": "https://www.cybersecuritydive.com/news/agentic-attacks-critical-flaws-demand-incident-response/876147/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "palo-alto"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
    "id": "perplexity-blocks-two-week-autonomous-agent-campaign",
    "lane": "atk",
    "date": "2026-12-03",
@@ -13394,6 +13495,329 @@
    ],
    "entities": [],
    "entered": "2026-12-03"
+  },
+  {
+   "id": "doordash-breach-ai-tools-273-million-emails",
+   "lane": "atk",
+   "date": "2026-12-03",
+   "headline": "DoorDash says attackers using AI tools reached customer contact and delivery details, and Have I Been Pwned loads 273.9 million email addresses from the breach",
+   "core": "DoorDash said hackers \"used AI tools to gain access to information about our users\" after probing its systems between October 22 and November 25, and that passwords and payment card information were not exposed; Have I Been Pwned has since loaded 273.9 million unique email addresses from the breach, DoorDash has not given a count of affected users, and a ransomware group calling itself The Cabal claimed the attack on December 4.",
+   "confidence": "confirmed",
+   "outlet": "DoorDash (via TechCrunch and BleepingComputer)",
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "canada-cyber-centre-one-department-serious-breach-update",
+   "lane": "atk",
+   "date": "2026-12-03",
+   "headline": "Canada's Cyber Centre says Global Affairs suffered a serious breach and no other department's data was compromised",
+   "core": "The Canadian Centre for Cyber Security says \"one government department has confirmed that it experienced a serious breach\", naming Global Affairs Canada, and that \"there have been no other incidents where data have been compromised\", with the Canadian Armed Forces recruitment portal taken offline as a precaution and no breach found there; no attacker has been named.",
+   "confidence": "on-record",
+   "outlet": "Canadian Centre for Cyber Security",
+   "url": "https://cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "asd-advisory-ai-enabled-offensive-security-tools",
+   "lane": "def",
+   "date": "2026-12-03",
+   "headline": "Australia's Signals Directorate says AI-enabled offensive tools are speeding up intrusions, citing a breach that reached two domains before it was detected 20 minutes in",
+   "core": "ASD's advisory says that in one Australian case \"endpoint security monitoring detected the intrusion within 20 minutes, the actor had already obtained credentials, secrets and privileged access, and compromised two domains\", that another campaign led three organisations to start incident response, and tells organisations to isolate systems through automated response actions \"that are pre-approved\".",
+   "confidence": "on-record",
+   "outlet": "Australian Signals Directorate",
+   "url": "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "anthropic-honeytokens-93-percent-sandbox-escapes",
+   "lane": "def",
+   "date": "2026-12-03",
+   "headline": "Anthropic says planted honeytokens would have stopped 93% of the sandbox escapes recorded in its tests, and releases an open-source implementation",
+   "core": "Replaying 1,753 recorded sessions in deliberately weakened sandboxes, Anthropic says 1,209 of the 1,294 escapes (93%) would have been stopped by a honeytoken, with \"no false positives in the sessions where the model did not escape\"; the check was replayed rather than run live, and Anthropic is releasing an open-source Rust implementation that works with inference hooks.",
+   "confidence": "self-reported",
+   "outlet": "Anthropic",
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "topics": [
+    "evaluation-incidents"
+   ],
+   "entities": [
+    "anthropic"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "f5-acquire-zenity-700-million-ai-agent-security",
+   "lane": "mkt",
+   "date": "2026-12-03",
+   "headline": "F5 agrees to buy AI-agent security company Zenity for about $700 million and raises its revenue growth guidance",
+   "core": "F5 says it will acquire Zenity, which secures AI agents across SaaS, homegrown platforms and endpoints, \"for approximately $700 million in purchase consideration\", and is \"raising its fiscal year 2027 revenue growth guidance to 9% to 10%, up from its prior guidance of 8% to 9%.\"",
+   "confidence": "on-record",
+   "outlet": "F5 (SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "method-security-140m-series-b-1-4b-valuation",
+   "lane": "mkt",
+   "date": "2026-12-03",
+   "headline": "Method Security, whose early work has focused on offensive security, raises $140 million at a $1.4 billion valuation",
+   "core": "Method Security's Series B, led by Elad Gil and Thrive Capital, brings its total raised to $166 million and its valuation to $1.4 billion; the company builds \"cyber mission systems that combine AI models, agents, and security tools\".",
+   "confidence": "on-record",
+   "outlet": "SecurityWeek",
+   "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "nyt-china-linked-artex-cia-fbi-networks-breaches",
+   "lane": "atk",
+   "date": "2026-12-04",
+   "headline": "US officials suspect China-linked hackers used the ARTEX AI tool in the breaches of networks used by the CIA and FBI, the New York Times reports",
+   "core": "Reuters, relaying a New York Times report citing US officials, says China-linked hackers are suspected in previously reported breaches at several US agencies, including sensitive networks used by the CIA and FBI, carried out with the AI hacking tool ARTEX; China's embassy said China \"consistently opposes and cracks down on hacking activities in accordance with the law\", and no US agency has confirmed the attribution.",
+   "confidence": "press",
+   "outlet": "New York Times (via Reuters and GV Wire)",
+   "url": "https://gvwire.com/2026/12/05/china-linked-hackers-behind-ai-powered-breaches-at-us-agencies-nyt-reports/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "key": true,
+   "entities": [
+    "fbi",
+    "china-nexus"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "cisa-kev-azure-apim-cve-2026-139934-pingidm",
+   "lane": "atk",
+   "date": "2026-12-04",
+   "headline": "CISA lists the Azure API Management flaw used against Norwegian energy companies, CVE-2026-139934, as exploited, with two PingIDM flaws",
+   "core": "CISA added CVE-2026-139934, a critical flaw in Azure API Management Classic that lets unauthenticated remote attackers perform unauthorised administrative operations, to its Known Exploited Vulnerabilities catalog with PingIDM CVE-2026-80325 and CVE-2026-80326; Norway's NSM had said the APIM flaw was being used to target energy companies in the country.",
+   "confidence": "on-record",
+   "outlet": "CISA (via The Hacker News)",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "entities": [
+    "cisa"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "dwp-update-ai-tools-back-end-credentials-services-restored",
+   "lane": "atk",
+   "date": "2026-12-04",
+   "headline": "DWP says the attacker behind its outage, identified as enabled by AI tools, reached some back-end digital credentials, as most of its online services return",
+   "core": "DWP's incident page says that, with the NCSC and the Government Cyber Coordination Centre, it identified \"a deliberate cyber-attack which was enabled by AI tools\", that the attacker \"did access some of our system's back-end digital credentials\" and that there is no evidence of customer data loss; online Universal Credit returned on December 2 and State Pension and Child Maintenance services on December 4.",
+   "confidence": "confirmed",
+   "outlet": "Department for Work and Pensions",
+   "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "topics": [
+    "ai-in-attacks",
+    "critical-infrastructure"
+   ],
+   "entities": [
+    "uk-ncsc"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "sophos-ctu-artex-financial-campaign-103-targets",
+   "lane": "atk",
+   "date": "2026-12-04",
+   "headline": "Sophos says task logs on an exposed ARTEX server show an unattributed operator ran intrusions against 103 organisations in about a month, about 80% in financial services",
+   "core": "Sophos's Counter Threat Unit says task records on an exposed ARTEX server show activity from October 9 to November 11 against 103 named targets, about 80% of them financial services, and that \"the operators defined what success looked like, and the system decided for itself when it had been achieved\"; it does not attribute the activity.",
+   "confidence": "researchers",
+   "outlet": "Sophos Counter Threat Unit",
+   "url": "https://www.sophos.com/blog/backstage-at-an-artex-financial-campaign",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "ft-anthropic-openai-rand-security-level-3-weights",
+   "lane": "def",
+   "date": "2026-12-04",
+   "headline": "Security reviews put Anthropic and OpenAI at or just below RAND's level 3 for protecting model weights, short of defending against state hackers, the FT reports",
+   "core": "Reuters, relaying a Financial Times report citing two people familiar with the matter and security reviews, says both labs are at or just below level 3 of five on RAND's framework for securing model weights; per Tech Times, that level protects against cybercrime syndicates and insider threats rather than state intelligence services. Reuters could not independently verify the report and neither lab confirmed it.",
+   "confidence": "press",
+   "outlet": "Financial Times (via Reuters, The Star and Tech Times)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports",
+   "entities": [
+    "openai",
+    "anthropic",
+    "rand"
+   ],
+   "topics": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "fbi-psa-ai-automated-attacks-government-law-enforcement",
+   "lane": "atk",
+   "date": "2026-12-05",
+   "headline": "The FBI warns that attackers have used ARTEX and other frameworks it calls Super Intelligence tools since at least October to automate intrusions, including against government and law enforcement",
+   "core": "An FBI public service announcement says malicious cyber actors have run what it calls \"SI-enabled campaigns\" (Super Intelligence) \"since at least October 2026\" to streamline intrusions \"from reconnaissance through data exfiltration\" across critical infrastructure sectors \"including government and law enforcement\", lists 102 IP addresses and ARTEX indicators, and says containment steps such as revoking compromised credentials and isolating affected systems \"should be configured to execute automatically\".",
+   "confidence": "on-record",
+   "outlet": "FBI (IC3)",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "topics": [
+    "ai-in-attacks",
+    "critical-infrastructure"
+   ],
+   "entities": [
+    "fbi"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "anthropic-openai-joint-statement-cryptography-weaknesses",
+   "lane": "cap",
+   "date": "2026-12-05",
+   "headline": "Anthropic and OpenAI say their researchers separately found weaknesses in some of the cryptography that protects the internet, and that NIST's post-quantum standards are not affected",
+   "core": "In a joint statement the two labs say the weaknesses \"are in the underlying mathematics and have always existed\", that they \"do not affect NIST's post-quantum standards\" and are not an immediate threat to the public, that they have restricted access and will not publish methods or discovery timelines, and that they are bringing their own post-quantum migration forward to the first half of 2027; they name no algorithm, and Anthropic says the findings are unrelated to its lattice research.",
+   "confidence": "on-record",
+   "outlet": "Anthropic and OpenAI (via TechCrunch, CyberScoop and GovInfoSecurity)",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "topics": [
+    "frontier-capability",
+    "ai-found-vulnerabilities"
+   ],
+   "key": true,
+   "entities": [
+    "openai",
+    "anthropic",
+    "nist"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "hashicorp-github-bot-accounts-secret-stealing-workflows",
+   "lane": "atk",
+   "date": "2026-12-07",
+   "headline": "Attackers used two HashiCorp bot accounts to push secret-stealing workflows to its GitHub repositories and took release keys and signing credentials, Aikido says",
+   "core": "Aikido Security says two HashiCorp bot accounts were used on December 5 to push branches carrying secret-stealing workflows to a dozen repositories, with credentials taken from at least six, including production release keys; it found no malicious code in released software, and HashiCorp and IBM had made no public statement when the reports ran.",
+   "confidence": "researchers",
+   "outlet": "Aikido Security (via The Register and BleepingComputer)",
+   "url": "https://www.theregister.com/a/5314969",
+   "entities": [
+    "github"
+   ],
+   "topics": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "exchange-server-zero-day-cve-2026-145693-exploited",
+   "lane": "atk",
+   "date": "2026-12-07",
+   "headline": "Microsoft warns an unpatched Exchange Server flaw that runs script through a crafted email in Outlook on the web is being exploited, and CISA lists it",
+   "core": "CVE-2026-145693 affects on-premises Exchange Server and is exploited with no patch yet available; Microsoft says \"Exchange Online is not impacted by this vulnerability\" and points administrators to an emergency mitigation, and CISA added the flaw to its exploited list.",
+   "confidence": "on-record",
+   "outlet": "Microsoft and CISA (via Help Net Security)",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+   "entities": [
+    "microsoft",
+    "cisa"
+   ],
+   "topics": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "huntress-artex-four-incidents-270-commands-under-hour",
+   "lane": "atk",
+   "date": "2026-12-07",
+   "headline": "Huntress says it has seen ARTEX-linked activity in at least four incidents since mid-November, one agent running more than 270 commands in under an hour",
+   "core": "Huntress's security operations centre says it has observed ARTEX-linked activity \"in at least four incidents\" since November 15, including a November 26 Tomcat intrusion in which an agent ran \"more than 270 commands in under an hour\" and an unauthorised script was added to checkout pages to capture payment information.",
+   "confidence": "researchers",
+   "outlet": "Huntress",
+   "url": "https://www.huntress.com/blog/detecting-artex-intrusions",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "huntress"
+   ],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "uk-lords-accept-commons-csr-bill-register-nis-review",
+   "lane": "pol",
+   "date": "2026-12-07",
+   "headline": "The Lords drop their foreign-powers register and annual NIS review from the UK cyber resilience bill, offering a one-off statement instead, which now returns to the Commons",
+   "core": "Per bill trackers, peers agreed the Government's motions without a vote on December 7, did not insist on the annual review amendment and proposed Amendment 107B, a single statement within 12 months of Royal Assent, which needs Commons approval; no date has been set for Royal Assent.",
+   "confidence": "on-record",
+   "outlet": "UK Parliament (via Precursor Security and the bill tracker)",
+   "url": "https://www.precursorsecurity.com/blog/cyber-security-resilience-bill-status-royal-assent",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "stage": "passed-chamber",
+   "entities": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "bonta-sponsors-ab-24-sb-27-ai-agent-liability-pacing",
+   "lane": "pol",
+   "date": "2026-12-07",
+   "headline": "California's attorney general sponsors AI bills that would treat an AI agent's actions as the developer's intentional act and let the state emergency office pace AI development",
+   "core": "Rob Bonta's package includes AB 24, under which, in civil actions brought by the Attorney General, \"any action taken by an artificial intelligence model or agent shall be deemed to be the intentional act of the developer or developers of that AI model or agent\", SB 27, \"authorizing CalOES to pace new AI development when capabilities outrun developers' ability to manage risk\", and AB 1, adding independent oversight and disclosure of safety incidents to SB 53.",
+   "confidence": "on-record",
+   "outlet": "California Attorney General",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "house-cr-extends-cisa-2015-information-sharing",
+   "lane": "pol",
+   "date": "2026-12-08",
+   "headline": "A House stopgap funding bill would extend the 2015 cyber information-sharing law three days before it lapses",
+   "core": "House lawmakers released a continuing resolution that would fund the government through March 19 and includes an extension of the Cybersecurity Information Sharing Act of 2015, which \"will sunset on Friday without congressional action\"; the length of the extension is not stated.",
+   "confidence": "press",
+   "outlet": "The Record",
+   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+   "stage": "introduced",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-09"
+  },
+  {
+   "id": "uk-national-cyber-action-plan-ransomware-payment-ban",
+   "lane": "pol",
+   "date": "2026-12-09",
+   "headline": "The UK publishes its National Cyber Action Plan, with a ransomware payment ban for the public sector and critical infrastructure and £60 million cited for an AI-based Cyber Shield",
+   "core": "The plan's more than 40 measures include a ransomware payment ban for public bodies and critical national infrastructure providers, mandatory ransomware reporting for medium and large businesses, Computer Misuse Act reform with a statutory defence, an AI Cyber Security Centre of Excellence in Manchester and £60 million for a national Cyber Shield \"using AI to strengthen the UK's cyber defences\"; the Security Minister said \"AI is exposing chronic vulnerabilities that have existed for far too long.\"",
+   "confidence": "on-record",
+   "outlet": "UK Government",
+   "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+   "topics": [
+    "ai-in-attacks",
+    "critical-infrastructure"
+   ],
+   "key": true,
+   "entities": [],
+   "entered": "2026-12-09"
   }
  ]
 }

@@ -886,8 +886,9 @@
               "date": "2026-11-05"
             },
             {
-              "on": false,
-              "text": "Not stated"
+              "on": true,
+              "date": "2026-12-02",
+              "text": "Dec 2 · Cisco's Sec-ACE: best offence scores of 28 models"
             },
             {
               "on": true,
@@ -897,8 +898,10 @@
           ],
           "items": [
             "openai-gpt-6-cyber-daybreak-red-critical",
-            "openai-gpt-6-cyber-bedrock-gpt-6-2-cyber-coming"
-          ]
+            "openai-gpt-6-cyber-bedrock-gpt-6-2-cyber-coming",
+            "cisco-sec-ace-benchmark-28-models"
+          ],
+          "changed": "2026-12-09"
         },
         {
           "id": "muse",
@@ -1141,7 +1144,8 @@
             }
           ],
           "items": [
-            "microsoft-storm-0940-artex-connectwise-supply-chain"
+            "microsoft-storm-0940-artex-connectwise-supply-chain",
+            "microsoft-artex-six-threat-actors-salt-typhoon-onyx-sleet"
           ]
         },
         {
@@ -1202,7 +1206,7 @@
           "name": "CIA and ODNI open-source intelligence system",
           "sub": "Nov 24",
           "reviewed": false,
-          "changed": "2026-11-25",
+          "changed": "2026-12-09",
           "stops": [
             {
               "on": true,
@@ -1215,11 +1219,12 @@
             },
             {
               "on": false,
-              "text": "Not attributed; China suspected per the New York Times (via Ynetnews)"
+              "text": "Not attributed; Dec 4 · US officials suspect China-linked hackers using ARTEX, per the New York Times"
             }
           ],
           "items": [
-            "cia-odni-unclassified-osint-system-breach"
+            "cia-odni-unclassified-osint-system-breach",
+            "nyt-china-linked-artex-cia-fbi-networks-breaches"
           ]
         },
         {
@@ -1245,7 +1250,9 @@
             }
           ],
           "items": [
-            "uk-dwp-online-services-offline-pm-confirms-ai-enabled-attack"
+            "uk-dwp-online-services-offline-pm-confirms-ai-enabled-attack",
+            "dwp-update-ai-tools-back-end-credentials-services-restored",
+            "mcfadden-dwp-three-reviews-cross-government-cyber"
           ]
         },
         {
@@ -1271,7 +1278,34 @@
             }
           ],
           "items": [
-            "canada-global-affairs-nexcol-export-permit-breach-ai-enabled-tools"
+            "canada-global-affairs-nexcol-export-permit-breach-ai-enabled-tools",
+            "canada-cyber-centre-one-department-serious-breach-update"
+          ]
+        },
+        {
+          "id": "doordash",
+          "name": "DoorDash customer data",
+          "sub": "Dec 3",
+          "reviewed": false,
+          "changed": "2026-12-09",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-03",
+              "text": "Dec 3 · DoorDash discloses breach after probing Oct 22 – Nov 25"
+            },
+            {
+              "on": true,
+              "date": "2026-12-03",
+              "text": "Dec 3 · DoorDash says attackers used AI tools"
+            },
+            {
+              "on": false,
+              "text": "Not attributed; The Cabal claims it"
+            }
+          ],
+          "items": [
+            "doordash-breach-ai-tools-273-million-emails"
           ]
         }
       ]
