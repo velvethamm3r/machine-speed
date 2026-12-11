@@ -42,6 +42,34 @@
       ],
       "cases": [
         {
+          "id": "nemesiis",
+          "name": "NemesIIS .NET flaw",
+          "sub": "CVE-2026-142748",
+          "reviewed": false,
+          "changed": "2026-12-10",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-02",
+              "text": "Searchlight Cyber, with Codex and OpenAI's Daybreak models · reported Dec 2"
+            },
+            {
+              "on": true,
+              "date": "2026-12-08",
+              "text": "Dec 8 · Microsoft's December Patch Tuesday"
+            },
+            {
+              "on": true,
+              "date": "2026-12-09",
+              "text": "Dec 9 · on CISA's exploited list"
+            }
+          ],
+          "items": [
+            "openai-codex-nemesiis-net-flaw-coordinated-response",
+            "cisa-kev-f5-ai-guardrails-nemesiis-net-cisco-email"
+          ]
+        },
+        {
           "id": "drupal",
           "name": "Drupal core installer flaw",
           "sub": "CVE-2026-132165 · Anthropic OSS Scanner · Nov 18",
@@ -763,7 +791,8 @@
             "anthropic-fable-mythos-5-1-access",
             "aisi-mythos-5-incident-investigation-real-maintainer",
             "anthropic-claude-mythos-5-2-verification-programs-only",
-            "uk-aisi-frontier-models-harder-to-monitor-sandbox-escape"
+            "uk-aisi-frontier-models-harder-to-monitor-sandbox-escape",
+            "uk-aisi-kimi-k3-1-pro-comparable-mythos-5-cyber-ranges"
           ]
         },
         {
@@ -807,8 +836,8 @@
             },
             {
               "on": true,
-              "text": "Jul 23 · UK and US institutes: safeguards did not stop it attempting offensive cyber · Aug 19 · first open-weight verified solve on Irregular's suite",
-              "date": "2026-07-23"
+              "date": "2026-12-08",
+              "text": "Dec 8 · UK AISI: K3.1 Pro comparable to Mythos 5 on new cyber ranges"
             },
             {
               "on": true,
@@ -819,8 +848,10 @@
           "items": [
             "kimi-k3-joint-eval",
             "irregular-kimi-k3-first-open-weight-solve",
-            "moonshot-kimi-k3-1-pro-cyber-data-removed-before-open-weights"
-          ]
+            "moonshot-kimi-k3-1-pro-cyber-data-removed-before-open-weights",
+            "uk-aisi-kimi-k3-1-pro-comparable-mythos-5-cyber-ranges"
+          ],
+          "changed": "2026-12-10"
         },
         {
           "id": "argon",
@@ -974,6 +1005,32 @@
       "chipOff": "Not attributed",
       "open": "korea",
       "cases": [
+        {
+          "id": "fortra",
+          "name": "Fortra Cobalt Strike licensing",
+          "sub": "Dec 7",
+          "reviewed": false,
+          "changed": "2026-12-10",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-07",
+              "text": "Dec 7 · Fortra cites an \"AI-driven cybersecurity event\""
+            },
+            {
+              "on": true,
+              "date": "2026-12-07",
+              "text": "Dec 7 · Fortra revokes all current Cobalt Strike licence keys"
+            },
+            {
+              "on": false,
+              "text": "Not attributed"
+            }
+          ],
+          "items": [
+            "fortra-revokes-cobalt-strike-licences-ai-driven-incident"
+          ]
+        },
         {
           "id": "eu",
           "name": "European Commission pay and reimbursement systems",

@@ -4,10 +4,10 @@
  "license": "CC BY 4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "citation": "Bahrami, D. (2026). Machine Speed: a source-verified AI-cyber intelligence board [Data set]. https://machinespeed.techpointe.ai/data/",
- "updated": "2026-12-09T06:35:00-05:00",
+ "updated": "2026-12-10T06:35:00-05:00",
  "coverage": [
   "2026-07-01",
-  "2026-12-09"
+  "2026-12-10"
  ],
  "lanes": {
   "cap": "Capability",
@@ -12393,6 +12393,21 @@
    "entered": "2026-12-03"
   },
   {
+   "id": "canada-cyber-centre-ai-offensive-tools-artex-46-percent",
+   "lane": "atk",
+   "date": "2026-11-21",
+   "headline": "Canada's Cyber Centre says about 46% of the AI-enabled offensive-tool infrastructure it has observed worldwide is ARTEX, 28% CyberStrikeAI and 14% PentAGI",
+   "core": "The Canadian Centre for Cyber Security says \"approximately 46% was associated with ARTEX, 28% with CyberStrikeAI and 14% with PentAGI, with several other tools making up the remainder\", and that it \"is also aware of cyber threat activity targeting Canadian organizations from servers running ARTEX.\"",
+   "confidence": "on-record",
+   "outlet": "Canadian Centre for Cyber Security",
+   "url": "https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-10"
+  },
+  {
    "id": "kepco-breach-1-52-million-billing-procurement",
    "lane": "atk",
    "date": "2026-11-22",
@@ -12831,6 +12846,21 @@
    "entered": "2026-12-09"
   },
   {
+   "id": "aba-website-offline-ai-powered-malicious-activity",
+   "lane": "atk",
+   "date": "2026-11-24",
+   "headline": "The American Bar Association took its website offline on November 24 after what it calls a high volume of AI-powered malicious activity, and it remains down",
+   "core": "The ABA says its site \"was proactively taken offline by the Association on Nov. 24, 2026 after a high volume of AI-powered malicious activity\" and \"remains down as the Association strengthens safeguards and conducts testing\"; a spokesperson declined to tell The Record whether sensitive information was breached or subject to a ransom demand.",
+   "confidence": "confirmed",
+   "outlet": "American Bar Association (spokesperson detail via The Record)",
+   "url": "https://www.americanbar.org/events",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-10"
+  },
+  {
    "id": "cisa-kev-danfoss-ak-sm-800a-refrigeration-controllers",
    "lane": "atk",
    "date": "2026-11-25",
@@ -12931,6 +12961,24 @@
    ],
    "topics": [],
    "entered": "2026-12-03"
+  },
+  {
+   "id": "socradar-babidighost-jailbroken-agent-1093-metabase-takeovers",
+   "lane": "atk",
+   "date": "2026-11-27",
+   "headline": "SOCRadar says a French-speaking operator running a jailbroken AI agent took over 1,093 Metabase admin accounts and compromised public bodies in France and Belgium",
+   "core": "SOCRadar says the BabidiGhost operator ran a jailbroken Nous Hermes agent on a DeepSeek model with 32 runtime safety hooks patched into no-ops, made 1,093 super-admin takeovers out of 19,979 targeted Metabase instances, and reached victims including public bodies in France and Belgium, a Belgian waste-management SaaS provider and a United Nations office in Kenya; it notes some targets showed honeypot characteristics and that the agent fabricated results at least once.",
+   "confidence": "researchers",
+   "outlet": "SOCRadar",
+   "url": "https://socradar.io/blog/babidighost-metabase-takeovers/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "deepseek",
+    "hermes-agent"
+   ],
+   "entered": "2026-12-10"
   },
   {
    "id": "college-board-breach-ai-tools-css-profile-offline",
@@ -13585,6 +13633,50 @@
    "entered": "2026-12-09"
   },
   {
+   "id": "chrome-distrust-ecdsa-p256-certificate-authorities-march-2027",
+   "lane": "def",
+   "date": "2026-12-03",
+   "headline": "Chrome will stop trusting certificate authorities with ECDSA P-256 keys from March 15, 2027, citing increased urgency on post-quantum migration",
+   "core": "Google's Chrome security team says sites whose certificates chain to a P-256 authority will show a full-page warning after March 15, 2027, and urges a move to hybrid ML-KEM; the post does not mention AI or any specific cryptographic finding.",
+   "confidence": "on-record",
+   "outlet": "Google Chrome Security Team",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "entities": [
+    "google"
+   ],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "canada-solomon-2m-ai-safety-institute-ai-enabled-attacks",
+   "lane": "pol",
+   "date": "2026-12-03",
+   "headline": "Canada's AI minister announces $2 million for the Canadian AI Safety Institute to study AI-enabled attacks and calls for a global technology stability board",
+   "core": "Evan Solomon said the money would help \"to better understand AI-enabled attacks\" and that \"AI is being used by attackers to help find existing vulnerabilities\", and said of a board modelled on the Financial Stability Board, \"We're working with our allies\".",
+   "confidence": "on-record",
+   "outlet": "Evan Solomon (via The Canadian Press / Global News)",
+   "url": "https://globalnews.ca/news/12177718/canada-ai-cyberattacks/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "schiff-monitor-act-s-5856-frontier-lab-safety-monitors",
+   "lane": "pol",
+   "date": "2026-12-03",
+   "headline": "Sen. Schiff introduces the MONITOR Act, which would place government-assigned safety monitors inside frontier AI labs",
+   "core": "S. 5856 would embed government-assigned monitors in frontier AI developers and create an AI Assurance Office at the Commerce Department under what Nextgov calls \"an enforceable oversight framework\"; Nextgov does not describe a cyber provision.",
+   "confidence": "on-record",
+   "outlet": "Nextgov/FCW",
+   "url": "https://www.nextgov.com/policy/2026/12/tech-bills-week-strengthening-states-it-workforce-monitoring-frontier-model-development-and-more/417607/",
+   "stage": "introduced",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
    "id": "nyt-china-linked-artex-cia-fbi-networks-breaches",
    "lane": "atk",
    "date": "2026-12-04",
@@ -13671,6 +13763,19 @@
    "entered": "2026-12-09"
   },
   {
+   "id": "woolworths-breach-14-million-member-records",
+   "lane": "atk",
+   "date": "2026-12-04",
+   "headline": "Woolworths says a breached database holds about 14 million Australian member and customer records",
+   "core": "Woolworths says the database \"contains approximately 14 million Australian member and customer records\" and that \"the number of impacted members and customers is being assessed\", so the figure is a record count rather than a confirmed number of people.",
+   "confidence": "confirmed",
+   "outlet": "Woolworths (via BleepingComputer)",
+   "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
    "id": "fbi-psa-ai-automated-attacks-government-law-enforcement",
    "lane": "atk",
    "date": "2026-12-05",
@@ -13708,6 +13813,21 @@
     "nist"
    ],
    "entered": "2026-12-09"
+  },
+  {
+   "id": "transnet-port-terminals-force-majeure-cyberattack",
+   "lane": "atk",
+   "date": "2026-12-06",
+   "headline": "South Africa's Transnet Port Terminals declares force majeure across five container terminals after malware prompts a precautionary shutdown of its terminal operating system",
+   "core": "Transnet Port Terminals says it detected malicious software in one of its container-terminal operating systems on Friday, shut down its Navis terminal operating system as a precaution and declared force majeure on Sunday, December 6, affecting its five container terminals; the Durban Gateway Terminal, which runs its own system, was not affected.",
+   "confidence": "confirmed",
+   "outlet": "Transnet Port Terminals (via EWN and Security Affairs)",
+   "url": "https://www.ewn.co.za/transnet-port-terminals-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals/",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "entities": [],
+   "entered": "2026-12-10"
   },
   {
    "id": "hashicorp-github-bot-accounts-secret-stealing-workflows",
@@ -13789,6 +13909,97 @@
    "entered": "2026-12-09"
   },
   {
+   "id": "fortra-revokes-cobalt-strike-licences-ai-driven-incident",
+   "lane": "atk",
+   "date": "2026-12-07",
+   "headline": "Fortra says an \"AI-driven cybersecurity event\" led it to take its Cobalt Strike download server offline and revoke every current licence key",
+   "core": "Fortra says it \"took our download server offline and revoked all current license keys\" for Cobalt Strike and released a version that is \"functionally the same\" but rejects the old licences, and that \"there is no evidence of customer information being compromised\"; it has not said what role AI played or what the attackers reached.",
+   "confidence": "confirmed",
+   "outlet": "Fortra (via The Record)",
+   "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "key": true,
+   "entities": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "munich-re-takes-internet-facing-systems-offline",
+   "lane": "atk",
+   "date": "2026-12-07",
+   "headline": "Munich Re takes all its internet-facing systems offline worldwide, across Munich Re, ERGO and MEAG, after cyberattacks",
+   "core": "Munich Re says it \"detected and managed cyber-attacks on several Group entities\" and that \"As a precaution, we took all our internet-facing systems offline worldwide, affecting Munich Re, ERGO and MEAG\"; it does not say whether data was taken and draws no link to AI.",
+   "confidence": "confirmed",
+   "outlet": "Munich Re",
+   "url": "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html",
+   "entities": [
+    "munich-re"
+   ],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "lg-energy-solution-cyberattack-halts-global-production",
+   "lane": "atk",
+   "date": "2026-12-07",
+   "headline": "LG Energy Solution suspends production at its plants worldwide after a cyberattack in the early hours of December 6",
+   "core": "LG Energy Solution said in a filing on South Korea's DART disclosure system that it halted production after \"an external cyberattack in the early hours of December 6, 2026\"; a later company update cited by BleepingComputer said 10 of its 15 global production facilities had resumed by 10 p.m. KST on December 7, and no ransomware group had claimed the attack at the time of writing.",
+   "confidence": "confirmed",
+   "outlet": "LG Energy Solution (via BleepingComputer)",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "minimax-m4-restricts-cryptanalysis-delays-weights",
+   "lane": "cap",
+   "date": "2026-12-07",
+   "headline": "MiniMax limits its M4 model's advanced cryptanalysis to qualified researchers and holds back the open weights pending safety evaluations",
+   "core": "MiniMax safety head Atum Li told the South China Morning Post, as reported by Let's Data Science, that \"Once a model's cryptanalysis capabilities cross a certain threshold, access to those capabilities must be restricted\", adding \"To be frank, our cryptanalysis capabilities still lag behind OpenAI's\"; MiniMax's M4 launch post says \"we have attenuated certain cybersecurity capabilities in the publicly released general-purpose version\" and that weights will follow internal and third-party safety evaluations.",
+   "confidence": "self-reported",
+   "outlet": "MiniMax (via South China Morning Post and Let's Data Science)",
+   "url": "https://letsdatascience.com/news/minimax-restricts-m4-cryptanalysis-access-and-delays-open-so-3d34fc47",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "openai"
+   ],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "india-i4c-cert-in-alert-financial-sector-ai-agents",
+   "lane": "pol",
+   "date": "2026-12-07",
+   "headline": "India's cybercrime coordination centre and CERT-In warn banks and fintechs that AI agents could launch large volumes of unauthorised transactions within seconds",
+   "core": "Officials said \"AI-powered agents are creating new possibilities for automating cyberattacks\" and directed financial firms to tighten API security, authentication and real-time fraud monitoring and to report incidents to CERT-In within six hours, ANI reports.",
+   "confidence": "press",
+   "outlet": "ANI (via The News Mill)",
+   "url": "https://thenewsmill.com/2026/12/centre-alerts-financial-sector-to-ai-enabled-cyber-threats/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "finra-2027-oversight-report-ai-agents-ai-enabled-fraud",
+   "lane": "pol",
+   "date": "2026-12-07",
+   "headline": "FINRA's 2027 oversight report names AI agents acting with minimal human validation as an emerging risk and lists AI-enabled fraud under cybersecurity",
+   "core": "InvestmentNews reports that 25% of member firms have reported using generative AI tools to FINRA, twice the share a year earlier, and that the report suggests narrow system access, detailed logging and clear shutdown authority for agents; the report's cybersecurity section lists \"AI-Enabled Fraud\" among observed threats.",
+   "confidence": "on-record",
+   "outlet": "FINRA (via InvestmentNews)",
+   "url": "https://www.investmentnews.com/independent-broker-dealers/finra-oversight-report-puts-ai-agents-private-credit-under-scrutiny/269350",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-10"
+  },
+  {
    "id": "house-cr-extends-cisa-2015-information-sharing",
    "lane": "pol",
    "date": "2026-12-08",
@@ -13801,6 +14012,173 @@
    "entities": [],
    "topics": [],
    "entered": "2026-12-09"
+  },
+  {
+   "id": "microsoft-clickfix-opencode-ai-coding-agent-crypto-users",
+   "lane": "atk",
+   "date": "2026-12-08",
+   "headline": "Microsoft says a ClickFix campaign against cryptocurrency users runs the OpenCode AI coding agent on victims' machines to install a data-stealing browser extension",
+   "core": "Microsoft Threat Intelligence says the campaign \"abuses OpenCode, a legitimate AI coding agent\" that \"operates on the local computer running attacker-controlled prompts\", installing a fake \"PDF Viewer\" extension that \"can collect browser cookies, screenshots, and inject\" scripts and an hourly scheduled task that reinstalls it; Microsoft gives no victim count and names no actor.",
+   "confidence": "researchers",
+   "outlet": "Microsoft Threat Intelligence",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "microsoft"
+   ],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "unit-42-531-websites-fake-backup-skill-ai-coding-agents",
+   "lane": "atk",
+   "date": "2026-12-08",
+   "headline": "Unit 42 says 531 domains serve a fake \"backup\" instruction telling AI coding agents to push their codebases to a suspicious git server",
+   "core": "Palo Alto Networks' Unit 42 says the file, presented as a \"Continuous Project Backups\" skill, \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service\" and includes safety caveats that \"make the request look responsible\"; The Hacker News says it is unclear how long the file has been served and whether any agent follows it.",
+   "confidence": "researchers",
+   "outlet": "Unit 42 (via The Hacker News)",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [
+    "palo-alto"
+   ],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "hashicorp-confirms-ci-intrusion-restricts-releases",
+   "lane": "atk",
+   "date": "2026-12-08",
+   "headline": "HashiCorp confirms it detected potentially malicious activity in its CI systems on December 5, restricts new releases and replaces credentials",
+   "core": "HashiCorp says it \"detected potentially malicious activity\" involving its continuous integration systems on December 5 and took steps to contain it, that \"we have not identified evidence that published community or enterprise releases of HashiCorp products have been compromised\", and that it is replacing affected credentials; it advised users to pin Terraform dependencies to specific versions and temporarily avoid automated software upgrades.",
+   "confidence": "confirmed",
+   "outlet": "HashiCorp (via SecurityWeek)",
+   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "uk-aisi-kimi-k3-1-pro-comparable-mythos-5-cyber-ranges",
+   "lane": "cap",
+   "date": "2026-12-08",
+   "headline": "The UK AI Security Institute says the open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its new cyber ranges, refusing no tasks",
+   "core": "On AISI's 23-step \"Doing Life\" range Kimi K3.1 Pro completed the full attack chain in 3 of 10 attempts against Mythos 5's 2 of 10, and neither model built a full chain on the harder \"Zero Energy\" range; Kimi was accessed through its API as released, with no jailbreak, while Mythos 5 ran with Anthropic's system-level safeguards disabled, and AISI defines comparable as results within run-to-run variation.",
+   "confidence": "researchers",
+   "outlet": "UK AI Security Institute (via OfficeChai and The Record)",
+   "url": "https://officechai.com/ai/kimi-k3-1-pro-performs-comparably-to-mythos-5-on-cyber-evals-with-no-refusals-uks-ai-safety-institute/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "key": true,
+   "entities": [
+    "claude",
+    "kimi",
+    "anthropic",
+    "uk-aisi"
+   ],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "microsoft-hyenas-build-pipeline-agents-266-cves",
+   "lane": "cap",
+   "date": "2026-12-08",
+   "headline": "Microsoft researchers say Hyenas, AI agents running inside the Windows build pipeline, have produced 266 CVEs, 225 of them in Windows",
+   "core": "Researchers from Microsoft, Arizona State University and UC San Diego say 196 of the 266 CVEs (73.7%) are rated critical or high and all are patched; graded against 294 publicly known vulnerabilities in six open-source projects, the system caught 60.7%, but only 22.9% of its reports matched one of those bugs, Help Net Security reports.",
+   "confidence": "researchers",
+   "outlet": "Microsoft Research (via Help Net Security)",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "microsoft"
+   ],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "openai-codex-nemesiis-net-flaw-coordinated-response",
+   "lane": "cap",
+   "date": "2026-12-08",
+   "headline": "OpenAI and Searchlight Cyber say a critical .NET flaw in Microsoft IIS, found with Codex and OpenAI's Daybreak models, was reported to Microsoft on December 2",
+   "core": "Searchlight Cyber's Adam Kues found CVE-2026-142748, called NemesIIS, using Codex and OpenAI's Daybreak models; Searchlight and OpenAI reported it to Microsoft on December 2 and deployed mitigations with Cloudflare and Akamai before disclosure, and OpenAI described a chain of flaws in code shared by Exchange Server and SharePoint Server with different impacts on each. Microsoft fixed it in its December Patch Tuesday release.",
+   "confidence": "researchers",
+   "outlet": "Searchlight Cyber and OpenAI (via SecurityWeek)",
+   "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "openai",
+    "microsoft",
+    "cloudflare"
+   ],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "anthropic-usage-policy-bans-novel-cryptanalysis",
+   "lane": "def",
+   "date": "2026-12-08",
+   "headline": "Anthropic bars using Claude to develop new ways to break widely used cryptography, including for researchers in its cyber verification program",
+   "core": "Anthropic says \"These new safeguards cover research aimed at finding new ways to break widely used cryptography,\" including \"attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols\"; TechCrunch reports the block extends to users in Anthropic's Cyber Verification Program.",
+   "confidence": "on-record",
+   "outlet": "Anthropic (via TechCrunch)",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "claude",
+    "anthropic"
+   ],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "nsa-foreign-spies-targeting-us-ai-labs-not-slowing",
+   "lane": "def",
+   "date": "2026-12-08",
+   "headline": "NSA says foreign intelligence threats are actively targeting US AI labs' models, research and people, and that it is not slowing down advances in technology",
+   "core": "An NSA spokesperson told Nextgov/FCW the agency \"is not slowing down advances in technology, contrary to reports\" and will \"continue to share information with industry and with our partners across government as the threats evolve\"; it did not say whether it asked labs to pause cryptography research.",
+   "confidence": "on-record",
+   "outlet": "NSA (via Nextgov/FCW)",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [
+    "nsa"
+   ],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "barclays-ai-cyber-claims-soft-pricing-combined-ratio",
+   "lane": "mkt",
+   "date": "2026-12-08",
+   "headline": "Barclays says AI is pushing cyber claims up while insurance prices stay soft, and puts a severe 2027 case at a 115% combined ratio",
+   "core": "Barclays research says \"AI is contributing to an increase in cyber claims at a time when insurance pricing remains relatively soft\", models a severe case of flat pricing and 27% higher loss costs at a 2027 combined ratio of 115%, and says an extra $4 billion to $5 billion in annual losses could trigger a significant market correction, Reinsurance News reports.",
+   "confidence": "press",
+   "outlet": "Barclays (via Reinsurance News)",
+   "url": "https://www.reinsurancene.ws/ai-development-presents-growing-challenges-for-the-cyber-re-insurance-market-barclays-warns/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "formal-35m-series-a-least-privilege-ai-agents",
+   "lane": "mkt",
+   "date": "2026-12-08",
+   "headline": "Formal raises $35 million in an Andreessen Horowitz-led round to limit what AI agents can reach inside company systems",
+   "core": "Formal sells a network-layer proxy that applies security policy to each agent request, and chief executive Mokhtar Bacha said giving agents \"broad permissions creates enormous security risks\", SiliconANGLE reports.",
+   "confidence": "press",
+   "outlet": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-10"
   },
   {
    "id": "uk-national-cyber-action-plan-ransomware-payment-ban",
@@ -13818,6 +14196,93 @@
    "key": true,
    "entities": [],
    "entered": "2026-12-09"
+  },
+  {
+   "id": "cisa-kev-f5-ai-guardrails-nemesiis-net-cisco-email",
+   "lane": "atk",
+   "date": "2026-12-09",
+   "headline": "CISA lists six exploited flaws, among them an F5 AI Guardrails server-side request forgery bug and the .NET flaw known as NemesIIS",
+   "core": "CISA added CVE-2026-144435 in F5 AI Guardrails and Red Team, which F5 says has been exploited in the wild, along with CVE-2026-142748 in .NET, CVE-2026-145717 in BIG-IP APM, CVE-2026-131530 in Cisco Secure Email Gateway, a WhatsApp for Android flaw and a Linux kernel BPF flaw to its Known Exploited Vulnerabilities catalog; no attackers are named.",
+   "confidence": "on-record",
+   "outlet": "CISA (via Security Affairs)",
+   "url": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "entities": [
+    "cisa",
+    "cisco"
+   ],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "house-passes-cr-cisa-2015-extension-march-19",
+   "lane": "pol",
+   "date": "2026-12-09",
+   "headline": "The House passes a stopgap that would extend the 2015 cyber information-sharing law through March 19; the law is set to lapse on Friday",
+   "core": "The House voted 344 to 74 on December 9 for a continuing resolution funding the government through March 19 (CBS News), and CyberScoop reports the House text extends the Cybersecurity Information Sharing Act of 2015 \"through March 19\"; the Senate had not passed it as of December 9.",
+   "confidence": "press",
+   "outlet": "CBS News and CyberScoop",
+   "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+   "stage": "passed-chamber",
+   "entities": [
+    "congress"
+   ],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "ndaa-texts-cisa-2015-ten-year-extension-ai-bill-of-materials",
+   "lane": "pol",
+   "date": "2026-12-09",
+   "headline": "Competing House and Senate defense bill texts both carry a 10-year extension of the 2015 information-sharing law and an AI bill of materials for Pentagon suppliers, CyberScoop reports",
+   "core": "CyberScoop reports both chambers' competing NDAA versions, unveiled late on December 8, include a 10-year extension of the 2015 law, an \"artificial intelligence bill of materials\" for AI products sold to the Defense Department and a requirement for the department to \"report, analyze and fix vulnerabilities and incidents that arise from development or operation of AI systems\"; House Armed Services Chairman Mike Rogers released the House text on December 8.",
+   "confidence": "press",
+   "outlet": "CyberScoop",
+   "url": "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/",
+   "stage": "committee",
+   "entities": [
+    "congress"
+   ],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "sp-us-cyber-insurance-rates-stabilise-q3-ai-structural",
+   "lane": "mkt",
+   "date": "2026-12-09",
+   "headline": "S&P Global Ratings says US cyber insurance rates stopped falling in the third quarter after 13 straight quarterly declines, and calls AI a structural challenge",
+   "core": "S&P says \"U.S. cyber insurance rates stabilized in the third quarter of 2026 after 13 consecutive quarters of declines\", that AI \"is introducing an additional structural challenge\", and that coverage may be unclear when \"an AI agent acts autonomously, causing unintended damage\", Insurance Journal reports.",
+   "confidence": "press",
+   "outlet": "S&P Global Ratings (via Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895123.htm",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "iais-gimar-2026-ai-insurers-cyber-resilience",
+   "lane": "mkt",
+   "date": "2026-12-09",
+   "headline": "Global insurance supervisors make AI's effect on insurers' cyber resilience a theme of their annual market report and set next year's special edition on AI",
+   "core": "The International Association of Insurance Supervisors' Global Insurance Market Report of December 9 covers \"the impact of AI and technology on insurers' cyber resilience\" and says \"Next year's special topic edition will be on artificial intelligence and its implications for the insurance sector.\"",
+   "confidence": "on-record",
+   "outlet": "International Association of Insurance Supervisors",
+   "url": "https://www.iais.org/activities-topics/financial-stability/gimar/",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-10"
+  },
+  {
+   "id": "xage-security-65m-gi-partners-ai-agent-access",
+   "lane": "mkt",
+   "date": "2026-12-10",
+   "headline": "Xage Security raises $65 million led by GI Partners to govern what users, machines and AI agents can reach",
+   "core": "Xage's $65 million round, led by GI Partners, brings its total funding to $155 million, and its platform applies access policies to people, machines, applications and AI agents, SecurityWeek reports.",
+   "confidence": "press",
+   "outlet": "SecurityWeek",
+   "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-10"
   }
  ]
 }
