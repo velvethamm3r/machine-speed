@@ -66,7 +66,9 @@
           ],
           "items": [
             "openai-codex-nemesiis-net-flaw-coordinated-response",
-            "cisa-kev-f5-ai-guardrails-nemesiis-net-cisco-email"
+            "cisa-kev-f5-ai-guardrails-nemesiis-net-cisco-email",
+            "sophos-artex-exploiting-nemesiis-huntress-3247-servers",
+            "microsoft-emergency-iis-fix-cve-2026-105519-cisa-kev"
           ]
         },
         {
@@ -1028,7 +1030,8 @@
             }
           ],
           "items": [
-            "fortra-revokes-cobalt-strike-licences-ai-driven-incident"
+            "fortra-revokes-cobalt-strike-licences-ai-driven-incident",
+            "fortra-cobalt-strike-cyberattack-ai-assisted-component"
           ]
         },
         {
@@ -1177,7 +1180,8 @@
             }
           ],
           "items": [
-            "crowdstrike-vapor-panda-artex-200-organizations"
+            "crowdstrike-vapor-panda-artex-200-organizations",
+            "crowdstrike-vapor-panda-290-organisations-200-prompts"
           ]
         },
         {
@@ -1780,7 +1784,8 @@
             "iran-plc",
             "fbi-epa-alert-water-wastewater-plc-targeting",
             "csis-iran-water-mapping",
-            "project-watershed-250-texas-water"
+            "project-watershed-250-texas-water",
+            "dragos-turntag-tenth-ics-malware-struvite-llm-assistance"
           ]
         }
       ]

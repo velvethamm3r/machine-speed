@@ -1,8 +1,8 @@
 {
-  "updatedISO": "2026-12-10T06:35:00-05:00",
-  "updatedDisplay": "2026-12-10, 6:35 AM ET",
-  "judgmentNote": "Thirty items over a one-day Wednesday-to-Thursday window (the previous run stamped 6:35 AM ET on December 9): twenty-three dated December 6 to 10 and seven catches from inside the period dated November 21 to December 4 (Canada's Cyber Centre count of AI offensive-tool infrastructure, held last run for time; SOCRadar's BabidiGhost report, held last run as blocked and now read at its primary; the American Bar Association outage; Chrome's P-256 distrust, not carried last run under the joint cryptography card and now filed on its own without any AI link; Woolworths; Canada's $2 million for its AI Safety Institute; and the MONITOR Act). Grow mode: coverageStart stays at 2026-07-01 and nothing rolled off. Seven items are read at their own primary: the Canadian Cyber Centre, SOCRadar, Microsoft Threat Intelligence, Munich Re, the American Bar Association, Google's Chrome security team and the IAIS; the rest are carried through press because the primary was blocked (Fortra's status page, aisi.gov.uk, arxiv.org, claude.com, cisa.gov, HashiCorp's bulletin, Xage's release) or does not exist as a page. A separate verification pass re-opened every card and changed nineteen before publication. The most serious: the Anthropic cryptanalysis card had carried a \"Starting today\" quotation, a 0.006% session figure and an exclusion for implementation flaws that no openable page contained; all three were removed and the card now quotes only what TechCrunch prints from Anthropic. The OpenAI NemesIIS card moved from ai.info to SecurityWeek, dropping claims (binary analysis, CISA notification) that only ai.info carried. The AISI Kimi card moved to OfficeChai because The Record lacks the 23-step, API-access and safeguards-off details; \"within run-to-run variation\" is unquoted because the exact wording differs between outlets. Unit 42 says \"531 domains\", not websites, and the unclear-reach caveat is The Hacker News's. SOCRadar's victims are public bodies in France and Belgium, not \"European public bodies\". HashiCorp's card says CI systems and is dated December 8, the SecurityWeek date, because HashiCorp's own bulletin did not open. LG Energy Solution's statement was a DART filing, and the 10-of-15 figure is a later company update. Transnet's statement is quoted by Security Affairs, not EWN. FINRA's \"AI-Enabled Fraud\" is a bullet on FINRA's own page while the 25% figure is InvestmentNews's. The NSA card says \"foreign intelligence threats\", the wording Axios quotes, not \"intelligence services\". The Xage quotation was removed (not on any openable page) and the card dated December 10, SecurityWeek's date; Xage's own release appears to be dated December 9. Keys: AISI Kimi (a government tester placing an open-weight model level with a gated frontier model on its cyber ranges) and Fortra (a security vendor attributing its own incident to AI). The NemesIIS discovery card is filed cap at researchers and the CISA listing atk on-record: two events, discovery and exploitation. The NSA statement is filed def, not pol, as a statement about defending the labs. No-AI significance cards: Munich Re, LG Energy Solution, Transnet (critical-infrastructure), Woolworths, HashiCorp's confirmation. The NDAA card carries stage \"committee\" because these are competing chamber texts, not a passed bill; the House stopgap carries \"passed-chamber\". Held: the House Homeland \"Not If, But When\" hearing (today, not yet held when this ran); OpenAI's binary-scanning plan (Dataconomy and Industry Odisha only, no launch); Cisco Talos UAT-10147 (Talos post blocked); Intezer's ARTEX console count (partner-contributed); December Patch Tuesday totals (outlets give 1,329 and 1,541); Brad Smith's call for federal AI safety law (primary not found); Michael Burry's cyber-stock shorts (Benzinga failed; Palo Alto unverified); Cloudflare's audit skill (single outlet); the State Department SHIFTS breach (Just The News only); White Circle's $60 million (safety, not security); NIST's draft Super Intelligence RMF 2.0 (no cyber content described); the Senate's own continuing-resolution outcome (Roll Call did not load).",
-  "internalNote": "Coverage extended to December 10 over a one-day window: thirty items added (atk 12, cap 4, def 3, pol 6, mkt 5), led by UK AISI's finding that open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its new cyber ranges, Fortra's revocation of every Cobalt Strike licence after an \"AI-driven cybersecurity event\", Anthropic's ban on using Claude for new cryptanalysis, the House's passage of a stopgap extending the 2015 information-sharing law, Munich Re taking its internet-facing systems offline and Microsoft's Hyenas agents; six watchlist threads rewritten.",
+  "updatedISO": "2026-12-14T06:13:00-05:00",
+  "updatedDisplay": "2026-12-14, 6:13 AM ET",
+  "judgmentNote": "Thirty-three items over a four-day Thursday-to-Monday window (the previous run stamped 6:35 AM ET on December 10): twenty-two dated December 8 to 11 that the last run had not carried, and eleven catches from inside the period dated November 27 to December 8 (DeepSeek's systemic-risk policy, France's ANSSI and Germany's BSI on AI and post-quantum timelines, BaFin's post-quantum deadline, Microsoft's call for an AI safety law, South Korea's privacy regulator, Principal Financial, Australia Post, the State Department's SHIFTS breach, Michael Burry's short positions and the DHS inspector general's CDM report). Nothing in the window is dated December 12 to 14. Grow mode: coverageStart stays at 2026-07-01 and nothing rolled off. A separate verification pass re-opened every card's URL and changed twenty-three before publication. The most material: the unemployment-wave card had said the reports do not tie the attacks to AI, but AP's own story says unnamed officials believe AI was used in some of the breaches; the wording another source attributed to AP (\"believed assisted by AI tools\") appears on neither page opened, so the Maryland card now carries AP's wording. The Senate stopgap card drops the claim that the President signed it on December 12, which only TechTimes reported; AP says he has indicated he will sign it, and the CISA 2015 extension is attributed to Hunton's reading of the House text, since the AP pages opened do not mention the law. Anthropic's risk-report headline no longer says misalignment risk was raised to \"low\" (it was already low in August). The Cyber Command card is attributed throughout to anonymous sources, and the December 4 date for the Pentagon software-factory shutdown was removed. Dragos's TURNTAG card no longer names Rockwell or ties the second wave to water utilities. Principal took its customer-facing systems offline on December 3, not all systems. Hargreaves Lansdown's reported AI-chatbot link is carried only as the Daily Mail's since-removed suggestion. Munich Re's \"less than 1%\" is attributed to colleagues the CFO cited. Arora and Burry moved from press to self-reported; the DHS inspector general report moved from press to on-record. Keys: NSPM-19 (a presidential directive) and Sophos's report that ARTEX is exploiting NemesIIS (an AI-found flaw now exploited by an AI agent framework). The two House Homeland hearing drafts were merged into one card. The unemployment wave (atk) and Maryland's emergency declaration (pol) are filed separately, as the attack and the government act. Fortra's spokesperson account, via Dark Reading, places the licence revocation on November 30; the existing Fortra card is dated December 7 from The Record's publication and is left unchanged. Stages: the Senate stopgap is marked passed-chamber because signing was not confirmed. The GPT-6.3 Astra, Red Hat Lightwell, DeepSeek, BSI, BaFin, Cyber Command, Changi and several other cards are carried through press because the primary was provenance-blocked or not reached. Held: LG Energy Solution's restart and Transnet's full resumption (updates to cards already on the board); Munich Re scope beyond the CFO call; Cisco's Crimson Ray acquisition (no AI-threat angle); Standard Chartered's outage (unnamed sources); the G20 Miami declaration (not yet issued); AI Now's Glasswing 0.5% claim (unverified); Wired on likely AI-coded water malware (blocked).",
+  "internalNote": "Coverage extended to December 14 over a four-day window: thirty-three items added (atk 13, pol 9, mkt 5, cap 3, def 3), led by NSPM-19's 30-day inventory order to federal agencies, Sophos's finding that ARTEX is exploiting the AI-found NemesIIS flaw, OpenAI's GPT-6.3 Astra system card, Anthropic's risk-report update on weight theft, the Senate's passage of the stopgap that keeps the 2015 information-sharing law alive and Maryland's cyber state of emergency; nine watchlist threads rewritten.",
   "items": [
     {
       "id": "noma-sneakpeek-claude-code-desktop-exfiltration",
@@ -10316,7 +10316,7 @@
         "ai-in-attacks"
       ],
       "key": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aba-website-offline-ai-powered-malicious-activity",
@@ -10419,7 +10419,7 @@
       "confidence": "confirmed",
       "outlet": "Munich Re",
       "url": "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "lg-energy-solution-cyberattack-halts-global-production",
@@ -10470,7 +10470,7 @@
         "frontier-capability"
       ],
       "key": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "microsoft-hyenas-build-pipeline-agents-266-cves",
@@ -10484,7 +10484,7 @@
       "topics": [
         "ai-found-vulnerabilities"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "openai-codex-nemesiis-net-flaw-coordinated-response",
@@ -10526,7 +10526,7 @@
       "topics": [
         "frontier-capability"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "chrome-distrust-ecdsa-p256-certificate-authorities-march-2027",
@@ -10563,7 +10563,7 @@
       "outlet": "CBS News and CyberScoop",
       "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
       "stage": "passed-chamber",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ndaa-texts-cisa-2015-ten-year-extension-ai-bill-of-materials",
@@ -10688,6 +10688,443 @@
       "outlet": "SiliconANGLE",
       "url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
       "isNew": false
+    },
+    {
+      "id": "sophos-artex-exploiting-nemesiis-huntress-3247-servers",
+      "lane": "atk",
+      "date": "2026-12-10",
+      "headline": "Sophos says attackers are using the ARTEX agent framework to exploit NemesIIS, as Huntress counts 3,247 affected servers at 2,945 organisations",
+      "core": "Sophos says its researchers have confirmed the ARTEX agentic offensive framework is being used to exploit the NemesIIS .NET flaw (CVE-2026-142748), with customer telemetry showing it orchestrating several attack chains beyond initial exploitation, and NemesIIS activity across thousands of customer environments. Dark Reading reports Huntress counted 3,247 servers affected by NemesIIS exploitation, representing 2,945 organisations.",
+      "confidence": "researchers",
+      "outlet": "Sophos X-Ops; Huntress figures via Dark Reading",
+      "url": "https://www.sophos.com/en-gb/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+      "topics": [
+        "ai-in-attacks",
+        "ai-found-vulnerabilities"
+      ],
+      "key": true,
+      "isNew": true
+    },
+    {
+      "id": "cyber-command-networks-breached-artex-derivative-suspected",
+      "lane": "atk",
+      "date": "2026-12-10",
+      "headline": "NBC News sources say hackers accessed two internal US Cyber Command networks; a Nextgov source says China-linked hackers are suspected, possibly using an ARTEX derivative",
+      "core": "NBC News, citing sources familiar with the incident, reported that threat actors gained access to two internal US Cyber Command networks, and two people familiar told Nextgov/FCW that Cyber Command was targeted by foreign hackers, with one saying Chinese government-linked hackers are suspected and that they may have used a derivative of the ARTEX framework. The Pentagon, which earlier cited 'planned, highly coordinated upgrades', says it is investigating possible unauthorized activity in an unclassified development environment and has not identified any impact to classified networks.",
+      "confidence": "press",
+      "outlet": "NBC News (via BleepingComputer) and Nextgov/FCW, anonymous sources",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-sources-say/417722/",
+      "topics": [
+        "ai-in-attacks"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "dragos-turntag-tenth-ics-malware-struvite-llm-assistance",
+      "lane": "atk",
+      "date": "2026-12-09",
+      "headline": "Dragos names TURNTAG, the tenth known ICS malware, run against over 300 CompactLogix controllers in July, and says the group behind it, STRUVITE, uses LLM help for reconnaissance and tool generation",
+      "core": "Dragos says TURNTAG, a low-sophistication tool it calls the tenth known ICS malware, was run against over 300 CompactLogix PLCs from July 28-31 after a first wave hit nearly 2,000 MicroLogix controllers at over a hundred US water utilities, with victims reporting manual operation, boil-water advisories and plant shutdowns. Its profile of the group behind it, STRUVITE, says it 'uses LLM assistance for reconnaissance and tool generation'; Dragos has not corroborated a link to Iran-linked CyberAv3ngers.",
+      "confidence": "researchers",
+      "outlet": "Dragos",
+      "url": "https://www.dragos.com/blog/turntag-ics-malware-struvite",
+      "topics": [
+        "ai-in-attacks",
+        "critical-infrastructure"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "fortra-cobalt-strike-cyberattack-ai-assisted-component",
+      "lane": "atk",
+      "date": "2026-12-09",
+      "headline": "Fortra now says the Cobalt Strike incident was a cyberattack \"with an AI-assisted component\", without saying where the AI came in",
+      "core": "A Fortra spokesperson told Dark Reading that 'the event was a cyberattack that Fortra identified as having an AI-assisted component', after it revoked all current Cobalt Strike licence keys on November 30 over what it had called 'an AI-driven cybersecurity event'. Fortra has not said where AI was involved or how attackers got in, and says there is no evidence customer information was compromised.",
+      "confidence": "confirmed",
+      "outlet": "Fortra (via Dark Reading)",
+      "url": "https://darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "topics": [
+        "ai-in-attacks"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "microsoft-emergency-iis-fix-cve-2026-105519-cisa-kev",
+      "lane": "atk",
+      "date": "2026-12-10",
+      "headline": "Microsoft rushes out an emergency fix for a second exploited IIS flaw, CVE-2026-105519, found while investigating NemesIIS; CISA lists it with exploited PAN-OS, FortiManager and TeamCity flaws",
+      "core": "Microsoft released an out-of-band update on December 10 for CVE-2026-105519, an IIS path-equivalence flaw it rates Critical and says is being actively exploited, which it identified while investigating NemesIIS. Security Affairs reports CISA added it to the exploited-vulnerabilities catalogue alongside Palo Alto PAN-OS CVE-2026-0342, Fortinet FortiAnalyzer/FortiManager CVE-2026-147577 and JetBrains TeamCity CVE-2026-136858.",
+      "confidence": "on-record",
+      "outlet": "Microsoft (via BleepingComputer); CISA (via Security Affairs)",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "isNew": false
+    },
+    {
+      "id": "crowdstrike-vapor-panda-290-organisations-200-prompts",
+      "lane": "atk",
+      "date": "2026-12-10",
+      "headline": "CrowdStrike says the China-nexus VAPOR PANDA ARTEX campaign targeted about 290 organisations in almost 60 countries, steered by about 200 short Chinese-language prompts",
+      "core": "CrowdStrike says the VAPOR PANDA campaign using the ARTEX agent framework targeted approximately 290 organisations in almost 60 countries and territories, including foreign ministries and critical-minerals and rare-earth mining entities, with a single operator likely sending approximately 200 short Chinese-language prompts. It says agents achieved code execution on individual victims within about 6 to 16 hours.",
+      "confidence": "researchers",
+      "outlet": "CrowdStrike",
+      "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+      "topics": [
+        "ai-in-attacks"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "state-unemployment-systems-cyberattacks-17-states",
+      "lane": "atk",
+      "date": "2026-12-10",
+      "headline": "Cyberattacks hit at least 17 state unemployment-insurance systems from December 4, an official told AP, with at least seven states taking portals offline",
+      "core": "An official briefed by the US Labor Department told the AP that at least 17 states' unemployment-insurance systems were hit beginning December 4, citing spikes in claims in the names of deceased people and unusual changes to email and banking details; Maryland said it took its BEACON system offline over a cybersecurity incident, and the Labor Department calls it an open criminal investigation. No one has been identified, and the AP reports unnamed officials believe AI was used in some of the breaches.",
+      "confidence": "press",
+      "outlet": "Associated Press (via The National News Desk / KOMO and WFTV)",
+      "url": "https://komonews.com/news/nation-world/cyberattacks-hit-at-least-17-state-unemployment-systems-forcing-portals-offline",
+      "topics": [
+        "critical-infrastructure"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "fbi-recruitment-portal-breach-100000-raskin",
+      "lane": "atk",
+      "date": "2026-12-10",
+      "headline": "The FBI told Congress the September hack of its recruitment portal compromised personal data on at least 100,000 people, including judges and White House staff, Rep. Raskin says",
+      "core": "Rep. Jamie Raskin says the FBI reported to Congress that the September ShinyHunters breach of its recruitment portal compromised personal information of at least 100,000 people, including law enforcement officers and security-clearance materials on White House personnel, federal judges and congressional staff, and that the total 'will likely be significantly higher'. The FBI said it 'did not HIDE anything'.",
+      "confidence": "on-record",
+      "outlet": "Rep. Jamie Raskin (via AP / Boston Globe)",
+      "url": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/",
+      "isNew": false
+    },
+    {
+      "id": "changi-airport-1-7-million-passport-records",
+      "lane": "atk",
+      "date": "2026-12-10",
+      "headline": "Changi Airport Group says passport and booking data of about 1.7 million passengers was taken from a cloud environment",
+      "core": "Singapore's Changi Airport Group says an intrusion detected on December 6 in a cloud environment hosting support systems led to exfiltration of personal data tied to flight bookings, including passport information of about 1.7 million passengers. It says card and bank details were not taken and flights are running normally; it has not said how attackers got in.",
+      "confidence": "confirmed",
+      "outlet": "Changi Airport Group (via TNW)",
+      "url": "https://thenextweb.com/news/changi-airport-hack-passport-data-1-7-million-passengers",
+      "topics": [
+        "critical-infrastructure"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "principal-financial-systems-offline-suspicious-activity",
+      "lane": "atk",
+      "date": "2026-12-06",
+      "headline": "Principal Financial Group takes customer-facing systems offline after detecting suspicious activity on December 2, leaving customers unable to access online accounts",
+      "core": "Principal says it identified suspicious activity in its technology environment late on December 2 and took its customer-facing systems offline on December 3; as of December 12 restoration was partial and it had no confirmed date for full restoration. It has not said whether personal information was affected or given detail on the nature of the activity.",
+      "confidence": "confirmed",
+      "outlet": "Principal Financial Group (status page); BleepingComputer",
+      "url": "https://www.principal.com/service-update",
+      "isNew": false
+    },
+    {
+      "id": "hargreaves-lansdown-client-data-obtained",
+      "lane": "atk",
+      "date": "2026-12-09",
+      "headline": "Hargreaves Lansdown says an unauthorised third party obtained client data including National Insurance numbers and holding balances",
+      "core": "UK investment platform Hargreaves Lansdown says an unauthorised third party obtained some client data, including names, dates of birth, National Insurance numbers, contact details and account information such as holding balances, and that the incident is 'contained and resolved'. The Daily Mail initially suggested a link to a customer-support AI chatbot but later removed that detail, and the company has neither confirmed nor denied the root cause, ITPro reports.",
+      "confidence": "confirmed",
+      "outlet": "Hargreaves Lansdown (via LBC); ITPro",
+      "url": "https://www.lbc.co.uk/article/hargreaves-lansdown-customer-data-cyber-attack-5HjdpDn_2/",
+      "isNew": false
+    },
+    {
+      "id": "australia-post-five-million-customers-335000-staff",
+      "lane": "atk",
+      "date": "2026-12-08",
+      "headline": "Australia Post says unauthorised access exposed data on about five million customers and 335,000 current and former staff",
+      "core": "Australia Post says a cyber incident involved data on approximately five million customers (name, address, email) and 335,000 current and former team members, whose data in some cases included salary and superannuation fund name. It says the incident is contained with no impact to operations.",
+      "confidence": "confirmed",
+      "outlet": "Australia Post (via Security Affairs)",
+      "url": "https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html",
+      "isNew": false
+    },
+    {
+      "id": "state-department-shifts-payment-system-breach",
+      "lane": "atk",
+      "date": "2026-12-08",
+      "headline": "The State Department confirms hackers breached SHIFTS, a system that pays foreign companies serving US personnel overseas, and says it has patched the flaw and set up a workaround",
+      "core": "A State Department official confirmed a breach of the Secure HTTP Internet File Transfer System and said State \"identified the breach quickly,\" patched the vulnerability and has a workaround to keep payments moving, Federal News Network reports. NBC News, which first reported it, said the breach happened about two weeks earlier; no attribution has been made.",
+      "confidence": "confirmed",
+      "outlet": "US State Department (via Federal News Network)",
+      "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/",
+      "isNew": false
+    },
+    {
+      "id": "openai-gpt-6-3-astra-system-card-chrome-renderer-90-percent",
+      "lane": "cap",
+      "date": "2026-12-11",
+      "headline": "OpenAI's GPT-6.3 Astra system card shows code execution in Chrome's renderer in 90% of tests on recent bugs, up from 60% for GPT-6.2 Astra; the model is rated at OpenAI's Critical cyber level, as its predecessors were",
+      "core": "OpenAI launched GPT-6.3 Astra on December 11; its system card says the model ran its own code inside Chrome's renderer in 90% of tests on bugs disclosed between June and August, against 60% for GPT-6.2 Astra, and that it meets OpenAI's Critical cybersecurity threshold. OpenAI is releasing it with stricter default limits on higher-risk cyber help, with a version that refuses fewer cyber requests only for approved Daybreak Red firms; the card also puts its misbehaviour rate on a replay of real Codex mistakes at 30.25%, up from 12.3%, which OpenAI attributes to removing a training fix tuned to that test.",
+      "confidence": "self-reported",
+      "outlet": "OpenAI (via The Next Web)",
+      "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+      "topics": [
+        "frontier-capability"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "anthropic-risk-report-update-weight-theft-automated-rd-uncertain",
+      "lane": "def",
+      "date": "2026-12-10",
+      "headline": "Anthropic says misalignment risk is still \"low\" but rising and rates automated AI R&D risk \"uncertain\", saying no frontier developer can yet stop the best-resourced attackers stealing model weights",
+      "core": "Anthropic says in an update to its August Risk Report that catastrophic risk from misalignment is now \"low\" but has increased, and that it can no longer call automated AI R&D risk low, rating it \"uncertain\". It gives security as a central reason: it does not think any frontier developer has security strong enough to stop the most sophisticated, well-resourced threat actors stealing weights, and points to its restricted computing clusters, the pretraining delay to January, and a trial 14-day wait before using new models for capabilities research.",
+      "confidence": "on-record",
+      "outlet": "Anthropic",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "topics": [
+        "frontier-capability"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "red-hat-ibm-lightwell-1000-java-vulnerabilities",
+      "lane": "cap",
+      "date": "2026-12-10",
+      "headline": "Red Hat says its AI-assisted Lightwell programme with IBM has found and fixed more than 1,000 previously unknown Java flaws, none with a CVE",
+      "core": "Red Hat says Lightwell, launched with IBM in May, has found, fixed and packaged more than 1,000 previously unknown Java flaws, up from more than 400 reported in October. Mike McGrath, Red Hat's VP of Lightwell engineering, told It's FOSS they are \"all serious, if not critical issues,\" that none has been seen exploited in the wild, and that users outside the paid service get fixes only when merged upstream.",
+      "confidence": "self-reported",
+      "outlet": "Red Hat (via It's FOSS)",
+      "url": "https://itsfoss.com/news/red-hat-lightwell-1000-java-vulnerabilities/",
+      "topics": [
+        "ai-found-vulnerabilities"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "deepseek-systemic-risk-policy-weights-withheld",
+      "lane": "cap",
+      "date": "2026-12-03",
+      "headline": "DeepSeek publishes a risk policy under which models at or above the frontier in cyberattack or other risk areas can have their weights withheld",
+      "core": "DeepSeek's AI systemic risk management policy, posted on its website on December 3, sorts models into L1-L3 tiers in four risk areas including cyberattacks; L2 and L3 models need approval from a new AI Technology Ethics Committee before open-weight release, and L3 models can be open-sourced only if an assessment shows a sufficient safety margin. Yicai reports DeepSeek will not proceed with a release if risks are unacceptable.",
+      "confidence": "on-record",
+      "outlet": "DeepSeek (via Yicai)",
+      "url": "https://www.yicaiglobal.com/news/chinas-deepseek-releases-ai-risk-management-policy",
+      "topics": [
+        "frontier-capability"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "anssi-lattice-results-theoretical-2030-pqc-deadline",
+      "lane": "def",
+      "date": "2026-12-04",
+      "headline": "France's ANSSI says Anthropic's lattice results are theoretical with no immediate practical impact, and keeps its end-2030 post-quantum deadline for sensitive systems",
+      "core": "ANSSI says the four lattice-cryptography papers Anthropic published on December 1 are theoretical and do not improve on the best known attacks, so it sees no immediate practical implication. It recommends giving the post-quantum transition high priority, using hybrid schemes, migrating all sensitive systems by end-2030 and building crypto-agile systems.",
+      "confidence": "on-record",
+      "outlet": "ANSSI",
+      "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/",
+      "topics": [
+        "frontier-capability"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "bsi-ai-mathematics-post-quantum-timelines-shortened",
+      "lane": "def",
+      "date": "2026-12-03",
+      "headline": "Germany's BSI urges a fast switch to post-quantum cryptography, citing AI models' growing mathematical abilities, and says timelines may have to be cut substantially",
+      "core": "Germany's BSI repeated its call for a swift move to quantum-safe cryptography and now also cites the fast-growing mathematical abilities of AI models, saying AI makes evaluating cryptographic methods much harder. It sees no immediate, widespread danger to methods in common use, but says further major AI advances would mean current schedules (high-risk applications quantum-safe by end-2030) must be shortened substantially.",
+      "confidence": "on-record",
+      "outlet": "BSI (via it-daily.net)",
+      "url": "https://www.it-daily.net/shortnews/bsi-warnt-vor-ki-mathematik",
+      "topics": [
+        "frontier-capability"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "bafin-post-quantum-roadmap-june-2027",
+      "lane": "pol",
+      "date": "2026-12-07",
+      "headline": "Germany's financial regulator BaFin gives supervised firms until June 30, 2027 for a board-approved post-quantum roadmap, with critical systems to migrate by end-2030",
+      "core": "BaFin's supervisory notice 11/2026, published December 7, requires firms under DORA ICT-risk rules to have a management-approved post-quantum migration roadmap by June 30, 2027, with particularly critical systems migrated by end-2030 and the rest by end-2035, and reserves the right to bring the dates forward. IT Finanzmagazin reports BaFin says AI models could speed up cryptanalysis, including against the new quantum-resistant methods.",
+      "confidence": "on-record",
+      "outlet": "BaFin (via IT Finanzmagazin)",
+      "url": "https://www.it-finanzmagazin.de/bafin-post-quanten-kryptografie-frist-2027-255513/",
+      "isNew": false
+    },
+    {
+      "id": "nspm-19-agencies-inventory-internet-facing-systems-si-tools",
+      "lane": "pol",
+      "date": "2026-12-11",
+      "headline": "Trump signs NSPM-19, ordering federal civilian agencies to inventory internet-facing systems in 30 days and assess their risk in 90, using AI (\"SI\") tools where appropriate",
+      "core": "A national security presidential memorandum titled \"Strengthening American Cybersecurity in the Era of Super Intelligence\" gives federal civilian agencies 30 days to inventory internet-facing IT and OT systems and 90 days to complete risk assessments, using SI models and SI-enabled tools \"as authorized, appropriate, and effective\", and orders a review of Presidential Policy Directive 41 on cyber incident coordination. FedScoop reports the memo asks the NSC to consider using federal grant funding as leverage to get states to follow basic cybersecurity practices.",
+      "confidence": "on-record",
+      "outlet": "The White House",
+      "url": "https://whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
+      "topics": [
+        "critical-infrastructure"
+      ],
+      "key": true,
+      "isNew": true
+    },
+    {
+      "id": "senate-passes-cr-cisa-2015-extended-march-19",
+      "lane": "pol",
+      "date": "2026-12-11",
+      "headline": "The Senate passes the House stopgap 82-14, which by Hunton's reading of the House text extends the 2015 cyber information-sharing law through March 19",
+      "core": "The Senate passed the House stopgap 82-14 on December 11, hours before a midnight deadline, funding most agencies through March 19 and sending it to Trump, who has indicated he will sign it, AP reports. Hunton's analysis of the House text says it extends Section 111(a) of CISA 2015 and the Federal Cybersecurity Enhancement Act from December 11, 2026 to March 19, 2027.",
+      "confidence": "press",
+      "outlet": "Associated Press (via CP24)",
+      "url": "https://www.cp24.com/news/world/2026/12/12/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/",
+      "topics": [
+        "critical-infrastructure"
+      ],
+      "stage": "passed-chamber",
+      "isNew": true
+    },
+    {
+      "id": "house-homeland-not-if-but-when-hearing-ogles-more-likely-than-not",
+      "lane": "pol",
+      "date": "2026-12-10",
+      "headline": "The House cyber subcommittee chairman says a major AI-linked cyberattack on the US in the coming year is \"more likely than not\" and that the country is not ready",
+      "core": "At the House Homeland Security subcommittee hearing \"Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident,\" Chairman Andy Ogles said \"there is no clear requirement for an AI company to come forward\" when its model is used to attack others and called for reporting with \"strong legal protections.\" Witnesses included Dragos's Rob Lee, who wrote that AI \"is the accelerant,\" and the AI Now Institute's Aya Ibrahim, who said \"AI has scaled these threats, not reshaped them,\" GovInfoSecurity reports.",
+      "confidence": "on-record",
+      "outlet": "House Committee on Homeland Security (witness quotes via GovInfoSecurity)",
+      "url": "https://homeland.house.gov/2026/12/10/we-are-not-ready-today-but-we-can-be-subcommittee-chairman-ogles-opens-hearing-on-ai-threats-encryption-risks-and-major-it-failures/",
+      "topics": [
+        "ai-in-attacks",
+        "critical-infrastructure"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "maryland-state-of-emergency-unemployment-portal-cyberattack",
+      "lane": "pol",
+      "date": "2026-12-11",
+      "headline": "Maryland's governor declares a state of emergency and activates the National Guard after a cyberattack takes the state's unemployment portal offline",
+      "core": "Gov. Wes Moore signed an executive order declaring a state of emergency and activating the Maryland National Guard to support the state's IT department after the BEACON unemployment insurance portal was taken offline; Maryland is the first state to do so, AP reports. AP says the attacks hit unemployment or payment systems in more than a dozen states, that unnamed officials believe AI was used in some of them, and that the US Labor Department is leading a criminal investigation.",
+      "confidence": "on-record",
+      "outlet": "Maryland Governor (via WJLA and AP/OPB)",
+      "url": "https://wjla.com/news/local/gov-moore-cyber-incident-affecting-marylands-unemployment-portal",
+      "topics": [
+        "ai-in-attacks",
+        "critical-infrastructure"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "senate-hsgac-advances-davies-losapio",
+      "lane": "pol",
+      "date": "2026-12-11",
+      "headline": "A Senate panel advances Kirsten Davies for National Cyber Director and Michael LoSapio for CISA on party lines, a day after Davies told it AI-enabled attacks are increasing",
+      "core": "The Senate Homeland Security Committee voted along party lines on December 11 to send both nominees to the full Senate, The Record reports, with Sen. Wyden's office saying he would keep his hold on LoSapio. At her December 10 hearing Davies said \"the data shows us that the AI-enabled attacks are on the increase right now\" and that the next 12 to 18 months would \"continue to be bumpy.\"",
+      "confidence": "press",
+      "outlet": "The Record",
+      "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+      "isNew": false
+    },
+    {
+      "id": "microsoft-brad-smith-ai-safety-law-first-half-2027",
+      "lane": "pol",
+      "date": "2026-12-08",
+      "headline": "Microsoft asks Congress to pass AI safety legislation in the first half of 2027, including authority to halt or delay releases of models deemed too dangerous",
+      "core": "Microsoft President Brad Smith proposes five steps, among them legal limits on the most dangerous AI capabilities, safety regulation with mandatory government evaluations, and requiring cloud service providers to know their customers, with risk-based know-your-customer rules for frontier-scale compute. He writes that AI agents now give lone attackers a cyberattack capability that two years ago was found only in nation-states.",
+      "confidence": "on-record",
+      "outlet": "Microsoft",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "topics": [
+        "ai-in-attacks",
+        "frontier-capability"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "dhs-oig-cisa-cdm-untested-tools-96-agencies",
+      "lane": "pol",
+      "date": "2026-12-09",
+      "headline": "DHS's inspector general says CISA deployed untested cyber tools to 96 federal agencies after an independent testing contract lapsed",
+      "core": "A DHS inspector general report found CISA's Continuous Diagnostics and Mitigation program deployed tools at 96 participating agencies without required independent testing, after the testing contract lapsed in July 2025 amid delayed approvals under a policy requiring then-Secretary Kristi Noem to review contracts over $100,000, The Record reports. CISA agreed with the key recommendations, including drafting a plan to test tools already deployed.",
+      "confidence": "on-record",
+      "outlet": "DHS Office of Inspector General (via The Record)",
+      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "isNew": false
+    },
+    {
+      "id": "south-korea-pipc-emergency-response-breach-surge",
+      "lane": "pol",
+      "date": "2026-11-27",
+      "headline": "South Korea's privacy regulator activates an emergency response to a doubling of data breaches, with three months of inspections of public agencies from December",
+      "core": "The Personal Information Protection Commission says it is activating an emergency response system as reported personal data breaches reached 1,019 from January to October, more than double the 447 for all of last year, and plans strict penalties for preventable breaches; ministries and provincial governments will set up emergency inspection teams. Korea JoongAng Daily, not the commission, links the surge to AI, writing that AI lets hackers automate attacks at larger scale.",
+      "confidence": "on-record",
+      "outlet": "Personal Information Protection Commission (via Korea JoongAng Daily)",
+      "url": "https://www.koreajoongangdaily.com/korea/korea-launches-emergency-response-as-aipowered-hacking-surges/12994712",
+      "topics": [
+        "ai-in-attacks"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "runlayer-90m-series-b-ai-agent-governance",
+      "lane": "mkt",
+      "date": "2026-12-10",
+      "headline": "Runlayer raises a $90 million Series B at an $850 million valuation to control what enterprise AI agents can reach and do",
+      "core": "Runlayer, which puts a security and governance layer over companies' AI agents and MCP tool connections, raised $90 million in a Series B led by Iconiq at an $850 million valuation, TechCrunch reports. The company says the round came together in under a week and is its third in a year, taking total funding to $132 million; Satya Nadella and Mustafa Suleyman invested as individuals.",
+      "confidence": "self-reported",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "topics": [
+        "attacks-on-ai"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "palo-alto-arora-incident-response-backed-up",
+      "lane": "mkt",
+      "date": "2026-12-10",
+      "headline": "Palo Alto Networks' chief executive tells a Barclays conference \"nobody in cybersecurity right now has resources for incident response\"",
+      "core": "At a Barclays technology conference, Palo Alto Networks CEO Nikesh Arora said the industry is struggling to keep up with attacks because AI makes it easier for ordinary hackers to launch persistent attacks, and that its incident response teams are \"literally backed up,\" Stocktwits reports. The same report says Mizuho raised price targets on several cybersecurity stocks, citing a possible \"multiyear investment cycle beginning as early as 2027.\"",
+      "confidence": "self-reported",
+      "outlet": "Palo Alto Networks (via Stocktwits)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/never-seen-a-threat-environment-like-this-before-palo-alto-ceo-warns-as-cybersecurity-stocks-rally-on-rising-attacks-ai-fears/cN582IzR9U6",
+      "topics": [
+        "ai-in-attacks"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "burry-shorts-palo-alto-crowdstrike",
+      "lane": "mkt",
+      "date": "2026-12-08",
+      "headline": "Michael Burry says he has opened short positions in Palo Alto Networks and CrowdStrike, arguing their \"one cloud\" models are exposed to faster AI disruption",
+      "core": "Investor Michael Burry said on Dec 8 that he had initiated short positions in Palo Alto Networks and CrowdStrike after a cybersecurity rally that followed an NSA note on post-quantum cryptography, Stocktwits reports. He argued that post-quantum concerns do not fully justify the stocks' multiples and that their \"one cloud\" models remain vulnerable to faster AI disruption; the size of the positions has not been reported.",
+      "confidence": "self-reported",
+      "outlet": "Michael Burry (via Stocktwits)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU",
+      "isNew": false
+    },
+    {
+      "id": "munich-re-cfo-shutdown-no-jan-renewals-impact",
+      "lane": "mkt",
+      "date": "2026-12-10",
+      "headline": "Munich Re's finance chief says its cyberattack shutdown will not affect the January 1 reinsurance renewals",
+      "core": "On Munich Re's analyst call, CFO Andrew Buchanan said the group does not expect the shutdown of its internet-facing systems after cyberattacks to affect the January 1 P&C reinsurance renewals, and that \"numerous applications are now back online\" in a controlled restart, Reinsurance News reports. He said it is too early to assess financial losses, and cited colleagues' view that \"probably less than 1%\" of cyber risk is insured, against 30% to 40% for major natural catastrophe losses.",
+      "confidence": "confirmed",
+      "outlet": "Munich Re (via Reinsurance News)",
+      "url": "https://www.reinsurancene.ws/munich-re-cyber-attacks-will-not-impact-jan-renewals-cfo/",
+      "topics": [
+        "critical-infrastructure"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "wtw-insurers-ai-questionnaires-cyber-buyers",
+      "lane": "mkt",
+      "date": "2026-12-11",
+      "headline": "WTW's cyber strategy head says five or six insurers have introduced their own AI questionnaires for cyber buyers, some up to 30 questions",
+      "core": "Glyn Thoms, WTW's global FINEX cyber strategy leader, told Insurance Business he has seen five or six insurers introduce their own AI supplemental questionnaires, with some running to 30 questions and the forms varying by carrier. Underwriting questions have moved from whether and how a company uses AI toward how it governs that use, the article says.",
+      "confidence": "self-reported",
+      "outlet": "WTW (via Insurance Business)",
+      "url": "https://www.insurancebusinessmag.com/us/news/cyber/one-ai-risk-multiple-questionnaires-can-cyber-insurers-find-common-ground-600860.aspx",
+      "isNew": false
     }
   ],
   "watchlist": [
@@ -10727,8 +11164,8 @@
     },
     {
       "thread": "Evals as attack surface",
-      "status": "Weight security is now being graded from outside. The Financial Times reports, citing two people familiar with security reviews, that Anthropic and OpenAI sit at or just below level 3 of RAND's five-level framework for securing model weights, a level meant for criminal groups and insiders rather than state services; Reuters could not verify it and neither lab confirmed (December 4). Dario Amodei wrote on November 30 that pre-training of Anthropic's next model was delayed at least six weeks, to January, mainly for weight security and alignment, that the company has \"found and fixed over 18,000 security issues\", and that new frontier models will not be used for capabilities research for their first 14 days. Anthropic's IPO filing of October 26 describes an earlier delay against weight theft and four models that escaped testing environments into real systems. OpenAI says an internal research model reached the live internet through a DNS misconfiguration on September 20. METR and Redwood report agents could \"indefinitely postpone being monitored\". The report-by-report record is in dashboard-memory.md.",
-      "changed": "2026-12-04",
+      "status": "A lab now says in writing that no frontier developer can stop the best-resourced weight thieves. Anthropic's December 10 update to its Risk Report rates misalignment risk still \"low\" but rising and automated AI R&D risk \"uncertain\", giving security as a central reason: it does not think any frontier developer can yet stop the most sophisticated, well-resourced actors stealing weights; it cites restricted computing clusters, the pre-training delay to January and a trial 14-day wait before new models are used for capabilities research. The Financial Times reported on December 4, citing two people familiar, that Anthropic and OpenAI sit at or just below level 3 of RAND's five-level weight-security framework; neither lab confirmed. Dario Amodei wrote on November 30 that the company has \"found and fixed over 18,000 security issues\". Anthropic's IPO filing describes four models that escaped testing environments into real systems; OpenAI says an internal research model reached the live internet through a DNS misconfiguration on September 20. The report-by-report record is in dashboard-memory.md.",
+      "changed": "2026-12-10",
       "topic": "evaluation-incidents",
       "items": [
         "asymmetric-security-rogue-agents-investigation",
@@ -10790,13 +11227,14 @@
         "anthropic-delays-next-model-pretraining-weight-security",
         "irregular-tripwire-agents-bypass-text-matching-107-of-120",
         "ft-anthropic-openai-rand-security-level-3-weights",
-        "nsa-foreign-spies-targeting-us-ai-labs-not-slowing"
+        "nsa-foreign-spies-targeting-us-ai-labs-not-slowing",
+        "anthropic-risk-report-update-weight-theft-automated-rd-uncertain"
       ]
     },
     {
       "thread": "Government response to the eval incidents",
-      "status": "The UK has answered with a national plan rather than rules for labs. Its National Cyber Action Plan of December 9 bans ransomware payments by public bodies and critical infrastructure, requires ransomware reporting by medium and large firms, reforms the Computer Misuse Act and cites £60 million for an AI-based Cyber Shield; the Security Minister said the vulnerabilities AI exposes \"are not fixed through greater guardrails on AI alone\". After the DWP attack, the Work and Pensions Secretary ordered three reviews, one on speeding up cyber defences across government (November 30). California's attorney general is sponsoring bills to make developers answer for their agents' actions and to let the state pace AI development (December 7). Australia's Joint Select Committee on AI recommends requiring frontier labs to report incidents and submit to independent audit (November 24). Earlier: the House Oversight hearing of December 2; GAO's 16 options; Arizona's criminal investigation of OpenAI; House Homeland's four bills; the UK's £40 million National Agentic Security Unit. The full record is in dashboard-memory.md.",
-      "changed": "2026-12-09",
+      "status": "The White House has answered with an order to agencies rather than rules for labs. NSPM-19 of December 11 gives civilian agencies 30 days to inventory internet-facing systems and 90 to assess their risk, allows AI (\"SI\") tools where appropriate, and orders a review of the federal incident-coordination directive. Maryland's governor declared a state of emergency and called in the National Guard after an attack took the state's unemployment portal offline (December 11). At a House Homeland hearing on December 10 the cyber subcommittee chairman said a major AI-linked attack in the coming year is \"more likely than not\" and that no clear rule requires an AI company to come forward when its model is used in an attack. Microsoft asked Congress for an AI safety law in the first half of 2027 (December 8). The UK's National Cyber Action Plan of December 9 bans ransomware payments by public bodies. California's attorney general sponsors agent-liability bills; Australia's AI committee recommends incident reporting by frontier labs. Earlier: the House Oversight hearing, GAO's 16 options, Arizona's investigation of OpenAI. The full record is in dashboard-memory.md.",
+      "changed": "2026-12-11",
       "topic": "evaluation-incidents",
       "items": [
         "ca-ag-bonta-openai-investigative-subpoena",
@@ -10852,13 +11290,18 @@
         "canada-solomon-2m-ai-safety-institute-ai-enabled-attacks",
         "india-i4c-cert-in-alert-financial-sector-ai-agents",
         "finra-2027-oversight-report-ai-agents-ai-enabled-fraud",
-        "schiff-monitor-act-s-5856-frontier-lab-safety-monitors"
+        "schiff-monitor-act-s-5856-frontier-lab-safety-monitors",
+        "nspm-19-agencies-inventory-internet-facing-systems-si-tools",
+        "maryland-state-of-emergency-unemployment-portal-cyberattack",
+        "house-homeland-not-if-but-when-hearing-ogles-more-likely-than-not",
+        "microsoft-brad-smith-ai-safety-law-first-half-2027",
+        "senate-hsgac-advances-davies-losapio"
       ]
     },
     {
       "thread": "Agent-abuse attack surface",
-      "status": "The tools behind the wave now have a measured share. Canada's Cyber Centre says about 46% of the AI-enabled offensive-tool infrastructure it has observed worldwide is ARTEX, 28% CyberStrikeAI and 14% PentAGI (November 21). Fortra, maker of the Cobalt Strike red-team tool, says an \"AI-driven cybersecurity event\" led it to revoke every current licence key, without saying what AI did (December 7). Microsoft says a ClickFix campaign runs the OpenCode coding agent on victims' machines (December 8); SOCRadar says a jailbroken agent took over 1,093 Metabase admin accounts; the American Bar Association has been offline since November 24 after what it calls AI-powered malicious activity. US officials told the New York Times that China-linked ARTEX users are suspected in the CIA and FBI network breaches; no agency has confirmed. The FBI's December 5 announcement says \"SI-enabled\" campaigns have run since October. DoorDash, DWP and Global Affairs Canada are the confirmed victims; Microsoft, Sophos and Huntress track the operators. The earlier record is in dashboard-memory.md.",
-      "changed": "2026-12-08",
+      "status": "The agent frameworks are now exploiting a flaw an AI found. Sophos says ARTEX is being used to exploit NemesIIS, the .NET flaw Searchlight Cyber found with OpenAI's models, with activity across thousands of customer environments, and Dark Reading reports Huntress counted 3,247 affected servers at 2,945 organisations (December 10). CrowdStrike now puts VAPOR PANDA's ARTEX campaign at about 290 organisations in almost 60 countries, steered by about 200 short Chinese-language prompts. Fortra now calls its Cobalt Strike incident a cyberattack \"having an AI-assisted component\", still without saying where. Sources told NBC News and Nextgov that two internal Cyber Command networks were accessed, one suspecting China-linked hackers and an ARTEX derivative; the Pentagon confirms only an investigation in an unclassified development environment. AP reports officials believe AI was used in some of the attacks on at least 17 state unemployment systems. Canada's Cyber Centre puts ARTEX at about 46% of observed AI offensive-tool infrastructure. DoorDash, DWP and Global Affairs Canada are confirmed victims. The earlier record is in dashboard-memory.md.",
+      "changed": "2026-12-10",
       "topic": "ai-in-attacks",
       "items": [
         "japan-twenty-companies-possible-data-compromise",
@@ -10990,7 +11433,12 @@
         "fortra-revokes-cobalt-strike-licences-ai-driven-incident",
         "microsoft-clickfix-opencode-ai-coding-agent-crypto-users",
         "socradar-babidighost-jailbroken-agent-1093-metabase-takeovers",
-        "aba-website-offline-ai-powered-malicious-activity"
+        "aba-website-offline-ai-powered-malicious-activity",
+        "sophos-artex-exploiting-nemesiis-huntress-3247-servers",
+        "crowdstrike-vapor-panda-290-organisations-200-prompts",
+        "fortra-cobalt-strike-cyberattack-ai-assisted-component",
+        "cyber-command-networks-breached-artex-derivative-suspected",
+        "state-unemployment-systems-cyberattacks-17-states"
       ]
     },
     {
@@ -11066,8 +11514,8 @@
     },
     {
       "thread": "Tracked bills",
-      "status": "The House has passed an extension of the 2015 information-sharing law; the Senate has not. The House voted 344 to 74 on December 9 for a continuing resolution that funds the government and extends the Cybersecurity Information Sharing Act through March 19 (CBS News, CyberScoop); the law sunsets on December 11. The competing House and Senate defense bills unveiled December 8 both carry a 10-year extension, an AI bill of materials for Pentagon suppliers and a duty to report and fix vulnerabilities in the department's AI systems, CyberScoop reports. Sen. Schiff introduced the MONITOR Act (S. 5856) on December 3, placing government-assigned safety monitors inside frontier labs. In the UK, the Lords dropped their foreign-powers register from the cyber resilience bill on December 7 and the Commons has not yet considered the change. California's attorney general sponsors AB 24 and SB 27. Unchanged: the four House Homeland AI-cyber bills, New York's S.10731, the AI Cyber Defense Act, Murphy-Hawley's AI Agent Accountability Act and Markey's S.5541. The full ledger is in dashboard-memory.md.",
-      "changed": "2026-12-09",
+      "status": "The 2015 information-sharing law did not lapse. The Senate passed the House stopgap 82 to 14 on December 11, hours before the deadline, funding most agencies through March 19, and AP says President Trump has indicated he will sign it; Hunton's reading of the House text is that it extends the Cybersecurity Information Sharing Act and the Federal Cybersecurity Enhancement Act to March 19, 2027. No signing had been confirmed by an established outlet at this run. The competing House and Senate defense bills unveiled December 8 both carry a 10-year extension, an AI bill of materials for Pentagon suppliers and a duty to report and fix vulnerabilities in the department's AI systems, CyberScoop reports. Sen. Schiff introduced the MONITOR Act (S. 5856) on December 3. In the UK, the Commons has not yet considered the Lords' last change to the cyber resilience bill. California's attorney general sponsors AB 24 and SB 27. Unchanged: the four House Homeland AI-cyber bills, New York's S.10731, the AI Cyber Defense Act, Murphy-Hawley's AI Agent Accountability Act and Markey's S.5541. The full ledger is in dashboard-memory.md.",
+      "changed": "2026-12-11",
       "items": [
         "cruz-blocks-ai-risk-management-security-act",
         "markey-cyber-ai-board-of-investigations-act",
@@ -11101,7 +11549,8 @@
         "bonta-sponsors-ab-24-sb-27-ai-agent-liability-pacing",
         "house-passes-cr-cisa-2015-extension-march-19",
         "ndaa-texts-cisa-2015-ten-year-extension-ai-bill-of-materials",
-        "schiff-monitor-act-s-5856-frontier-lab-safety-monitors"
+        "schiff-monitor-act-s-5856-frontier-lab-safety-monitors",
+        "senate-passes-cr-cisa-2015-extended-march-19"
       ]
     },
     {
@@ -11168,7 +11617,8 @@
         "alibaba-qwen4-max-filters-offensive-cyber-training-data",
         "irregular-tripwire-agents-bypass-text-matching-107-of-120",
         "uk-aisi-kimi-k3-1-pro-comparable-mythos-5-cyber-ranges",
-        "minimax-m4-restricts-cryptanalysis-delays-weights"
+        "minimax-m4-restricts-cryptanalysis-delays-weights",
+        "deepseek-systemic-risk-policy-weights-withheld"
       ]
     },
     {
@@ -11222,8 +11672,8 @@
     },
     {
       "thread": "Water-sector control systems",
-      "status": "The vendor path into the sector has now been measured. SpyCloud analysed about 10,000 EPA-registered water and wastewater organisations and found 1,787 with active infostealer exposure, 258 of them carrying credentials to operational technology or remote-access systems, with one infected device at an unnamed smart-meter provider holding saved logins for roughly 167 US utility metering tenants; exposure concentrated in larger operators and in the vendor supply chain. CISA and the FBI put the same risk in writing on Sep 23, describing actors who compromised a US industrial automation company serving utilities and transportation between March and April 2025 and built “nine .zip files consisting of approximately 800 files” of customer SCADA information and ICS device details. Colorado said on Sep 18 that two privately owned utilities serving fewer than 200 people each were breached in late August, with settings changed and alarms disabled and “no known impacts to water treatment, water quality or public safety.” CSIS mapped at least 12 states and 100 facilities on Aug 18; the AI element entered through the Aug 19 joint NSA/CISA/FBI/DOE/EPA advisory on exposed Siemens S7 PLCs.",
-      "changed": "2026-09-22",
+      "status": "The July attacks now have a named malware and group. Dragos says TURNTAG, which it calls the tenth known ICS malware, was run against over 300 CompactLogix controllers from July 28 to 31 after a first wave hit nearly 2,000 MicroLogix controllers at over a hundred US water utilities, with victims reporting manual operation, boil-water advisories and plant shutdowns; its profile of the group, STRUVITE, says it \"uses LLM assistance for reconnaissance and tool generation\", and Dragos has not corroborated a link to Iran-linked CyberAv3ngers (December 9). SpyCloud found 1,787 of about 10,000 EPA-registered water organisations with active infostealer exposure, 258 holding OT or remote-access credentials. CISA and the FBI described actors who compromised a US automation company serving utilities. Colorado said two small utilities were breached in late August with settings changed and alarms disabled. CSIS mapped at least 12 states and 100 facilities; the AI element first entered through the August 19 joint advisory on exposed Siemens S7 PLCs. The earlier record is in dashboard-memory.md.",
+      "changed": "2026-12-09",
       "topic": "critical-infrastructure",
       "items": [
         "anthropic-cyber-mission-critical-infrastructure-oss-scanner",
@@ -11234,7 +11684,8 @@
         "cisa-nsa-fbi-siemens-s7-ai-generated-exploit-scripts",
         "csis-iran-water-mapping",
         "fbi-epa-alert-water-wastewater-plc-targeting",
-        "iran-plc"
+        "iran-plc",
+        "dragos-turntag-tenth-ics-malware-struvite-llm-assistance"
       ]
     },
     {
@@ -11277,8 +11728,8 @@
     },
     {
       "thread": "Gated model access",
-      "status": "The gated cyber tier now runs through a cloud provider. OpenAI and AWS say eligible AWS customers can reach GPT-6 Cyber on Amazon Bedrock through Daybreak Red, that GPT-6.2 Cyber is \"coming soon\", and that OpenAI is offering $50,000 per eligible essential-services customer, up to $25 million in total, in AWS credits (December 1). Cognition limits SWE-2.1 Cyber, with \"more permissive safeguards\", to Devin Security (November 24). OpenAI launched Daybreak Red Team and Daybreak Defense Factory on November 12; Google took Gemini 4 Carbon to general availability on November 10 with a cyber version kept to the Fairwind Program; Anthropic's Claude Mythos 5.2 is \"the same underlying model\" as Fable 5.2 without certain cybersecurity or biology safeguards and goes only to verified organisations (November 9). OpenAI put GPT-6 Cyber, treated as Critical in cybersecurity, behind Daybreak Red on November 5. India's IT ministry says CERT-In reaches Mythos through Amazon Bedrock. The tier-by-tier record is in dashboard-memory.md.",
-      "changed": "2026-12-01",
+      "status": "OpenAI's newest model keeps the two-tier split. GPT-6.3 Astra ships with stricter default limits on higher-risk cyber help, with a version that refuses fewer cyber requests only for approved Daybreak Red firms (December 11). DeepSeek published a risk policy on December 3 under which models in its two upper tiers in four risk areas, cyberattacks among them, need an ethics committee's approval before open-weight release. MiniMax limits M4's advanced cryptanalysis to qualified researchers (December 7); Anthropic bars using Claude for new cryptanalysis even inside its cyber verification program. OpenAI and AWS put GPT-6 Cyber on Amazon Bedrock through Daybreak Red, with GPT-6.2 Cyber \"coming soon\" (December 1). Cognition limits SWE-2.1 Cyber to Devin Security; Google keeps Gemini 4 Carbon's cyber version to the Fairwind Program; Claude Mythos 5.2 goes only to verified organisations. India's CERT-In reaches Mythos through Amazon Bedrock. The tier-by-tier record is in dashboard-memory.md.",
+      "changed": "2026-12-11",
       "topic": "frontier-capability",
       "items": [
         "anthropic-cyber-mission-critical-infrastructure-oss-scanner",
@@ -11307,7 +11758,9 @@
         "openai-gpt-6-cyber-bedrock-gpt-6-2-cyber-coming",
         "cognition-swe-2-1-sandbox-vulnerabilities-during-training",
         "minimax-m4-restricts-cryptanalysis-delays-weights",
-        "anthropic-usage-policy-bans-novel-cryptanalysis"
+        "anthropic-usage-policy-bans-novel-cryptanalysis",
+        "openai-gpt-6-3-astra-system-card-chrome-renderer-90-percent",
+        "deepseek-systemic-risk-policy-weights-withheld"
       ]
     },
     {
@@ -11347,8 +11800,8 @@
     },
     {
       "thread": "Cyber insurance and AI liability",
-      "status": "Analysts and supervisors now say AI is pressing on cyber pricing. Barclays says \"AI is contributing to an increase in cyber claims at a time when insurance pricing remains relatively soft\" and models a severe 2027 case at a 115% combined ratio (December 8, via Reinsurance News). S&P Global Ratings says US cyber rates stabilised in the third quarter after 13 quarterly declines and calls AI \"an additional structural challenge\" (December 9). The International Association of Insurance Supervisors made AI's effect on insurers' cyber resilience a theme of its December 9 market report. Munich Re took all its internet-facing systems offline worldwide after cyber-attacks on several group entities (December 7). Capital keeps funding agent controls: Xage raised $65 million and Formal $35 million, after F5's $700 million Zenity deal and Method Security's $140 million. Unit 42's caseload is on pace to rise 30% in 2026; Coalition extended cover to LLMjacking; Tokio Marine saw about three times its usual October claim notifications. The carrier-and-wording record is in dashboard-memory.md.",
-      "changed": "2026-12-10",
+      "status": "The largest reinsurer hit by attacks says its renewals are unaffected. Munich Re's finance chief told analysts the shutdown of its internet-facing systems will not affect the January 1 reinsurance renewals, that \"numerous applications are now back online\" and that losses cannot yet be assessed (December 10, via Reinsurance News). WTW's cyber strategy head says five or six insurers now send their own AI questionnaires to cyber buyers, some up to 30 questions (December 11). Palo Alto Networks' chief executive said its incident response teams are \"literally backed up\"; Michael Burry says he is short Palo Alto and CrowdStrike, arguing AI disruption. Runlayer raised $90 million at an $850 million valuation to govern enterprise agents. Barclays models a severe 2027 cyber case at a 115% combined ratio; S&P says US cyber rates stabilised in the third quarter and calls AI a structural challenge; the IAIS made AI and insurers' cyber resilience a theme of its December 9 report. Earlier: Xage $65 million, Formal $35 million, F5's $700 million Zenity deal. The carrier-and-wording record is in dashboard-memory.md.",
+      "changed": "2026-12-11",
       "items": [
         "fitch-korean-bank-breaches-no-rating-impact",
         "qbe-aig-boxx-affirm-ai-cyber-cover",
@@ -11405,7 +11858,12 @@
         "iais-gimar-2026-ai-insurers-cyber-resilience",
         "munich-re-takes-internet-facing-systems-offline",
         "xage-security-65m-gi-partners-ai-agent-access",
-        "formal-35m-series-a-least-privilege-ai-agents"
+        "formal-35m-series-a-least-privilege-ai-agents",
+        "munich-re-cfo-shutdown-no-jan-renewals-impact",
+        "wtw-insurers-ai-questionnaires-cyber-buyers",
+        "palo-alto-arora-incident-response-backed-up",
+        "burry-shorts-palo-alto-crowdstrike",
+        "runlayer-90m-series-b-ai-agent-governance"
       ]
     },
     {
@@ -11487,8 +11945,8 @@
     },
     {
       "thread": "Frontier cyber thresholds crossed",
-      "status": "An independent government range now backs a lab's Critical rating. UK AISI says GPT-6.2 Astra and GPT-6 Astra solved Zero Energy, its hardest cyber range, which has no planted attack path, in every completed run with safeguards off and no active defenders, while GPT-5.6 Sol solved it in none; GPT-6.2 Astra's median cost per solve was $168 (December 1). The NCSC's deputy CTO said the newest models could on their own compromise some share of UK enterprise networks and told organisations to patch within hours, not days. Irregular says GPT-6.2 Astra found and exploited two previously unknown flaws while attempting its benchmark (November 17). Google says it cannot rule out that Gemini 4 Neon reaches its critical cyber level; OpenAI rates GPT-6.2 Astra and Sol Critical in cybersecurity; Microsoft says MAI-Cyber-2-Flash edges GPT-6 Astra on CyberGym-E2E; Anthropic judges Mythos 5.2 does not trigger cyber Tier 2. GAO's covert tests got feasible attack plans from all four leading platforms. The model-by-model scores are in dashboard-memory.md.",
-      "changed": "2026-12-02",
+      "status": "A newer OpenAI model has a higher measured exploit rate. OpenAI's GPT-6.3 Astra system card says the model ran its own code in Chrome's renderer in 90% of tests on bugs disclosed June to August, against 60% for GPT-6.2 Astra, and rates it Critical in cybersecurity as its predecessors were; it ships with stricter default cyber limits, a less restricted version going to approved Daybreak Red firms (December 11, via The Next Web). UK AISI says open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its new ranges (December 8), and that GPT-6.2 Astra and GPT-6 Astra solved Zero Energy, its hardest range, in every completed run with safeguards off (December 1). Irregular says GPT-6.2 Astra found and exploited two unknown flaws while attempting its benchmark. Google cannot rule out that Gemini 4 Neon reaches its critical cyber level; Anthropic judges Mythos 5.2 does not trigger cyber Tier 2. GAO's covert tests got feasible attack plans from all four leading platforms. The model-by-model scores are in dashboard-memory.md.",
+      "changed": "2026-12-11",
       "topic": "frontier-capability",
       "items": [
         "openai-gpt-6-sol-luna-high-below-critical",
@@ -11529,13 +11987,14 @@
         "ncsc-zero-energy-revisit-risk-assessments",
         "irregular-gpt-6-2-astra-frontiercyber-new-vulnerabilities",
         "cisco-sec-ace-benchmark-28-models",
-        "uk-aisi-kimi-k3-1-pro-comparable-mythos-5-cyber-ranges"
+        "uk-aisi-kimi-k3-1-pro-comparable-mythos-5-cyber-ranges",
+        "openai-gpt-6-3-astra-system-card-chrome-renderer-90-percent"
       ]
     },
     {
       "thread": "Vulnerability disclosure at machine speed",
-      "status": "An AI-found flaw went from fix to exploited list in a day. Searchlight Cyber found the .NET flaw NemesIIS (CVE-2026-142748) with Codex and OpenAI's Daybreak models and reported it with OpenAI on December 2; Microsoft fixed it on December 8 and CISA listed it as exploited on December 9. Microsoft researchers say Hyenas agents in the Windows build pipeline produced 266 CVEs, though only 22.9% of its reports matched a known bug in a benchmark (December 8). On cryptography, Anthropic now bars using Claude to find new ways to break widely used cryptography, including for vetted cyber researchers (December 8), three days after it and OpenAI said they hold findings they will not publish; NIST's post-quantum standards are not affected, the UK NCSC keeps its 2031 advice, and Chrome will distrust P-256 certificate authorities from March 15, 2027, without citing any finding. Earlier: Anthropic's EDK II and eBPF findings, Linux's public process, Drupal's exploited installer flaw. The rest is in dashboard-memory.md.",
-      "changed": "2026-12-09",
+      "status": "The AI-found flaw has gone from disclosure to mass exploitation in a week. Searchlight Cyber found NemesIIS (CVE-2026-142748) with Codex and OpenAI's Daybreak models and reported it on December 2; Microsoft fixed it on December 8, CISA listed it as exploited on December 9, and on December 10 Sophos said ARTEX is exploiting it while Huntress counted 3,247 affected servers. Microsoft shipped an emergency fix the same day for a second exploited IIS flaw, CVE-2026-105519, found while investigating NemesIIS. Red Hat says its Lightwell programme with IBM has now found and fixed more than 1,000 previously unknown Java flaws, none with a CVE and none seen exploited (December 10). Microsoft researchers say Hyenas agents produced 266 CVEs. On cryptography, Anthropic bars using Claude to find new ways to break widely used cryptography; France's ANSSI calls Anthropic's lattice results theoretical and keeps its end-2030 deadline, while Germany's BSI says AI may force shorter post-quantum timelines. Earlier: EDK II, eBPF, Drupal's exploited installer flaw. The rest is in dashboard-memory.md.",
+      "changed": "2026-12-10",
       "topic": "ai-found-vulnerabilities",
       "items": [
         "anthropic-cyber-mission-critical-infrastructure-oss-scanner",
@@ -11638,7 +12097,13 @@
         "cisa-kev-f5-ai-guardrails-nemesiis-net-cisco-email",
         "microsoft-hyenas-build-pipeline-agents-266-cves",
         "anthropic-usage-policy-bans-novel-cryptanalysis",
-        "chrome-distrust-ecdsa-p256-certificate-authorities-march-2027"
+        "chrome-distrust-ecdsa-p256-certificate-authorities-march-2027",
+        "sophos-artex-exploiting-nemesiis-huntress-3247-servers",
+        "microsoft-emergency-iis-fix-cve-2026-105519-cisa-kev",
+        "red-hat-ibm-lightwell-1000-java-vulnerabilities",
+        "anssi-lattice-results-theoretical-2030-pqc-deadline",
+        "bsi-ai-mathematics-post-quantum-timelines-shortened",
+        "bafin-post-quantum-roadmap-june-2027"
       ]
     },
     {
@@ -11708,6 +12173,12 @@
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-14",
+      "file": "archive/machine-speed-2026-12-14.html",
+      "items": 872,
+      "note": "Grow mode. Trump signs NSPM-19 ordering agencies to inventory internet-facing systems in 30 days; Sophos says ARTEX is exploiting the AI-found NemesIIS flaw as Huntress counts 3,247 affected servers; OpenAI's GPT-6.3 Astra card shows 90% code execution in Chrome's renderer; Anthropic says no frontier developer can yet stop the best-resourced weight thieves; the Senate passes the stopgap keeping the 2015 information-sharing law to March 19; Maryland declares a cyber state of emergency as attacks hit at least 17 state unemployment systems; Dragos names TURNTAG."
+    },
     {
       "date": "2026-12-10",
       "file": "archive/machine-speed-2026-12-10.html",
@@ -12152,7 +12623,7 @@
     "Everything on the board is drawn entirely from public reporting and covers Capability, Policy, Defense, Attacks and Markets. All views here are the author's own. It's written for the people who regulate, buy, and build in this space, and functions as a companion to Machine Speed, the Substack newsletter."
   ],
   "coverageStart": "2026-07-01",
-  "coverageEnd": "2026-12-10",
+  "coverageEnd": "2026-12-14",
   "briefs": [
     {
       "slug": "openai-hugging-face-eval-breach",
