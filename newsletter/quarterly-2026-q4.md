@@ -9,14 +9,14 @@ WRITE: three sentences — what changed this quarter, and why it matters.
 
 ## By the numbers
 
-- 456 source-verified items, 2026-10-01 to 2026-12-10.
-  - Capability: 85
-  - Policy: 76
-  - Defense: 69
-  - Attacks: 174
-  - Markets: 52
-- Confirmed by the affected organization: 45 of 456 (10%).
-- Resting on self-reported, untested claims: 45 (10%).
+- 489 source-verified items, 2026-10-01 to 2026-12-14.
+  - Capability: 88
+  - Policy: 85
+  - Defense: 72
+  - Attacks: 187
+  - Markets: 57
+- Confirmed by the affected organization: 52 of 489 (11%).
+- Resting on self-reported, untested claims: 51 (10%).
 - Median policy response lag, since the board began, among topics policy has answered: 22.5 days (6 of 6 topics have a policy response; 0 still open).
 - Median defense response lag, since the board began, among topics defense has answered: 21 days (6 of 6 topics have a defense response; 0 still open).
 
@@ -31,18 +31,18 @@ WRITE: three sentences — what changed this quarter, and why it matters.
 
 ## Most-named entities
 
-- OpenAI: 65
-- Anthropic: 61
+- OpenAI: 66
+- Anthropic: 63
 - Claude (Anthropic): 41
-- GPT and ChatGPT (OpenAI): 35
+- CISA: 37
+- GPT and ChatGPT (OpenAI): 36
+- Microsoft: 35
 - Google and Google DeepMind: 33
-- Microsoft: 33
-- CISA: 33
 - GitHub: 23
-- DeepSeek: 17
-- US Congress: 17
+- US Congress: 21
+- DeepSeek: 18
+- FBI: 14
 - Gemini (Google): 13
-- FBI: 13
 
 ## Three stories that defined the quarter
 
