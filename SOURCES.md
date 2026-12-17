@@ -437,7 +437,15 @@ capability and safety findings. Their own posts are `on-record` for disclosures 
     it published**. The blog opens first try; the gated report landing pages do not. Two cautions: the post carries
     percentage changes rather than absolute counts, and press readings of the same report differ from it on at least three
     figures (phishing, branded malicious LLMs, jailbreaking), so take every number from the post itself._
+- **Group-IB** — press releases https://www.group-ib.com/media-center/press-releases/. `atk`
+  - _Added 2026-12-17. Its December 10 report, built on an AI agent's own logs recovered from an attacker's server and counting
+    AI-driven intrusions at 54 financial organisations since August, reached this board **seven days late** because nothing here
+    pointed at it. The press release opens once a search surfaces it and carries the method caveats; the full report is gated.
+    All figures are its own counts, and its server totals include machines used for authorised testing._
 - **SOCRadar** — https://socradar.io/blog. `atk`
+  - _Note added 2026-12-17: **`socradar.io/blog` posts opened first try on this run** when the links came from a search, reversing
+    the October note below. SOCRadar updates a post's body without updating its key points, so take counts from the latest
+    dated update._
   - _Added 2026-10-19. The list had no entry for SOCRadar even though the October 6 FortiBleed card already depended on a
     SOCRadar attribution reached at one remove through Help Net Security. Its CyberXero report — a Russian-speaking access
     broker running Claude Code as a cluster of fifty-one agents — reached this board **seven days late** and only through

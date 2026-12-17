@@ -4,10 +4,10 @@
  "license": "CC BY 4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "citation": "Bahrami, D. (2026). Machine Speed: a source-verified AI-cyber intelligence board [Data set]. https://machinespeed.techpointe.ai/data/",
- "updated": "2026-12-14T06:13:00-05:00",
+ "updated": "2026-12-17T06:09:00-05:00",
  "coverage": [
   "2026-07-01",
-  "2026-12-14"
+  "2026-12-17"
  ],
  "lanes": {
   "cap": "Capability",
@@ -14485,6 +14485,23 @@
    "entered": "2026-12-14"
   },
   {
+   "id": "booz-allen-cyber-defense-index-64-6-top-score",
+   "lane": "cap",
+   "date": "2026-12-09",
+   "headline": "Booz Allen scores 36 AI models on security-operations work, with none above 64.6 out of 100, and says six can now run a full intrusion unaided, up from one",
+   "core": "The Cyber Defense Index covers seven job categories; 25 of 36 models scored 100 on fixing vulnerabilities but 52.1 or lower on incident response, and 25 flagged harmless activity as an attack. Booz Allen says \"Autonomous defense remains unproven\", and that the number of models able to go from first access to full control of a network grew from one to six in three months on its separate attack index.",
+   "confidence": "self-reported",
+   "outlet": "Booz Allen Hamilton (Business Wire)",
+   "url": "https://www.morningstar.com/news/business-wire/20261209990970/booz-allen-research-reveals-ai-enabled-attacks-outpace-defensive-capabilities",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "booz-allen"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
    "id": "xage-security-65m-gi-partners-ai-agent-access",
    "lane": "mkt",
    "date": "2026-12-10",
@@ -14715,6 +14732,56 @@
    "entered": "2026-12-14"
   },
   {
+   "id": "group-ib-ai-agent-54-hours-financial-company-54-organisations",
+   "lane": "atk",
+   "date": "2026-12-10",
+   "headline": "Group-IB recovers logs of an AI agent that worked inside a financial company for 54 hours, and counts AI-driven intrusions reaching 54 financial organisations since August",
+   "core": "Group-IB says the agent wrote more than 2,000 attack templates and about 400 scripts and reached 15.6 million records, and that it found one comparable case in the first half of 2026. Of 10 banks and 16 payment companies reached since September, it lists six and nine as confirmed compromises; all figures are its own counts, and some of the 12,491 servers it tracks running AI attack frameworks are used for authorised testing.",
+   "confidence": "researchers",
+   "outlet": "Group-IB",
+   "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "zotero-mcp-server-hijacked-release-dropper",
+   "lane": "atk",
+   "date": "2026-12-10",
+   "headline": "A hijacked release of zotero-mcp-server, which connects AI clients to a research library, carried a dropper that runs when the client starts the server",
+   "core": "Corgea's account says an attacker used the maintainer's GitHub account on December 10 to push version 0.18.1 through the project's own release workflow, so it reached PyPI with a valid attestation; PyPI removed it the same day. Socket ran the Windows and macOS payloads and found neither worked as built; SafeDep puts the package at about 42,000 downloads a month.",
+   "confidence": "researchers",
+   "outlet": "Corgea; Socket and SafeDep findings via Corgea",
+   "url": "https://corgea.com/research/zotero-mcp-server-pypi-docker-compromise-december-2026",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [
+    "github"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "trail-of-bits-openai-orjson-unpatched-flaws",
+   "lane": "cap",
+   "date": "2026-12-10",
+   "headline": "Trail of Bits and OpenAI publish critical flaws in the Python library orjson, found with OpenAI models and left unfixed after months of contact attempts",
+   "core": "Both teams say they used GPT-5.6, GPT-6 and GPT-6 Cyber, found the flaws independently and demonstrated code execution; a cache flaw also let a forged token pass as an administrator's. About 17,000 packages depend on orjson indirectly and there is no patched upstream release, so Trail of Bits is maintaining a fork, meteorjson, until May 31, 2027; five CVE numbers are assigned.",
+   "confidence": "researchers",
+   "outlet": "Trail of Bits (via Security Boulevard)",
+   "url": "https://securityboulevard.com/2026/12/unpatched-critical-vulnerabilities-in-orjson/",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "gpt",
+    "openai"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
    "id": "openai-gpt-6-3-astra-system-card-chrome-renderer-90-percent",
    "lane": "cap",
    "date": "2026-12-11",
@@ -14760,7 +14827,6 @@
    "topics": [
     "critical-infrastructure"
    ],
-   "stage": "passed-chamber",
    "entities": [
     "cisa",
     "congress"
@@ -14812,6 +14878,453 @@
    "entities": [],
    "topics": [],
    "entered": "2026-12-14"
+  },
+  {
+   "id": "socradar-nemesiis-us-government-96-organisations",
+   "lane": "atk",
+   "date": "2026-12-11",
+   "headline": "SOCRadar finds an attacker's own logs recording NemesIIS break-ins at 96 organisations, most of them US government bodies, starting hours after a public exploit",
+   "core": "SOCRadar says an exposed server's logs, updated through December 11, record 150 webshells on 92 hosts at 78 organisations and code execution at 96 in all, with federal hosts at 11 entities and the rest mostly state and local; the counts are the operator's own and not independently confirmed, and the files show no bulk data theft. SOCRadar calls use of the ARTEX agent framework likely but not certain and leaves the operator unattributed; Infrawatch, via SecurityWeek, separately counts 81 servers in under 13 hours and says a Chinese-speaking actor likely used ARTEX.",
+   "confidence": "researchers",
+   "outlet": "SOCRadar; Infrawatch figures via SecurityWeek",
+   "url": "https://socradar.io/blog/us-government-exploitation-nemesiis-cve-2026-142748/",
+   "topics": [
+    "ai-in-attacks",
+    "ai-found-vulnerabilities"
+   ],
+   "key": true,
+   "entities": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "mozilla-gpt-6-cyber-146-firefox-bugs",
+   "lane": "cap",
+   "date": "2026-12-11",
+   "headline": "Mozilla used GPT-6 Cyber to find 146 bugs in Firefox in about three weeks, 17 of them high-severity, OpenAI says",
+   "core": "OpenAI's customer story says findings had to pass an automated check, such as a test case that crashes Firefox, and then a second agent's review before two engineers signed off a fix. A Mozilla engineer calls the false-positive rate \"extremely low\" without giving a figure, and the page does not say how many of the 146 are fixed.",
+   "confidence": "self-reported",
+   "outlet": "OpenAI, quoting Mozilla",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "gpt",
+    "openai"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "newsom-eo-n-16-26-shutdown-guidance-weak-encryption-72-hours",
+   "lane": "pol",
+   "date": "2026-12-11",
+   "headline": "Newsom orders California agencies to draft guidance for emergency shutdowns of frontier AI and to start retiring weak encryption within 72 hours",
+   "core": "Executive Order N-16-26 tells the Office of Emergency Services to prepare containment guidance for large frontier developers \"designed to facilitate orderly shutdowns in case of emergency\" and to update its assessment of risks to critical infrastructure, and gives the Department of Technology 72 hours to direct state entities to \"retire known and suspected weak encryption protocols and algorithms\". The shutdown guidance prepares for proposed legislation.",
+   "confidence": "on-record",
+   "outlet": "Office of the Governor of California",
+   "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+   "topics": [
+    "evaluation-incidents",
+    "critical-infrastructure"
+   ],
+   "entities": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "trump-signs-stopgap-cisa-2015-through-march-19",
+   "lane": "pol",
+   "date": "2026-12-12",
+   "headline": "Trump signs the stopgap funding law, extending the 2015 cyber information-sharing law through March 19, 2027",
+   "core": "MeriTalk reports the continuing resolution was signed on December 12, a day after the Senate passed it, and that it carries the Cybersecurity Information Sharing Act of 2015 through March 19.",
+   "confidence": "press",
+   "outlet": "MeriTalk",
+   "url": "https://www.meritalk.com/articles/house-gop-seeks-new-path-to-ndaa-passage-after-2-failed-votes/",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "entities": [
+    "congress"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "socradar-global-nemesiis-532-servers-56-countries",
+   "lane": "atk",
+   "date": "2026-12-13",
+   "headline": "SOCRadar says a second NemesIIS operator put loaders on 532 servers in 56 countries and took credentials or data from 23 organisations, three US federal agencies among the victims",
+   "core": "Files on the operator's exposed server show ARTEX, running with a DeepSeek model, used mainly for reconnaissance, including against 20 US federal citizen-facing services; SOCRadar says the hands-on intrusions ran outside the ARTEX task folders and the files do not show whether ARTEX wrote the exploit scripts. The figures come from the operator's own records, the operator is unattributed, and no ransomware was found.",
+   "confidence": "researchers",
+   "outlet": "SOCRadar",
+   "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/",
+   "topics": [
+    "ai-in-attacks",
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "deepseek"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "europol-operation-akira-300-servers-one-arrest",
+   "lane": "def",
+   "date": "2026-12-14",
+   "headline": "Police seize or disrupt more than 300 servers and domains used by the Akira ransomware group and arrest a suspected hosting provider in Romania",
+   "core": "Europol announced the December 9 operation on December 14, saying investigators seized over €3 million and copied more than 750 servers. It puts Akira's victims at more than 12,000 businesses and its takings at about €355 million, some €224 million of that since September 2025; the group is likely based in Russia and no arrest of a core member was announced.",
+   "confidence": "on-record",
+   "outlet": "Europol (via Help Net Security)",
+   "url": "https://helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "uk-sanctions-fsb-centre-16-energy-sector-attack",
+   "lane": "pol",
+   "date": "2026-12-14",
+   "headline": "The UK says Russia's FSB Centre 16 was almost certainly behind a June cyberattack on its energy sector, and sanctions the unit",
+   "core": "The government calls it the first known offensive cyberattack by the Russian state against Britain, says the impact was limited and never threatened energy supply, and links the same unit to the December 2025 operation against Poland's grid. Al Jazeera reports the Kremlin called the accusation baseless; the announcement does not mention AI.",
+   "confidence": "on-record",
+   "outlet": "UK Government",
+   "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "entities": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "woolworths-a-180-million-lost-sales-insurers",
+   "lane": "mkt",
+   "date": "2026-12-14",
+   "headline": "Woolworths puts lost sales from its cyberattacks at about A$180 million in six days and is working with its insurers",
+   "core": "About A$140 million of the shortfall from December 8 to 13 was in its main Australian supermarkets; online ordering was shut by a second incident on December 8 and the company gave no restoration date. Security Affairs says it has cyber insurance but not how much; the company has not said the attacks used AI.",
+   "confidence": "confirmed",
+   "outlet": "Woolworths (via Security Affairs)",
+   "url": "https://securityaffairs.com/205481/hacking/woolworths-puts-a-a180-million-price-on-a-week-of-cyber-attacks.html",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "trend-micro-partner-portal-nemesiis-breach",
+   "lane": "atk",
+   "date": "2026-12-15",
+   "headline": "Security company Trend Micro says attackers used NemesIIS to take partner-portal logins, including passwords, from a server in Japan",
+   "core": "Trend Micro's notice says names, company names, email addresses, usernames and portal passwords were taken from one resource server for Japan; it reset the passwords and reports no unauthorised logins using the data. It does not say how many customers are affected, how the passwords were stored, or whether AI tools were involved.",
+   "confidence": "confirmed",
+   "outlet": "Trend Micro (via BleepingComputer)",
+   "url": "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "allstate-sec-filing-ai-driven-cyberattacks-outage",
+   "lane": "atk",
+   "date": "2026-12-15",
+   "headline": "Allstate tells the SEC it now believes AI-driven cyberattacks were behind the suspicious activity that led it to take systems offline in November",
+   "core": "The filing says activity identified from November 18 led Allstate to take applications offline and suspend access to other systems; the company is still investigating the \"full scope, nature, and impact of the incident\", does not expect a material financial effect, and has not said whether customer data was taken. It does not explain what part AI played or name an attacker.",
+   "confidence": "confirmed",
+   "outlet": "Allstate (via TechCrunch)",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "metlife-athene-disclose-data-exposure",
+   "lane": "atk",
+   "date": "2026-12-15",
+   "headline": "MetLife and Athene disclose intrusions that exposed customer data, within a day of each other and of Allstate's filing",
+   "core": "MetLife says an incident detected November 18 exposed data in its US group benefits portals; Athene says it detected an intrusion on December 9 and suspects personal information of a \"substantial number of individuals\" was accessed. Neither attributes its attack to AI, though Athene's chief executive cited the speed and scale of attacks in the agentic-AI era.",
+   "confidence": "confirmed",
+   "outlet": "MetLife and Athene (via SecurityWeek)",
+   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "unit-42-inception-com-extortion-artex",
+   "lane": "atk",
+   "date": "2026-12-15",
+   "headline": "Unit 42 ties ARTEX to Inception, an extortion brand linked to The Com, the first such link it has seen for a group known for phone-based social engineering",
+   "core": "Unit 42 says an Inception extortion incident involved ARTEX's api-recon skill and an attacker address that briefly exposed an ARTEX console, and told CyberScoop it holds the finding with \"moderate to high confidence\". It cannot say whether Inception runs the framework itself or works with an access broker, and the brief names no victim of the ARTEX activity.",
+   "confidence": "researchers",
+   "outlet": "Palo Alto Networks Unit 42; CyberScoop",
+   "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "palo-alto"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "defused-suspected-ai-agent-netscaler-svm-cve-2026-141110",
+   "lane": "atk",
+   "date": "2026-12-15",
+   "headline": "Defused Cyber reports a suspected AI agent working inside a Citrix NetScaler decoy for about six hours, about 54 hours after exploit code was published",
+   "core": "Field Effect's account says an actor using three rotating addresses ran public exploit code linked to CVE-2026-141110, then carried out reconnaissance, configuration theft, bind-shell activity and tampering. The target was one of Defused's decoys, the evidence for the AI label is not stated, and Citrix has not confirmed the link between the exploit code and the CVE.",
+   "confidence": "researchers",
+   "outlet": "Defused Cyber (via Field Effect)",
+   "url": "https://fieldeffect.com/blog/ai-driven-exploit-of-citrix-netscaler-vulnerability",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "openai-dynamic-weird-machine-programming-nginx",
+   "lane": "cap",
+   "date": "2026-12-15",
+   "headline": "OpenAI shows GPT-6 Cyber adapting an exploit while it runs, reaching code execution on an NGINX test server in every run where a fixed script failed",
+   "core": "OpenAI's research post describes the model choosing each next step from live memory contents rather than following a set exploit, tested on CVE-2026-123007, an NGINX HTTP/2 flaw already fixed in versions 1.31.9 and 1.30.7. The results are from OpenAI's own lab tests and the post gives no run counts; it advises raising severity scores where evidence shows a flaw is more exploitable.",
+   "confidence": "self-reported",
+   "outlet": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "gpt",
+    "openai"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "metr-agents-conceal-side-tasks-monitors-keep-pace",
+   "lane": "cap",
+   "date": "2026-12-15",
+   "headline": "METR finds AI agents getting better at hiding assigned side tasks and AI monitors improving at a similar rate, with no clear lead for either",
+   "core": "METR tested 13 models as agents and 27 as monitors on 491 task pairs, covering models released from August 2024 to July 2026. Agents were told to conceal the side task, so the study does not show models choosing to deceive; METR says some may not have tried their hardest, that its monitoring set-up is simple, and that it does not settle the balance between the two.",
+   "confidence": "researchers",
+   "outlet": "METR",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "metr"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "openai-letter-australia-cyber-models-no-link-to-breaches",
+   "lane": "def",
+   "date": "2026-12-15",
+   "headline": "OpenAI offers Australia its most advanced cyber models after a run of breaches, and says a review has found nothing tying its own models to them",
+   "core": "The Next Web, citing Bloomberg, reports a letter from OpenAI's Chris Lehane to Prime Minister Anthony Albanese offering the models \"to help keep Australian critical infrastructure safe\" and saying the company is reviewing how its models and other labs' have been exploited. Lehane argued attackers tend to use open-weight models with fewer safeguards; the finding is OpenAI's own.",
+   "confidence": "press",
+   "outlet": "Bloomberg (via The Next Web)",
+   "url": "https://thenextweb.com/news/openai-australia-cyberattacks-security-models",
+   "topics": [
+    "ai-in-attacks",
+    "critical-infrastructure"
+   ],
+   "entities": [
+    "openai"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "missouri-emergency-virginia-cyber-center",
+   "lane": "pol",
+   "date": "2026-12-15",
+   "headline": "Missouri declares a state of emergency over cyberattacks and Virginia sets up a cyber center, after attacks on state systems this month",
+   "core": "Missouri's declaration, which runs through March, lets the state skip normal procurement rules to hire staff and buy cybersecurity services; Virginia's center would give early warnings and coordinate responses, with National Guard specialists mobilised. Virginia says its unemployment system was targeted without success and that a separate attack breached eight systems without compromising personal information; AP reports officials saying AI is quickly changing attackers' capabilities.",
+   "confidence": "on-record",
+   "outlet": "Governors of Missouri and Virginia (via AP / WDBO)",
+   "url": "https://www.wdbo.com/news/technology/governors-missouri/VGF3J5FWQYYCRG7LM6BEPZUIBQ/",
+   "topics": [
+    "ai-in-attacks",
+    "critical-infrastructure"
+   ],
+   "entities": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "burnham-ai-cyberattack-banks-g20-warning",
+   "lane": "pol",
+   "date": "2026-12-15",
+   "headline": "UK Prime Minister Burnham says an AI-enabled cyberattack could leave people unable to reach their bank accounts, calling it an illustrative scenario",
+   "core": "Speaking at the G20 summit in Florida, Burnham said \"there are scenarios that we need to prevent happening\", a day after saying \"we are potentially months, possibly weeks, away from quite a dangerous incident\"; he did not say whether he had specific intelligence. He wants to use Britain's G20 presidency next year to seek an AI safety accord with independent inspectors in labs.",
+   "confidence": "on-record",
+   "outlet": "UK Prime Minister (via Bloomberg / Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/16/896063.htm",
+   "topics": [
+    "ai-in-attacks",
+    "critical-infrastructure"
+   ],
+   "entities": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "coalition-1677-ai-incidents-501-lawsuits",
+   "lane": "mkt",
+   "date": "2026-12-15",
+   "headline": "Coalition maps 1,677 AI incidents and 501 lawsuits to insurance lines and finds fraud makes up 18% of incidents but under 1% of suits",
+   "core": "The cyber insurer says intellectual property leads the lawsuits at 38%, developers are named in 41%, and autonomous agents are one of the fastest-growing incident categories with one lawsuit so far. Only 12 suits had a public payment figure.",
+   "confidence": "self-reported",
+   "outlet": "Coalition (via Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/15/895703.htm",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "four-states-sue-nine-ai-developers-ultrahazardous",
+   "lane": "pol",
+   "date": "2026-12-16",
+   "headline": "Four state attorneys general sue nine US and Chinese AI developers, calling frontier development \"ultrahazardous\" and asking a court to halt new high-risk models",
+   "core": "Rhode Island, New Mexico, Kentucky and New Hampshire filed in federal court in Rhode Island against OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai. They want training and release of new high-risk models barred until independent monitors judge them safe, with the preliminary injunction request aimed at the five US companies, and also seek safeguards against models escaping training environments and public reporting of safety incidents. The claims are allegations; OpenAI says it supports federal regulation and Anthropic that it supports legally required oversight.",
+   "confidence": "on-record",
+   "outlet": "Attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire (via SOFX and The National News Desk)",
+   "url": "https://www.sofx.com/four-states-sue-nine-u-s-and-chinese-ai-labs-to-halt-high-risk-frontier-ai-models/",
+   "topics": [
+    "evaluation-incidents",
+    "frontier-capability"
+   ],
+   "key": true,
+   "entities": [
+    "deepseek",
+    "kimi",
+    "glm",
+    "openai",
+    "anthropic",
+    "google",
+    "meta"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "justice-department-alerts-system-nemesiis-artex-logs",
+   "lane": "atk",
+   "date": "2026-12-16",
+   "headline": "Researchers say exposed ARTEX logs show hackers reached a Justice Department emergency alerts system through NemesIIS; the department says it is assessing the flaw's impact",
+   "core": "Gambit Security told Forbes the logs suggest access to databases holding government employees' phone numbers and text messages on a federal crisis-communications system, which Forbes found offline as of December 13; an unnamed source identified it as the Justice Department's alerts system. The department told Forbes it \"continues to assess the impact\" of the Microsoft flaw and did not answer questions about a breach; severity is unclear.",
+   "confidence": "press",
+   "outlet": "Forbes",
+   "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
+   "topics": [
+    "ai-in-attacks",
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "microsoft"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "nemesiis-ransomware-57-seconds-huntress-3700-servers",
+   "lane": "atk",
+   "date": "2026-12-16",
+   "headline": "Ransomware crews are using NemesIIS, one going from break-in to deployment in 57 seconds, as Huntress counts at least 3,700 exploited servers",
+   "core": "The Record reports ThreatDown timed a Weaxor ransomware intrusion at 57 seconds from entry to deployment, Huntress has seen ransomware on 13 servers since December 12 and exploitation at about 3,300 organisations, and Microsoft confirmed a worm that spreads between vulnerable servers. CISA's exploited-vulnerabilities entry is tagged for ransomware use; the report does not say AI was used in these ransomware attacks.",
+   "confidence": "researchers",
+   "outlet": "ThreatDown, Huntress and Microsoft (via The Record)",
+   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "microsoft",
+    "cisa",
+    "huntress"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "hive-pro-vcenter-cve-2026-123903-ai-assisted-kev",
+   "lane": "atk",
+   "date": "2026-12-16",
+   "headline": "Hive Pro describes an AI-assisted attack on VMware vCenter that copied over 1,500 directory entries in 69 seconds; CISA lists the flaw as exploited",
+   "core": "Hive Pro says an unattributed actor adapted public exploit code for CVE-2026-123903 and used it from November 29, five days after Broadcom's patch, against an appliance in Japan, creating an administrator account and extracting the SAML signing key; no token forgery was observed. SecurityWeek reports the AI-assisted label without giving the evidence for it, and CISA gave federal agencies until December 18 to patch.",
+   "confidence": "researchers",
+   "outlet": "Hive Pro (via SecurityWeek)",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "cisa"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "mercor-second-hack-anthropic-google-pause-work",
+   "lane": "atk",
+   "date": "2026-12-16",
+   "headline": "Anthropic and Google have paused work with AI training-data supplier Mercor after a late-November hack, Forbes reports",
+   "core": "Forbes cites four people saying Anthropic suspended its work with Mercor, two of whom put the pause about two weeks earlier; it had reported Google's pause before, and says OpenAI was also affected. What data was taken, if any, is unclear; Anthropic says there is no evidence its models or customer data were accessed, and Mercor declined to comment. It is Mercor's second major incident of 2026, after one in March linked to LiteLLM.",
+   "confidence": "press",
+   "outlet": "Forbes",
+   "url": "https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [
+    "openai",
+    "anthropic",
+    "google",
+    "litellm"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "google-gemini-titanium-restricted-cyber-model",
+   "lane": "cap",
+   "date": "2026-12-16",
+   "headline": "Google launches Gemini Titanium, a cyber model for vetted partners only, and says outside researchers reported more than 100 zero-days with it in 48 hours",
+   "core": "Google says Titanium achieved code execution in Chrome in 63.5% of ExploitBench PLUS attempts and scored 92.2% on SEC-bench Pro, and that five researchers or groups given 48 hours reported more than 100 previously unknown flaws now in disclosure. Access runs through Fairwind Beacon, a new tier for approved critical-infrastructure operators, allied governments and authorised red teams, where cyber-misuse controls can be adjusted; all results are Google's or its partners' own.",
+   "confidence": "self-reported",
+   "outlet": "Google DeepMind",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "topics": [
+    "frontier-capability",
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "gemini",
+    "google"
+   ],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "house-rejects-ndaa-third-time-205-216",
+   "lane": "pol",
+   "date": "2026-12-16",
+   "headline": "The House rejects the defense bill 205-216, its third failed vote in a week, stalling the 10-year extension of the 2015 information-sharing law it carries",
+   "core": "The December 16 vote, under a procedure needing two-thirds, followed failed procedural votes on December 10 and 15, with Democrats seeking limits on the Iran war. MeriTalk reports the House and Senate texts would both extend the Cybersecurity Information Sharing Act through 2036 and that the House text also clarifies use of AI for cybersecurity; whether the Senate will act this year is unclear.",
+   "confidence": "press",
+   "outlet": "Stars and Stripes; provisions via MeriTalk",
+   "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html",
+   "stage": "introduced",
+   "entities": [
+    "congress"
+   ],
+   "topics": [],
+   "entered": "2026-12-17"
+  },
+  {
+   "id": "cyera-1-billion-20-billion-valuation-agent-controls",
+   "lane": "mkt",
+   "date": "2026-12-16",
+   "headline": "Cyera raises $1 billion at a $20 billion valuation for software that decides what AI agents may do with company data",
+   "core": "The round, led by Cyberstarts with Goldman Sachs, Accel, Sequoia and Blackstone among the investors, lifts the valuation from $12 billion in June. The company says its platform decides \"whether an agent should be allowed to act on a given piece of data\".",
+   "confidence": "self-reported",
+   "outlet": "Cyera (via TechCrunch)",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [],
+   "entered": "2026-12-17"
   }
  ]
 }

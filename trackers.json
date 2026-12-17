@@ -42,6 +42,31 @@
       ],
       "cases": [
         {
+          "id": "orjson",
+          "name": "orjson Python library",
+          "sub": "CVE-2026-111182, -111186, -111189, -120505, -120506",
+          "reviewed": false,
+          "changed": "2026-12-17",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-10",
+              "text": "Dec 10 · Trail of Bits and OpenAI, with OpenAI models"
+            },
+            {
+              "on": false,
+              "text": "No upstream fix; Trail of Bits maintains a fork"
+            },
+            {
+              "on": false,
+              "text": "None reported"
+            }
+          ],
+          "items": [
+            "trail-of-bits-openai-orjson-unpatched-flaws"
+          ]
+        },
+        {
           "id": "nemesiis",
           "name": "NemesIIS .NET flaw",
           "sub": "CVE-2026-142748",
@@ -68,7 +93,12 @@
             "openai-codex-nemesiis-net-flaw-coordinated-response",
             "cisa-kev-f5-ai-guardrails-nemesiis-net-cisco-email",
             "sophos-artex-exploiting-nemesiis-huntress-3247-servers",
-            "microsoft-emergency-iis-fix-cve-2026-105519-cisa-kev"
+            "microsoft-emergency-iis-fix-cve-2026-105519-cisa-kev",
+            "socradar-nemesiis-us-government-96-organisations",
+            "socradar-global-nemesiis-532-servers-56-countries",
+            "justice-department-alerts-system-nemesiis-artex-logs",
+            "nemesiis-ransomware-57-seconds-huntress-3700-servers",
+            "trend-micro-partner-portal-nemesiis-breach"
           ]
         },
         {
@@ -733,6 +763,31 @@
       "open": "astra",
       "cases": [
         {
+          "id": "titanium",
+          "name": "Gemini Titanium",
+          "sub": "Google DeepMind · Dec 16",
+          "reviewed": false,
+          "changed": "2026-12-17",
+          "stops": [
+            {
+              "on": false,
+              "text": "Not stated"
+            },
+            {
+              "on": false,
+              "text": "Only results published by Google so far"
+            },
+            {
+              "on": true,
+              "date": "2026-12-16",
+              "text": "Dec 16 · vetted partners only, through Fairwind Beacon"
+            }
+          ],
+          "items": [
+            "google-gemini-titanium-restricted-cyber-model"
+          ]
+        },
+        {
           "id": "astra",
           "name": "GPT-6 Astra",
           "sub": "OpenAI",
@@ -1007,6 +1062,83 @@
       "chipOff": "Not attributed",
       "open": "korea",
       "cases": [
+        {
+          "id": "inception",
+          "name": "ARTEX in an Inception extortion incident",
+          "sub": "CL-CRI-1331 · Unit 42",
+          "reviewed": false,
+          "changed": "2026-12-17",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-15",
+              "text": "Dec 15 · Unit 42 finds ARTEX reconnaissance in an extortion incident"
+            },
+            {
+              "on": false,
+              "text": "Not stated"
+            },
+            {
+              "on": true,
+              "date": "2026-12-15",
+              "text": "Dec 15 · Unit 42: Inception, linked to The Com"
+            }
+          ],
+          "items": [
+            "unit-42-inception-com-extortion-artex"
+          ]
+        },
+        {
+          "id": "dojalerts",
+          "name": "Justice Department alerts system",
+          "sub": "Forbes · Dec 16",
+          "reviewed": false,
+          "changed": "2026-12-17",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-16",
+              "text": "Dec 16 · Gambit: exposed ARTEX logs show access"
+            },
+            {
+              "on": false,
+              "text": "Department says it is assessing the flaw's impact"
+            },
+            {
+              "on": false,
+              "text": "Not attributed"
+            }
+          ],
+          "items": [
+            "justice-department-alerts-system-nemesiis-artex-logs"
+          ]
+        },
+        {
+          "id": "allstate",
+          "name": "Allstate November disruption",
+          "sub": "Allstate · SEC filing Dec 15",
+          "reviewed": false,
+          "changed": "2026-12-17",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-15",
+              "text": "Dec 15 · Allstate tells the SEC of activity from November 18"
+            },
+            {
+              "on": true,
+              "date": "2026-12-15",
+              "text": "Dec 15 · Allstate: believes attacks were AI-driven"
+            },
+            {
+              "on": false,
+              "text": "Not attributed"
+            }
+          ],
+          "items": [
+            "allstate-sec-filing-ai-driven-cyberattacks-outage"
+          ]
+        },
         {
           "id": "fortra",
           "name": "Fortra Cobalt Strike licensing",
@@ -1388,6 +1520,32 @@
       "chipOff": "No exploitation reported",
       "open": "langflow",
       "cases": [
+        {
+          "id": "zotero",
+          "name": "zotero-mcp-server hijacked release",
+          "sub": "Version 0.18.1 · Dec 10",
+          "reviewed": false,
+          "changed": "2026-12-17",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-10",
+              "text": "Dec 10 · malicious release pushed from maintainer's account"
+            },
+            {
+              "on": true,
+              "date": "2026-12-10",
+              "text": "Dec 10 · PyPI removes it; 0.18.0 is clean"
+            },
+            {
+              "on": false,
+              "text": "Not stated; payloads did not work as built, per Socket"
+            }
+          ],
+          "items": [
+            "zotero-mcp-server-hijacked-release-dropper"
+          ]
+        },
         {
           "id": "agentfw",
           "name": "Microsoft agent-framework on PyPI",
