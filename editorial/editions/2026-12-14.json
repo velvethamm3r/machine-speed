@@ -1,0 +1,47 @@
+{
+  "week": "2026-12-14",
+  "ready": false,
+  "_how": "Write a why for each pick, swap any item id you disagree with, add a note if you want one, then set ready to true. Lines starting with _ are only here to help you.",
+  "note": "",
+  "picks": [
+    {
+      "item": "four-states-sue-nine-ai-developers-ultrahazardous",
+      "_headline": "Four state attorneys general sue nine US and Chinese AI developers, calling frontier development \"ultrahazardous\" and asking a court to halt new high-risk models",
+      "why": ""
+    },
+    {
+      "item": "justice-department-alerts-system-nemesiis-artex-logs",
+      "_headline": "Researchers say exposed ARTEX logs show hackers reached a Justice Department emergency alerts system through NemesIIS; the department says it is assessing the flaw's impact",
+      "why": ""
+    },
+    {
+      "item": "nemesiis-ransomware-57-seconds-huntress-3700-servers",
+      "_headline": "Ransomware crews are using NemesIIS, one going from break-in to deployment in 57 seconds, as Huntress counts at least 3,700 exploited servers",
+      "why": ""
+    },
+    {
+      "item": "hive-pro-vcenter-cve-2026-123903-ai-assisted-kev",
+      "_headline": "Hive Pro describes an AI-assisted attack on VMware vCenter that copied over 1,500 directory entries in 69 seconds; CISA lists the flaw as exploited",
+      "why": ""
+    },
+    {
+      "item": "mercor-second-hack-anthropic-google-pause-work",
+      "_headline": "Anthropic and Google have paused work with AI training-data supplier Mercor after a late-November hack, Forbes reports",
+      "why": ""
+    }
+  ],
+  "lanes": {
+    "cap": "google-gemini-titanium-restricted-cyber-model",
+    "pol": "house-rejects-ndaa-third-time-205-216",
+    "def": "openai-letter-australia-cyber-models-no-link-to-breaches",
+    "atk": "trend-micro-partner-portal-nemesiis-breach",
+    "mkt": "cyera-1-billion-20-billion-valuation-agent-controls"
+  },
+  "_lane_headlines": {
+    "cap": "Google launches Gemini Titanium, a cyber model for vetted partners only, and says outside researchers reported more than 100 zero-days with it in 48 hours",
+    "pol": "The House rejects the defense bill 205-216, its third failed vote in a week, stalling the 10-year extension of the 2015 information-sharing law it carries",
+    "def": "OpenAI offers Australia its most advanced cyber models after a run of breaches, and says a review has found nothing tying its own models to them",
+    "atk": "Security company Trend Micro says attackers used NemesIIS to take partner-portal logins, including passwords, from a server in Japan",
+    "mkt": "Cyera raises $1 billion at a $20 billion valuation for software that decides what AI agents may do with company data"
+  }
+}
