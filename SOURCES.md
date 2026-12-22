@@ -844,6 +844,16 @@ here, not from press.
 - NIST Computer Security Resource Center, drafts open for comment: https://csrc.nist.gov/publications/drafts-open-for-comment
 - NIST AI pages, including CAISI and its successor's requests for input: https://www.nist.gov/artificial-intelligence
 - CISA — requests for comment and proposed rules: https://www.cisa.gov/
+- Bills that are not "cyber bills" but carry a cyber or AI section (added 2026-12-21, after the
+  farm bill's rural-water cybersecurity program was missed). On each sweep, search Congress.gov
+  for bills that moved that week with "cybersecurity" or "artificial intelligence" in the text,
+  whatever the committee: https://www.congress.gov/ . Check the big recurring vehicles by name
+  when they move: the farm bill, the NDAA, appropriations bills, the water resources bill, FAA and
+  surface-transportation reauthorizations.
+- Senate and House Agriculture Committees, section-by-section summaries:
+  https://www.agriculture.senate.gov/ and https://agriculture.house.gov/
+- Rural water: National Rural Water Association https://nrwa.org/ and Circle of Blue
+  https://www.circleofblue.org/ (press; use for the lead, confirm in the bill text)
 - Congress.gov — status of each bill in the board's Tracked bills thread: https://www.congress.gov/
 - White House presidential actions — executive orders and memoranda: https://www.whitehouse.gov/presidential-actions/
 

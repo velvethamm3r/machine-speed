@@ -202,6 +202,22 @@
   ],
   "measures": [
     {
+      "id": "us-hr-11270-farm-bill-rural-water-cyber",
+      "title": "Farm bill: cybersecurity help for rural water systems",
+      "jurisdiction": "us",
+      "kind": "bill",
+      "identifier": "H.R. 11270",
+      "stage": "moving",
+      "stage_text": "Passed Congress December 18; awaiting the President’s signature",
+      "summary": "The Farm, Food, and National Security Act of 2026 passed the House 376 to 43 on December 11 and the Senate 88 to 9 on December 18. Section 6430 creates a cybersecurity circuit rider program for small and rural water and wastewater systems, authorized at $10 million a year through fiscal 2031, subject to appropriations.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr",
+      "items": [
+        "farm-bill-hr-11270-rural-water-cyber-circuit-rider"
+      ],
+      "added": "2026-12-21",
+      "changed": "2026-12-21"
+    },
+    {
       "id": "us-cisa-2015-information-sharing",
       "title": "Cybersecurity Information Sharing Act of 2015",
       "jurisdiction": "us",
