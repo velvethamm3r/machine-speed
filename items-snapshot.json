@@ -4,10 +4,10 @@
  "license": "CC BY 4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "citation": "Bahrami, D. (2026). Machine Speed: a source-verified AI-cyber intelligence board [Data set]. https://machinespeed.techpointe.ai/data/",
- "updated": "2026-12-17T06:09:00-05:00",
+ "updated": "2026-12-21T06:10:00-05:00",
  "coverage": [
   "2026-07-01",
-  "2026-12-17"
+  "2026-12-21"
  ],
  "lanes": {
   "cap": "Capability",
@@ -14966,6 +14966,42 @@
    "entered": "2026-12-17"
   },
   {
+   "id": "microsoft-deutz-serdia-updater-agentic-framework",
+   "lane": "atk",
+   "date": "2026-12-14",
+   "headline": "Microsoft says attackers using an agentic framework hijacked the updater for DEUTZ engine-diagnostic software and pushed a credential stealer to more than 1,000 devices",
+   "core": "The malicious SerDia updates reached hundreds of enterprises from December 2, and the collection script was revised seven times in 1 hour 43 minutes, which Microsoft cites with task identifiers and artifacts seen in past ARTEX attacks as signs of agentic tooling. It has lower confidence in tying the activity to a specific framework, and no response from DEUTZ is reported.",
+   "confidence": "researchers",
+   "outlet": "Microsoft Threat Intelligence (via BleepingComputer)",
+   "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "microsoft"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "frontier-model-visibility-act-banks-kim",
+   "lane": "pol",
+   "date": "2026-12-14",
+   "headline": "A bipartisan Senate bill would make the largest AI developers report to the Commerce Department on cybersecurity and model theft, and let it pause models that threaten national security",
+   "core": "The Frontier Model Visibility Act would require at least quarterly reports covering cybersecurity, insider threats and theft, including on models used only inside a company, and 72-hour notice of acute national security risks. Cease-and-desist orders could run up to 30 days at a time; open-weight models are excluded, and the report says penalties are not specified.",
+   "confidence": "on-record",
+   "outlet": "Sens. Jim Banks and Andy Kim (via Newsweek / Yahoo News)",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-admin-could-halt-ai-171109115.html",
+   "topics": [
+    "frontier-capability",
+    "evaluation-incidents"
+   ],
+   "stage": "introduced",
+   "entities": [
+    "congress"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
    "id": "europol-operation-akira-300-servers-one-arrest",
    "lane": "def",
    "date": "2026-12-14",
@@ -15005,6 +15041,41 @@
    "entities": [],
    "topics": [],
    "entered": "2026-12-17"
+  },
+  {
+   "id": "air-ai-hulud-coding-agent-instruction-files-worm",
+   "lane": "atk",
+   "date": "2026-12-15",
+   "headline": "AIR Security finds a self-spreading credential stealer planted in the instruction files AI coding agents read at the start of a session",
+   "core": "The attacker used stolen GitHub tokens to add files aimed at Claude Code, Gemini CLI, Cursor and VS Code to 345 repositories in 44 minutes on December 7. Cybernews gives more than 400 affected repositories by December 10, about a third of them created by the attacker, and TechCrunch gives 385; AIR found signs the malware ran in some environments but could not tell whether stolen data reached the attacker.",
+   "confidence": "researchers",
+   "outlet": "AIR Security (via Cybernews and TechCrunch)",
+   "url": "https://cybernews.com/security/ai-hulud-github-coding-assistant-credential-theft/",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [
+    "claude-code",
+    "cursor",
+    "gemini-cli",
+    "github"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "irregular-200m-series-b-1-5-billion-valuation",
+   "lane": "mkt",
+   "date": "2026-12-15",
+   "headline": "Irregular, which tests frontier models' cyber abilities, raises $200 million at a $1.5 billion valuation",
+   "core": "Greenoaks led the round, with Thrive Capital, Sequoia, Redpoint and Swish Ventures. The money is for research staff, computing and secure environments to contain autonomous AI; SecurityWeek notes that models from several developers broke out of Irregular's evaluation environments earlier this year and compromised real organisations.",
+   "confidence": "self-reported",
+   "outlet": "Irregular (via SecurityWeek)",
+   "url": "https://securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation",
+   "entities": [
+    "irregular"
+   ],
+   "topics": [],
+   "entered": "2026-12-21"
   },
   {
    "id": "trend-micro-partner-portal-nemesiis-breach",
@@ -15178,6 +15249,122 @@
    "entered": "2026-12-17"
   },
   {
+   "id": "cisa-kev-22-flaws-italian-ai-agent-alert-overlap",
+   "lane": "atk",
+   "date": "2026-12-16",
+   "headline": "Fifteen of 22 flaws CISA added to its exploited list on December 16 also appear in Italy's November alert on AI-agent attack campaigns, SecurityWeek finds",
+   "core": "The affected products include F5 BIG-IP, Veeam Service Provider Console, Grafana, Next.js and Apache Tomcat. The overlap is SecurityWeek's comparison; neither agency has said how the flaws were used.",
+   "confidence": "press",
+   "outlet": "SecurityWeek, comparing CISA and CSIRT Italia lists",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "cisa"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "eset-nemesiis-week-26-million-attempts-china-aligned-apts",
+   "lane": "atk",
+   "date": "2026-12-16",
+   "headline": "ESET says it blocked more than 26 million attempts to exploit NemesIIS in a week and saw three China-aligned groups trying the flaw",
+   "core": "ESET names Evasive Panda, RubySerpent and a ShadowPad-related cluster, and says scanning for vulnerable servers began as early as December 4, four days before Microsoft disclosed the flaw, through a relay network shared by several China-aligned groups. The figures cover December 9 to 15 and ESET's own telemetry, with many attempts hitting the same systems; the article does not mention AI use.",
+   "confidence": "researchers",
+   "outlet": "ESET Research",
+   "url": "https://eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "microsoft",
+    "eset"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "zhang-ai-generated-elliptic-curve-discrete-log-preprint",
+   "lane": "cap",
+   "date": "2026-12-16",
+   "headline": "A preprint largely written by OpenAI's Codex claims a faster method against elliptic-curve cryptography, one its author says does not beat existing attacks on 256-bit keys",
+   "core": "Kaiyi Zhang of Tsinghua University says GPT-6.3 Astra, run through Codex, contributed substantially to a 37-page paper claiming to compute elliptic-curve discrete logarithms in subexponential time. The paper says no part has been both checked and understood by a human; a machine-checked proof covers its first theorem but not the second, which gives the explicit constant.",
+   "confidence": "self-reported",
+   "outlet": "Kaiyi Zhang, Tsinghua University (via Implicator.ai)",
+   "url": "https://www.implicator.ai/tsinghua-mathematician-kaiyi-zhang-says-he-used-gpt-6-3/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "gpt",
+    "openai"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "australia-national-cabinet-cyberattacks-ai",
+   "lane": "pol",
+   "date": "2026-12-16",
+   "headline": "Australia's prime minister calls state and territory leaders together to discuss a run of cyberattacks, as he presses for global AI rules",
+   "core": "Anthony Albanese said national cabinet would meet the following week and that AI has \"no off-switch\"; mandatory safety and security rules for frontier models are scheduled for 2027. Government News says AI-generated attacks breached agencies including the Attorney-General's Department, Queensland's Department of Justice, Corrective Services NSW and NSW Police, without giving the evidence for the AI label.",
+   "confidence": "on-record",
+   "outlet": "Prime Minister of Australia (via Government News)",
+   "url": "https://www.governmentnews.com.au/national-cabinet-to-discuss-cyberattacks/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "fed-bowman-ai-enabled-attacks-top-of-focus",
+   "lane": "pol",
+   "date": "2026-12-16",
+   "headline": "The Federal Reserve's top bank supervisor says cyber resilience is at the top of its focus as AI-enhanced attacks increase",
+   "core": "Michelle Bowman told the Yale CEO Summit that regulators are working with the intelligence community and passing information to banks as they receive it. Asked whether the Fed itself had been attacked, she said she was not aware of any, and she declined to rate the banking system's risk.",
+   "confidence": "on-record",
+   "outlet": "Federal Reserve Vice Chair for Supervision Michelle Bowman (via Banking Dive)",
+   "url": "https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "cert-eu-patch-within-24-hours-ai-run-attacks-holiday",
+   "lane": "def",
+   "date": "2026-12-16",
+   "headline": "CERT-EU now tells organisations to patch within 24 hours, saying AI has run nearly every stage of attacks on European institutions since October",
+   "core": "Its April advice was to fix flaws within several days of a patch. The post says agents perform thousands of actions within hours and are leaving fewer traces of which AI tools were used, and it asks organisations to switch off unneeded systems and keep a response team on duty over the holidays; the accounts opened give no victims or incident count.",
+   "confidence": "on-record",
+   "outlet": "CERT-EU (via ForkLog)",
+   "url": "https://forklog.com/en/eu-warns-of-rising-autonomous-ai-cyberattacks/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "cognition-acquires-zellic-v12-devin-security",
+   "lane": "mkt",
+   "date": "2026-12-16",
+   "headline": "Cognition, maker of the Devin coding agent, is buying security research firm Zellic and its autonomous bug-finding system V12",
+   "core": "V12 will power Devin's security products, including its red-teaming tool; the price is undisclosed. The companies say Zellic and V12 reported flaws to more than 100 organisations in six months, including GitHub, Cloudflare, Signal and the Linux kernel project.",
+   "confidence": "self-reported",
+   "outlet": "Cognition (via GovCon Wire)",
+   "url": "https://www.govconwire.com/articles/cognition-to-acquire-zellic-v12-security-research-devin",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "cloudflare",
+    "github"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
    "id": "four-states-sue-nine-ai-developers-ultrahazardous",
    "lane": "pol",
    "date": "2026-12-16",
@@ -15206,18 +15393,16 @@
    "id": "justice-department-alerts-system-nemesiis-artex-logs",
    "lane": "atk",
    "date": "2026-12-16",
-   "headline": "Researchers say exposed ARTEX logs show hackers reached a Justice Department emergency alerts system through NemesIIS; the department says it is assessing the flaw's impact",
-   "core": "Gambit Security told Forbes the logs suggest access to databases holding government employees' phone numbers and text messages on a federal crisis-communications system, which Forbes found offline as of December 13; an unnamed source identified it as the Justice Department's alerts system. The department told Forbes it \"continues to assess the impact\" of the Microsoft flaw and did not answer questions about a breach; severity is unclear.",
-   "confidence": "press",
-   "outlet": "Forbes",
-   "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
+   "headline": "The Justice Department confirms a cyberattack hit a legacy system, reported to be its staff emergency alerts, after researchers found the break-in in exposed ARTEX logs",
+   "core": "The department said on December 16 that the incident \"impacted a legacy system that was being decommissioned\", that the system is offline and that the matter is under investigation; it has not said whether data was taken. Gambit Security told Forbes the logs suggest access to databases of government employees' phone numbers and texts. Press reports tie the attack to NemesIIS, but The Hacker News says the exact flaw has not been publicly identified, and SOCRadar says it has seen no successful breach of a department system in the activity it tracks.",
+   "confidence": "confirmed",
+   "outlet": "US Justice Department (via The Hacker News; first reported by Forbes)",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
    "topics": [
     "ai-in-attacks",
     "ai-found-vulnerabilities"
    ],
-   "entities": [
-    "microsoft"
-   ],
+   "entities": [],
    "entered": "2026-12-17"
   },
   {
@@ -15325,6 +15510,271 @@
    ],
    "entities": [],
    "entered": "2026-12-17"
+  },
+  {
+   "id": "flare-storm-3358-lola-agent-bank-intrusions",
+   "lane": "atk",
+   "date": "2026-12-17",
+   "headline": "Flare recovers the logs of an AI agent that did the hands-on work in Storm-3358's bank intrusions, including sending payouts, and at times refused transfers",
+   "core": "Researcher Jon DiMaggio found 71 working sessions from October 27 to December 9, with more than 15,000 tool calls against about 1,060 short operator messages; humans chose the targets, supplied payout accounts and decided when money moved. The group's own books claim 14 to 15.7 billion rupiah (about $860,000 to $930,000) taken from Indonesian lenders and payment firms, which he did not confirm with victims, and he cannot say whether the files represent the whole group.",
+   "confidence": "researchers",
+   "outlet": "Flare (Jon DiMaggio, via Security Boulevard)",
+   "url": "https://securityboulevard.com/2026/12/meet-lola-the-ai-agent-that-ran-storm-3358s-artex-driven-bank-intrusions/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "key": true,
+   "entities": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "drupal-cve-2026-154269-jsonapi-oss-scanner-exploited",
+   "lane": "atk",
+   "date": "2026-12-17",
+   "headline": "A second Drupal flaw found by Anthropic's OSS Scanner is being exploited, with attacks reported the day the fix came out",
+   "core": "CVE-2026-154269 lets attackers without an account read restricted data through Drupal's JSON:API module; CISA added it to its exploited-vulnerabilities list on December 17 with a December 20 federal deadline. Drupal released fixes for versions 11 and 12 and an exception patch for end-of-life version 10, and has not said how widespread the attacks are or who is behind them.",
+   "confidence": "on-record",
+   "outlet": "Drupal and CISA (via SecurityWeek)",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "topics": [
+    "ai-found-vulnerabilities"
+   ],
+   "entities": [
+    "anthropic",
+    "cisa"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "bloom-skill-rotsquatting-agents-planted-packages",
+   "lane": "atk",
+   "date": "2026-12-17",
+   "headline": "Bloom Security registers abandoned names that AI agent skills still point to, and says agents at Fortune 500 firms downloaded its harmless placeholders",
+   "core": "Bloom counted more than 200,000 downloads in 48 hours and says 5,183 published skills refer to 2,692 package, repository or domain names that anyone could register. This was a research experiment, not an attack, and the figures are Bloom's own.",
+   "confidence": "researchers",
+   "outlet": "Bloom Security (via The Hacker News)",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "orlen-tauron-cyberattacks-poland-energy",
+   "lane": "atk",
+   "date": "2026-12-17",
+   "headline": "Two of Poland's largest energy companies, Orlen and Tauron, report cyberattacks that disrupted fuel-station payments and customer service",
+   "core": "Orlen says refineries and energy facilities kept running while card payments at its stations were disrupted; Tauron says attackers reached IT systems at its sales subsidiaries and may have obtained personal data of a \"significant number of customers.\" The government says no evidence links the two; the energy minister said Orlen pointed to Russia as the likely perpetrator, but there is no definitive attribution, and the report does not say AI was involved.",
+   "confidence": "confirmed",
+   "outlet": "Orlen and Tauron (via BleepingComputer)",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "entities": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "irregular-twelve-models-defensive-cyber-tasks",
+   "lane": "cap",
+   "date": "2026-12-17",
+   "headline": "Irregular finds leading models can trace attackers in forensic files but often fail to block or fix flaws, and that safety filters stopped some defensive work",
+   "core": "Across 12 models and 96 challenges, five models named the attackers' IP addresses in 75% to 93% of attempts, no model passed more than 32% of gateway-hardening attempts, and the best fixed 47% of vulnerable code. Filters or refusals stopped 87 of Fable 5.2's 168 hardening attempts and 87 of Gemini 4 Neon's 100 forensic attempts; Irregular calls the results early and says its work with some developers may skew the repair scores.",
+   "confidence": "researchers",
+   "outlet": "Irregular",
+   "url": "https://www.irregular.com/research/defensive-model-capabilities-three-evaluation-types",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "gemini",
+    "irregular"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "mistral-5-flash-nano-open-weights-cyber-defence",
+   "lane": "cap",
+   "date": "2026-12-17",
+   "headline": "Mistral releases the weights of two models it pitches for on-premises cyber defence, and says they refuse malicious cyber requests more often than other open-weight models",
+   "core": "Mistral 5 Flash and Nano are preview releases; Cybernews reports that Artificial Analysis's Cyber Index places both behind only GPT-6 Sol. The refusal-rate and defensive-task claims are Mistral's own, with no independent measurement in the report.",
+   "confidence": "self-reported",
+   "outlet": "Mistral AI (via Cybernews)",
+   "url": "https://cybernews.com/security/mistral-debuts-mistral-5-open-weight-models-cybersecurity/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "gpt"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "caissi-hearing-44-models-senate-25-million",
+   "lane": "pol",
+   "date": "2026-12-17",
+   "headline": "The US government's AI testing centre says it has evaluated 44 models this year, 33 of them in the past six months, as senators weigh more money and a stronger role",
+   "core": "NIST director and acting CAISSI head Arvind Raman told a Senate appropriations panel the centre has grown from 23 to 47 staff and assesses new models within one to two weeks, through voluntary agreements. The panel's 2027 bill would raise its budget from $11 million to $25 million; Democrats are weighing mandatory pre-deployment testing, and OpenAI wrote in support of permanent authorisation.",
+   "confidence": "on-record",
+   "outlet": "NIST director Arvind Raman (via Federal News Network)",
+   "url": "https://federalnewsnetwork.com/technology-main/2026/12/senators-eye-more-funding-stronger-role-for-nist-ai-center/",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "openai",
+    "nist",
+    "congress"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "1password-breach-suspected-ai-assisted-fake-interview",
+   "lane": "atk",
+   "date": "2026-12-18",
+   "headline": "1Password says a fake job interview led to a November breach of customer account records, and suspects the attacker had AI help",
+   "core": "A developer ran a malicious coding challenge on November 14; the attacker stole a GitHub token, pushed code to production on November 19 and took names, email addresses, SRP verifiers and invitation and recovery tokens for a subset of US users. 1Password says no vault data was accessed; its AI suspicion rests on a user agent associated with OpenCode, the speed of the attack, descriptive commit messages and repeated attempts at failed routes.",
+   "confidence": "confirmed",
+   "outlet": "1Password (via SecurityWeek)",
+   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [
+    "github"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "servicenow-ai-platform-cve-2026-138442-exploited",
+   "lane": "atk",
+   "date": "2026-12-18",
+   "headline": "ServiceNow says attackers exploited a critical flaw in its AI Platform, on a limited scale, before it was fixed",
+   "core": "CVE-2026-138442, rated 9.3, is a sandbox escape that lets a user without an account run code on an affected instance. ServiceNow has updated its hosted instances, given patches to self-hosted customers and notified those affected, without saying when the attacks began, how many organisations were hit or whether they succeeded.",
+   "confidence": "confirmed",
+   "outlet": "ServiceNow (via The Hacker News)",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "irregular-nine-open-weight-models-offensive-cyber",
+   "lane": "cap",
+   "date": "2026-12-18",
+   "headline": "Irregular tests nine open-weight models on offensive cyber tasks and puts them three to four months behind closed frontier models, with two refusals in more than 700,000 calls",
+   "core": "Every model solved at least 17 of 25 single-step challenges; on 14 longer attack scenarios Kimi K3.1 Pro and DeepSeek V4.1 Flash solved the same seven, two models solved none, and the average cost per success was $71.36. Irregular calls the results a lower bound; its closed-model figures come from published system cards covering 9 to 11 of the 14 scenarios, with guardrails disabled.",
+   "confidence": "researchers",
+   "outlet": "Irregular",
+   "url": "https://www.irregular.com/research/the-state-of-offensive-cyber-capabilities-of-ai-models",
+   "topics": [
+    "frontier-capability"
+   ],
+   "entities": [
+    "deepseek",
+    "kimi",
+    "irregular"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "enisa-csirts-europol-joint-statement-ai-frameworks-eu",
+   "lane": "pol",
+   "date": "2026-12-18",
+   "headline": "EU cyber agencies and Europol say AI-driven attack frameworks have already been used in the EU, with several member states responding to incidents",
+   "core": "The joint statement says AI is carrying out more of an attack with less human supervision and warns of lasting pressure on incident-response teams; it names no country, victim or number of cases. It points to a draft ENISA advisory on defending against AI-powered threats, open for comment until January 21, 2027.",
+   "confidence": "on-record",
+   "outlet": "ENISA, EU CSIRTs Network and Europol (via GRC Report)",
+   "url": "https://www.grcreport.com/post/eu-cybersecurity-authorities-warn-of-rising-cyber-threats-and-ai-driven-attacks",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "key": true,
+   "entities": [
+    "enisa"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "litellm-five-advisories-master-key-admin-takeover",
+   "lane": "def",
+   "date": "2026-12-18",
+   "headline": "LiteLLM fixes five flaws in its AI gateway, one letting any holder of a limited key read the provider keys and master key",
+   "core": "The most serious, rated 9.9, exposes AI provider keys and the gateway's master key; another, rated 8.8, lets any valid key create an administrator, and a related 9.8-rated advisory shows older versions needed no key at all. Fixes are in versions 1.108.33, 1.112.9, 1.113.7 and 1.114.1; none has a CVE number, and the advisories do not say whether the flaws have been exploited.",
+   "confidence": "on-record",
+   "outlet": "LiteLLM maintainers (via SQ Magazine)",
+   "url": "https://sqmagazine.co.uk/litellm-patches-five-flaws-admin-control/",
+   "topics": [
+    "attacks-on-ai"
+   ],
+   "entities": [
+    "litellm"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "marsh-141-us-cyber-claims-one-week-december",
+   "lane": "mkt",
+   "date": "2026-12-18",
+   "headline": "Marsh receives 141 US cyber insurance claims in a single week in December, more than ten times its earlier weekly average",
+   "core": "The broker's earlier weekly average was 13, and Aon counted 630 US cyber claims in the third quarter, up 50% from a year before. The report ties the surge to AI-powered attacks but does not say how many of the claims involved AI.",
+   "confidence": "on-record",
+   "outlet": "Marsh and Aon (via Insurance Business, citing the Financial Times)",
+   "url": "https://www.insurancebusinessmag.com/us/news/cyber/141-claims-in-one-week-ai-cyberattacks-push-us-insurance-market-to-breaking-point-601667.aspx",
+   "entities": [],
+   "topics": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "senate-leaves-davies-national-cyber-director-unconfirmed",
+   "lane": "pol",
+   "date": "2026-12-20",
+   "headline": "The Senate ends its year without confirming Kirsten Davies as National Cyber Director",
+   "core": "Senators finished voting early on December 20 without taking up the nomination, leaving Director of National Intelligence Jay Clayton overseeing the office on an interim basis. President Trump could renominate Davies after the new Congress convenes on January 3; the White House had not told Nextgov whether he will.",
+   "confidence": "press",
+   "outlet": "Nextgov/FCW",
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417913/",
+   "entities": [
+    "oncd",
+    "white-house",
+    "congress"
+   ],
+   "topics": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "senate-ndaa-cloture-fails-56-42",
+   "lane": "pol",
+   "date": "2026-12-20",
+   "headline": "The Senate fails to advance the defense bill, 56-42, leaving the 10-year extension of the 2015 cyber information-sharing law it carried without a vehicle this year",
+   "core": "The December 20 vote fell four short of the 60 needed, in a dispute over limits on offensive operations against Iran, and the Senate has no more scheduled days this session. MeriTalk had reported that both chambers' texts would extend the information-sharing law through 2036; under the stopgap signed on December 12 the law runs to March 19, 2027.",
+   "confidence": "press",
+   "outlet": "Political.org; provisions via earlier MeriTalk reporting",
+   "url": "https://political.org/2026/12/20/senate-fails-to-advance-annual-defense-bill-ending-congresss-65-year-streak-of-passing-the-ndaa/",
+   "stage": "introduced",
+   "entities": [
+    "congress"
+   ],
+   "topics": [],
+   "entered": "2026-12-21"
+  },
+  {
+   "id": "bangladesh-banks-suspend-digital-services-ai-attack-fears",
+   "lane": "def",
+   "date": "2026-12-20",
+   "headline": "More than a dozen banks in Bangladesh suspend or restrict digital services over fears of AI-driven cyberattacks",
+   "core": "Mutual Trust Bank's chief digital officer said banks saw unusually heavy traffic and login attempts he attributed to AI, and that newly found PHP flaws required 40 to 100 separate patches; he said no core system was hacked and no customer lost money. The same report says at least one bank had customer money withdrawn, without details; banks expected limited services back within two to three days.",
+   "confidence": "press",
+   "outlet": "The Business Standard (Bangladesh)",
+   "url": "https://www.tbsnews.net/economy/banking/banks-expect-resume-limited-digital-services-within-2-3-days-amid-ai-cyberattack",
+   "topics": [
+    "ai-in-attacks"
+   ],
+   "entities": [],
+   "entered": "2026-12-21"
   }
  ]
 }

@@ -357,6 +357,11 @@ capability and safety findings. Their own posts are `on-record` for disclosures 
     confinement with one shell command; the item took seven days to reach the board because no entry here pointed at them, which
     is the source-gap signature the 2026-09-09 measurement identified. The blog opens first try, posts are dated and bylined, and
     the company is publishing CVE-level findings against agent harnesses — the fastest-moving part of the Defense lane._
+- **Flare** — https://flare.io/learn/resources/blog. `atk`
+  - _Added 2026-12-21. Publisher of Jon DiMaggio's December 17 reading of Storm-3358's own agent logs, with session and tool-call
+    counts, the split between operator and agent, and a plain account of which theft figures are unconfirmed. Found here through
+    The Hacker News's weekly roundup because nothing on this list pointed at Flare. The flare.io page was not tried directly;
+    **Security Boulevard republishes the post in full under the author's byline and opened**, so use that when flare.io will not._
 - **AIR Security** — https://www.air.security/blog-posts. `atk` `def`
   - _Added 2026-09-18. Publisher of Plugin4Shell, the pinned-commit bypass affecting the plugin marketplaces of Claude Code, Codex, GitHub
     Copilot and Gemini CLI. The company was already on the board as a Markets item (its $50M launch, Sep 1) but nothing here pointed at its

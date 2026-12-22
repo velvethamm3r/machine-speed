@@ -42,6 +42,31 @@
       ],
       "cases": [
         {
+          "id": "drupaljson",
+          "name": "Drupal JSON:API flaw",
+          "sub": "CVE-2026-154269",
+          "reviewed": false,
+          "changed": "2026-12-21",
+          "stops": [
+            {
+              "on": true,
+              "text": "Drupal credits Anthropic's OSS Scanner"
+            },
+            {
+              "on": true,
+              "text": "Drupal 11 and 12, and an exception patch for 10"
+            },
+            {
+              "on": true,
+              "date": "2026-12-17",
+              "text": "Dec 17 · on CISA's exploited list"
+            }
+          ],
+          "items": [
+            "drupal-cve-2026-154269-jsonapi-oss-scanner-exploited"
+          ]
+        },
+        {
           "id": "orjson",
           "name": "orjson Python library",
           "sub": "CVE-2026-111182, -111186, -111189, -120505, -120506",
@@ -98,7 +123,8 @@
             "socradar-global-nemesiis-532-servers-56-countries",
             "justice-department-alerts-system-nemesiis-artex-logs",
             "nemesiis-ransomware-57-seconds-huntress-3700-servers",
-            "trend-micro-partner-portal-nemesiis-breach"
+            "trend-micro-partner-portal-nemesiis-breach",
+            "eset-nemesiis-week-26-million-attempts-china-aligned-apts"
           ]
         },
         {
@@ -906,7 +932,8 @@
             "kimi-k3-joint-eval",
             "irregular-kimi-k3-first-open-weight-solve",
             "moonshot-kimi-k3-1-pro-cyber-data-removed-before-open-weights",
-            "uk-aisi-kimi-k3-1-pro-comparable-mythos-5-cyber-ranges"
+            "uk-aisi-kimi-k3-1-pro-comparable-mythos-5-cyber-ranges",
+            "irregular-nine-open-weight-models-offensive-cyber"
           ],
           "changed": "2026-12-10"
         },
@@ -1063,6 +1090,84 @@
       "open": "korea",
       "cases": [
         {
+          "id": "onepassword",
+          "name": "1Password breach",
+          "sub": "1Password · Dec 18",
+          "reviewed": false,
+          "changed": "2026-12-21",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-18",
+              "text": "Dec 18 · AI assistance suspected"
+            },
+            {
+              "on": true,
+              "date": "2026-12-18",
+              "text": "Dec 18 · 1Password confirms the breach, suspects AI help"
+            },
+            {
+              "on": false,
+              "text": "Not attributed"
+            }
+          ],
+          "items": [
+            "1password-breach-suspected-ai-assisted-fake-interview"
+          ]
+        },
+        {
+          "id": "deutz",
+          "name": "DEUTZ SerDia updater",
+          "sub": "Microsoft · Dec 14",
+          "reviewed": false,
+          "changed": "2026-12-21",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-14",
+              "text": "Dec 14 · Microsoft: agentic framework, more than 1,000 devices"
+            },
+            {
+              "on": false,
+              "text": "No DEUTZ response reported"
+            },
+            {
+              "on": false,
+              "text": "Not attributed"
+            }
+          ],
+          "items": [
+            "microsoft-deutz-serdia-updater-agentic-framework"
+          ]
+        },
+        {
+          "id": "lola",
+          "name": "Storm-3358 bank intrusions",
+          "sub": "Microsoft · Nov 6; Flare · Dec 17",
+          "reviewed": false,
+          "changed": "2026-12-21",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-11-06",
+              "text": "Nov 6 · Microsoft: ARTEX used against financial organisations"
+            },
+            {
+              "on": false,
+              "text": "No victim has confirmed"
+            },
+            {
+              "on": true,
+              "date": "2026-11-06",
+              "text": "Nov 6 · Microsoft: Cambodia-based Storm-3358"
+            }
+          ],
+          "items": [
+            "microsoft-storm-3358-artex-financial-sector",
+            "flare-storm-3358-lola-agent-bank-intrusions"
+          ]
+        },
+        {
           "id": "inception",
           "name": "ARTEX in an Inception extortion incident",
           "sub": "CL-CRI-1331 · Unit 42",
@@ -1093,7 +1198,7 @@
           "name": "Justice Department alerts system",
           "sub": "Forbes · Dec 16",
           "reviewed": false,
-          "changed": "2026-12-17",
+          "changed": "2026-12-21",
           "stops": [
             {
               "on": true,
@@ -1101,8 +1206,9 @@
               "text": "Dec 16 · Gambit: exposed ARTEX logs show access"
             },
             {
-              "on": false,
-              "text": "Department says it is assessing the flaw's impact"
+              "on": true,
+              "date": "2026-12-16",
+              "text": "Dec 16 · department confirms a legacy system was hit"
             },
             {
               "on": false,
@@ -1521,6 +1627,85 @@
       "open": "langflow",
       "cases": [
         {
+          "id": "aihulud",
+          "name": "AI-Hulud in agent instruction files",
+          "sub": "AIR Security",
+          "reviewed": false,
+          "changed": "2026-12-21",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-15",
+              "text": "Dec 15 · AIR Security, via TechCrunch"
+            },
+            {
+              "on": false,
+              "text": "Not stated"
+            },
+            {
+              "on": true,
+              "date": "2026-12-07",
+              "text": "Dec 7 · planted in 345 repositories in 44 minutes"
+            }
+          ],
+          "items": [
+            "air-ai-hulud-coding-agent-instruction-files-worm"
+          ]
+        },
+        {
+          "id": "litellm5",
+          "name": "LiteLLM gateway, five advisories",
+          "sub": "No CVE numbers",
+          "reviewed": false,
+          "changed": "2026-12-21",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-18",
+              "text": "Dec 18 · LiteLLM maintainers"
+            },
+            {
+              "on": true,
+              "date": "2026-12-18",
+              "text": "Dec 18 · 1.108.33, 1.112.9, 1.113.7 and 1.114.1"
+            },
+            {
+              "on": false,
+              "text": "Not stated"
+            }
+          ],
+          "items": [
+            "litellm-five-advisories-master-key-admin-takeover"
+          ]
+        },
+        {
+          "id": "servicenow2",
+          "name": "ServiceNow AI Platform sandbox escape",
+          "sub": "CVE-2026-138442",
+          "reviewed": false,
+          "changed": "2026-12-21",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-18",
+              "text": "Dec 18 · ServiceNow"
+            },
+            {
+              "on": true,
+              "date": "2026-12-18",
+              "text": "Dec 18 · hosted instances updated, patches for others"
+            },
+            {
+              "on": true,
+              "date": "2026-12-18",
+              "text": "Dec 18 · ServiceNow: limited exploitation before the fix"
+            }
+          ],
+          "items": [
+            "servicenow-ai-platform-cve-2026-138442-exploited"
+          ]
+        },
+        {
           "id": "zotero",
           "name": "zotero-mcp-server hijacked release",
           "sub": "Version 0.18.1 · Dec 10",
@@ -1790,6 +1975,31 @@
       "chipOff": "Not attributed",
       "open": "cold",
       "cases": [
+        {
+          "id": "orlen",
+          "name": "Orlen and Tauron, Poland",
+          "sub": "Dec 17",
+          "reviewed": false,
+          "changed": "2026-12-21",
+          "stops": [
+            {
+              "on": true,
+              "date": "2026-12-17",
+              "text": "Dec 17 · fuel-station payments and customer service disrupted"
+            },
+            {
+              "on": false,
+              "text": "None reported"
+            },
+            {
+              "on": false,
+              "text": "Not definitively attributed"
+            }
+          ],
+          "items": [
+            "orlen-tauron-cyberattacks-poland-energy"
+          ]
+        },
         {
           "id": "cold",
           "name": "Refrigeration controllers across Europe",
