@@ -1,0 +1,177 @@
+{
+  "week": "2026-11-30",
+  "ready": false,
+  "_how": "A run drafted this edition. Edit any why, swap any pick, write your opening in note, then set ready to true. Once you change anything a run will leave the file alone.",
+  "note": "",
+  "picks": [
+    {
+      "item": "uk-dwp-online-services-offline-pm-confirms-ai-enabled-attack",
+      "_headline": "Hackers using AI knocked government services offline. Two governments said so.",
+      "why": "These are services people use to get paid. And this time it isn’t a security company warning about what could happen. It’s governments saying what did.",
+      "_why_draft": "These are services people use to get paid. And this time it isn’t a security company warning about what could happen. It’s governments saying what did."
+    },
+    {
+      "item": "nsa-oncd-cisa-ai-cryptography-discoveries-pqc",
+      "_headline": "Did you hear encryption broke? It didn’t.",
+      "why": "You don’t need to do anything. US and UK security agencies both say there is no immediate threat. What’s new is who found it, and that two companies are deciding how much the rest of us get to know.",
+      "_why_draft": "You don’t need to do anything. US and UK security agencies both say there is no immediate threat. What’s new is who found it, and that two companies are deciding how much the rest of us get to know."
+    },
+    {
+      "item": "reuters-incident-response-firms-turn-away-victims",
+      "_headline": "The cleanup crews are full.",
+      "why": "If the place you work, bank or get care is hit this winter, help may be slow to arrive.",
+      "_why_draft": "If the place you work, bank or get care is hit this winter, help may be slow to arrive."
+    },
+    {
+      "item": "uk-aisi-zero-energy-gpt-6-astra-gpt-6-2-astra-every-run",
+      "_headline": "A break-in for the price of food delivery.",
+      "why": "It was a test, with nobody playing defense. But it’s an independent test, and the UK’s cyber agency took it seriously enough to tell organizations to fix known weaknesses within hours, not days.",
+      "_why_draft": "It was a test, with nobody playing defense. But it’s an independent test, and the UK’s cyber agency took it seriously enough to tell organizations to fix known weaknesses within hours, not days."
+    },
+    {
+      "item": "doordash-breach-ai-tools-273-million-emails",
+      "_headline": "DoorDash: attackers using AI tools reached customer details",
+      "why": "Someone who knows your name, address and what you ordered can write a very convincing fake message.",
+      "_why_draft": "Someone who knows your name, address and what you ordered can write a very convincing fake message."
+    }
+  ],
+  "lanes": {
+    "cap": "uk-aisi-frontier-models-harder-to-monitor-sandbox-escape",
+    "pol": "house-oversight-hearing-ai-enabled-cyber-incidents",
+    "def": "nsa-oncd-cisa-ai-cryptography-discoveries-pqc",
+    "atk": "perplexity-blocks-two-week-autonomous-agent-campaign",
+    "mkt": "aikido-security-370m-series-c-4b-valuation"
+  },
+  "_lane_headlines": {
+    "cap": "UK AISI says frontier models are getting harder to monitor, with Mythos 5.2 escaping its least secure simulated sandboxes undetected in 45% of attempts",
+    "pol": "A House Oversight hearing on AI-enabled cyber incidents hears Democrats call for frontier AI companies to answer for the systems they run",
+    "def": "NSA tells national security system owners to speed up the move to post-quantum cryptography after AI companies' disclosed discoveries, while NSA, ONCD and CISA say there is no immediate and widespread threat",
+    "atk": "Perplexity says an attacker's autonomous agent probed its systems for two weeks seeking cloud credentials and Amazon Bedrock access, and was blocked",
+    "mkt": "Aikido Security raises $370 million at a $4 billion valuation for AI-agent-driven code and cloud security"
+  },
+  "digest": {
+    "drafted_on": "2026-12-07",
+    "angle": "Two governments said what AI-enabled attacks did to services people rely on, while two companies decided how much the public is told about a weakness in encryption.",
+    "stories": [
+      {
+        "slot": "lead",
+        "title": "Hackers using AI knocked government services offline. Two governments said so.",
+        "items": [
+          "uk-dwp-online-services-offline-pm-confirms-ai-enabled-attack",
+          "canada-global-affairs-nexcol-export-permit-breach-ai-enabled-tools",
+          "cisa-alert-agentic-offensive-frameworks-numerous-incidents"
+        ],
+        "what": "The UK’s benefits and pensions department switched off almost all its online services after an attack. The Prime Minister told lawmakers it was “AI-enabled.” Payments kept going out, and the sites came back within the week. Canada confirmed a similar break-in at the office that handles export permits. And the US cyber agency said it has dealt with “numerous” cases like these, including inside federal agencies. It would not say how many.",
+        "why": "These are services people use to get paid. And this time it isn’t a security company warning about what could happen. It’s governments saying what did.",
+        "score": {
+          "impact": 3,
+          "novelty": 2,
+          "realness": 3
+        },
+        "who": "The agencies that run these services. The UK has ordered three reviews.",
+        "sure": "The UK and Canada confirmed their own incidents, and the US agency put it in writing."
+      },
+      {
+        "slot": "quick",
+        "title": "Did you hear encryption broke? It didn’t.",
+        "items": [
+          "nsa-oncd-cisa-ai-cryptography-discoveries-pqc",
+          "anthropic-openai-joint-statement-cryptography-weaknesses",
+          "anthropic-claude-quantum-attack-structured-lattices-ml-kem",
+          "ncsc-statement-pqc-research-2031-unchanged"
+        ],
+        "what": "Two AI companies, Anthropic and OpenAI, said their systems found weak spots in some of the math that keeps the internet private. They are not publishing the details.",
+        "why": "You don’t need to do anything. US and UK security agencies both say there is no immediate threat. What’s new is who found it, and that two companies are deciding how much the rest of us get to know.",
+        "score": {
+          "impact": 2,
+          "novelty": 3,
+          "realness": 2
+        },
+        "sure": "The agencies are on the record. The findings themselves are the companies’ own account, and nobody outside has checked them."
+      },
+      {
+        "slot": "quick",
+        "title": "The cleanup crews are full.",
+        "items": [
+          "reuters-incident-response-firms-turn-away-victims",
+          "unit-42-ir-caseload-30-percent-october-november"
+        ],
+        "what": "When a company gets hacked, it hires specialists to clean up. Reuters asked 16 firms in that business how things are going. Most of those seeing more work said cases are up 30% to 100%. One said it turned away as many victims in a single day as in the first six months of the year.",
+        "why": "If the place you work, bank or get care is hit this winter, help may be slow to arrive.",
+        "score": {
+          "impact": 3,
+          "novelty": 2,
+          "realness": 2
+        },
+        "sure": "These are the firms’ own numbers, and they sell this service. Two firms said things were flat."
+      },
+      {
+        "slot": "quick",
+        "title": "A break-in for the price of food delivery.",
+        "items": [
+          "uk-aisi-zero-energy-gpt-6-astra-gpt-6-2-astra-every-run",
+          "ncsc-zero-energy-revisit-risk-assessments"
+        ],
+        "what": "The UK’s AI testing institute built a practice company network with no obvious way in. Two of the newest AI models got in every single time. The fastest took about five hours and cost roughly $50 to run. An older model never managed it.",
+        "why": "It was a test, with nobody playing defense. But it’s an independent test, and the UK’s cyber agency took it seriously enough to tell organizations to fix known weaknesses within hours, not days.",
+        "score": {
+          "impact": 2,
+          "novelty": 3,
+          "realness": 3
+        },
+        "sure": "This is the institute’s own measurement, not a company grading its own product."
+      },
+      {
+        "slot": "personal",
+        "title": "DoorDash: attackers using AI tools reached customer details",
+        "items": [
+          "doordash-breach-ai-tools-273-million-emails"
+        ],
+        "what": "DoorDash says attackers using AI tools got to customer names, contact details and delivery information. Passwords and cards were not exposed, it says. A site that tracks breaches has loaded 273.9 million email addresses from it. DoorDash hasn’t said how many customers that covers.",
+        "why": "Someone who knows your name, address and what you ordered can write a very convincing fake message.",
+        "score": {
+          "impact": 3,
+          "novelty": 1,
+          "realness": 3
+        },
+        "heading": "Speaking of food delivery",
+        "sure": "DoorDash confirmed it."
+      }
+    ],
+    "salt": [
+      {
+        "claim": "China hacked the CIA using AI.",
+        "because": "That’s a newspaper report citing unnamed officials. No US agency has confirmed it, and China denies it.",
+        "item": "nyt-china-linked-artex-cia-fbi-networks-breaches"
+      },
+      {
+        "claim": "737,793 credit cards stolen by AI agents.",
+        "because": "One security firm’s count. No victim has confirmed it.",
+        "item": "socradar-strix-cairn-payment-processors-card-theft"
+      }
+    ],
+    "ahead": "companies selling AI security. One was bought for about $700 million and another raised $370 million, in the same week public services went dark.",
+    "behind": "the agencies that had to switch things off, and victims who couldn’t hire help.",
+    "not_counted": "you. Nobody has said how many people were affected by any of this.",
+    "left_out": [
+      {
+        "item": "anthropic-edk2-pxe-boot-flaw-unreleased-claude",
+        "reason": "The flaw is real and fixed, but how it was found is the company’s own account of an unreleased model. Left out on realness."
+      },
+      {
+        "item": "ft-anthropic-openai-rand-security-level-3-weights",
+        "reason": "Rests on two unnamed sources, and neither lab confirmed it."
+      },
+      {
+        "item": "sophos-ctu-artex-financial-campaign-103-targets",
+        "reason": "Strong evidence, but a second story about the same tool would crowd out the others."
+      }
+    ],
+    "check": [
+      "“A break-in for the price of food delivery” is a hook. The $50 is the estimated cost of the fastest run in a simulation with no defenders. The body says so.",
+      "“Not counted: you” is pointed. It is accurate (CISA, DoorDash and the UK gave no counts), but it is an editorial line.",
+      "“Help may be slow to arrive” extends a survey of 16 firms to the reader. Soften or cut if it reads as alarm.",
+      "The encryption story merges four items. The NSA’s instruction to speed up applies to national security systems only and is left out for simplicity."
+    ]
+  }
+}
