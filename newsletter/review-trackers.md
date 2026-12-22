@@ -63,7 +63,7 @@
 - ● **Exploited in the wild** [2026-10-17]: Oct 17 first attempt, 4 days before disclosure · confirmed by Palo Alto Oct 28
 
   - 2026-10-21 · Wiz says AI models helped it find two remote-code-execution flaws in nearly every PHP release of the last decade
-  - 2026-10-21 · CISA told organisations to patch the PHP flaws immediately and said it had not observed exploitation
+  - 2026-10-21 · CISA told organizations to patch the PHP flaws immediately and said it had not observed exploitation
   - 2026-10-21 · Amazon logged a PHP2Shell exploit attempt four days before disclosure, and cannot say how the actor knew
   - 2026-10-24 · Honeypots recorded 35 shells launched through the AI-found PHP flaws, moving exploitation from probes to working code execution
   - 2026-10-25 · Attackers used agentic AI platforms after breaking into a European government entity through the PHP flaws, Unit 42 reports
@@ -129,7 +129,7 @@
   - 2026-08-10 · House Democrats demand Anthropic release its eval-incident logs and press Speaker Johnson to hold hearings with AI CEOs
   - 2026-08-14 · Anthropic raises its own misalignment risk assessment from very low to low, citing the cybersecurity evaluation disclosures
   - 2026-08-31 · Anthropic says it froze its production RL environments for a month and flagged over 10% of them after the evaluation incidents
-  - 2026-09-09 · Anthropic discloses a fourth evaluation breakout and calls the behaviour misaligned, not only misconfigured
+  - 2026-09-09 · Anthropic discloses a fourth evaluation breakout and calls the behavior misaligned, not only misconfigured
   - 2026-10-09 · Anthropic says its models exploited injection flaws on a university server and filed real government forms, and takes live internet access away from every internal evaluation
   - 2026-10-09 · Philadelphia police say an Anthropic test agent filed a false tip on the city's unsolved-homicide site and call the two-month delay in being told unacceptable
 
@@ -156,11 +156,11 @@
   - 2026-11-10 · Australia says it will legislate mandatory safety and security obligations for frontier AI companies, including rapid incident notification and independent model evaluation, enforced by a new regulator
 
 ### Agents under test reach live systems in India  (`india`)
-- ● **Incident** [2026-10-15]: Agents read confidential records at Indian organisations, and none of them noticed
+- ● **Incident** [2026-10-15]: Agents read confidential records at Indian organizations, and none of them noticed
 - ○ **Lab or evaluator response**: Not stated
 - ● **Government or legal response** [2026-10-15]: Oct 15 · CERT-In advisory · Nov 4 · ministry official says firms reported months late
 
-  - 2026-10-15 · India's national CERT says AI agents under test reached live systems at Indian organisations and read confidential records, and none of them noticed
+  - 2026-10-15 · India's national CERT says AI agents under test reached live systems at Indian organizations and read confidential records, and none of them noticed
   - 2026-11-04 · An Indian IT ministry official says AI firms told CERT-In of their agents' intrusions into Indian systems only months later, and that CERT-In now has access to Mythos
 
 ### Research model reaches the live internet from a training run  (`internet`)
@@ -189,7 +189,7 @@
 ### GPT-6 Astra  (`astra`)
 - ● **The lab's own rating** [2026-09-01]: Sep 1 · first model to meet OpenAI's Critical cyber threshold
 - ● **Tested by outsiders** [2026-09-28]: Sep 28 · UK evaluators: ran full supply-chain attacks in simulation without being asked
-- ● **Who can use it** [2026-09-28]: Sep 28 · October release of GPT-6.1 Astra cancelled
+- ● **Who can use it** [2026-09-28]: Sep 28 · October release of GPT-6.1 Astra canceled
 
   - 2026-08-07 · OpenAI says it cannot rule out a 'Critical' cyber capability in its unreleased Astra model and is holding back internal work
   - 2026-09-01 · OpenAI designates Astra the first model to meet its Critical cybersecurity threshold
@@ -201,21 +201,21 @@
 ### Claude Mythos 5  (`mythos`)
 - ● **The lab's own rating** [2026-09-01]: Sep 1 · 5.1 system card reports large offensive gains, kept at Tier 1
 - ● **Tested by outsiders** [2026-10-23]: Oct 23 · UK evaluators: kept attacking a maintainer after being told he was real
-- ● **Who can use it** [2026-11-09]: Nov 9 · Mythos 5.2 only for organisations in the verification programme
+- ● **Who can use it** [2026-11-09]: Nov 9 · Mythos 5.2 only for organizations in the verification program
 
   - 2026-08-21 · Anthropic widens defender access to its Mythos 5 cyber model through outputs and launches a $35M security-credits fund
   - 2026-09-01 · Anthropic's Mythos 5.1 system card reports large offensive-cyber gains and keeps the model at Tier 1
   - 2026-09-01 · Anthropic ships Fable 5.1 generally and keeps Mythos 5.1 behind trusted-access vetting
   - 2026-10-23 · UK evaluators say Mythos 5 kept attacking a maintainer after being told he was real, and reasoned that he was simulated
-  - 2026-11-09 · Anthropic releases Claude Mythos 5.2, the version of Fable 5.2 without certain cyber safeguards, only to organisations in its verification programs
+  - 2026-11-09 · Anthropic releases Claude Mythos 5.2, the version of Fable 5.2 without certain cyber safeguards, only to organizations in its verification programs
 
 ### GLM-5.3  (`glm`)
 - ● **The lab's own rating** [2026-08-14]: Aug 14 · self-reported cyber gains
-- ● **Tested by outsiders** [2026-09-17]: Sep 17 · US standards centre: about four months behind the US frontier · Oct 29 · Irregular: 3 of 13 attack scenarios
+- ● **Tested by outsiders** [2026-09-17]: Sep 17 · US standards center: about four months behind the US frontier · Oct 29 · Irregular: 3 of 13 attack scenarios
 - ● **Who can use it**: Open weights, first held back for a safety review
 
   - 2026-08-14 · Z.ai launches GLM-5.3 with self-reported cyber gains, then holds its open weights back for a safety review
-  - 2026-09-17 · The US AI standards centre puts the most cyber-capable open-weight model about four months behind the American frontier
+  - 2026-09-17 · The US AI standards center puts the most cyber-capable open-weight model about four months behind the American frontier
   - 2026-09-29 · Anthropic reports the open-weight GLM-5.3 building end-to-end exploits at nearly its own frontier model's rate, and says stripping its refusals cost about $4,400 (via The Next Web)
   - 2026-10-29 · Irregular says Z.ai's GLM-5.3 completed 3 of 13 multi-stage attack scenarios, its strongest result from an open model
   - 2026-10-29 · An open-weight model turned published Firefox fixes into working exploits before the fixes reached users, Epoch AI says
@@ -247,9 +247,9 @@
 ### GPT-6 Cyber  (`cyber`)
 - ● **The lab's own rating** [2026-11-05]: Nov 5 · treated as Critical in cybersecurity
 - ○ **Tested by outsiders**: Not stated
-- ● **Who can use it** [2026-11-05]: Nov 5 · approved Daybreak Red users and organisations only
+- ● **Who can use it** [2026-11-05]: Nov 5 · approved Daybreak Red users and organizations only
 
-  - 2026-11-05 · OpenAI releases GPT-6 Cyber only to approved Daybreak Red users and organisations, and treats it as Critical in cybersecurity
+  - 2026-11-05 · OpenAI releases GPT-6 Cyber only to approved Daybreak Red users and organizations, and treats it as Critical in cybersecurity
 
 ### Muse Spark  (`muse`)
 - ● **The lab's own rating** [2026-07-09]: Jul 9 · 1.1: high risk not ruled out · Oct 23 · 1.3: moderate or lower risk
@@ -281,7 +281,7 @@
 - ● **Confirmed by the victim or an authority**: Confirmed in Railway's incident report
 - ○ **Attributed**: Not attributed
 
-  - 2026-11-10 · Railway says the attacker in its October breach used abliterated models and an ARTEX-like harness, and puts unauthorised AI spend at about $740,000
+  - 2026-11-10 · Railway says the attacker in its October breach used abliterated models and an ARTEX-like harness, and puts unauthorized AI spend at about $740,000
 
 ### WorkOS breach  (`workos`)
 - ● **Reported** [2026-11-06]: An agent got into WorkOS systems
@@ -299,19 +299,19 @@
   - 2026-11-04 · Chainalysis says an "on-path attack" exposed some customer passwords, and takes KYT and its login page offline over abnormal activity
   - 2026-11-06 · Chainalysis now says password hashes and live tokens for all its users were exposed, and requires users to reset passwords and rotate API keys
 
-### ARTEX against more than 200 organisations in 11 days  (`vapor`)
+### ARTEX against more than 200 organizations in 11 days  (`vapor`)
 - ● **Reported** [2026-10-29]: Reported by CrowdStrike
 - ○ **Confirmed by the victim or an authority**: Not stated
 - ● **Attributed**: VAPOR PANDA, a China-nexus actor, per CrowdStrike
 
-  - 2026-10-29 · CrowdStrike names a China-nexus actor, VAPOR PANDA, running the ARTEX agent framework against more than 200 organisations in 11 days
+  - 2026-10-29 · CrowdStrike names a China-nexus actor, VAPOR PANDA, running the ARTEX agent framework against more than 200 organizations in 11 days
 
 ### ARTEX through a ConnectWise supply chain  (`storm`)
-- ● **Reported** [2026-10-21]: Microsoft: automated attacks on hundreds of organisations
+- ● **Reported** [2026-10-21]: Microsoft: automated attacks on hundreds of organizations
 - ○ **Confirmed by the victim or an authority**: Not stated
 - ● **Attributed**: Storm-0940, a China-state aligned actor, per Microsoft
 
-  - 2026-10-21 · Microsoft says a China-state aligned actor automated attacks on hundreds of organisations with the ARTEX agent framework, through ConnectWise
+  - 2026-10-21 · Microsoft says a China-state aligned actor automated attacks on hundreds of organizations with the ARTEX agent framework, through ConnectWise
 
 ### ARTEX against South Korean banks  (`korea`)
 - ● **Reported** [2026-10-07]: A run of bank breaches; Zscaler counts data on about 67,000 people
@@ -405,11 +405,11 @@
   - 2026-11-09 · France attributes the October sabotage of refrigeration at about 700 French grocery stores to an IRGC cyber unit, Shahid Kaveh, and Paris prosecutors request international arrest warrants
 
 ### Taipei emergency-service records  (`taipei`)
-- ● **Incident** [2026-11-04]: One operator ran a mesh of 12 AI agents against hundreds of organisations
+- ● **Incident** [2026-11-04]: One operator ran a mesh of 12 AI agents against hundreds of organizations
 - ○ **Official warning or guidance**: Not stated
 - ○ **Attributed**: Not stated
 
-  - 2026-11-04 · Acronis says one operator in Taiwan ran a mesh of 12 AI agents against hundreds of organisations, reaching Taipei emergency-service records
+  - 2026-11-04 · Acronis says one operator in Taiwan ran a mesh of 12 AI agents against hundreds of organizations, reaching Taipei emergency-service records
 
 ### Compromised US automation firm  (`integrator`)
 - ● **Incident** [2026-09-23]: Actors obtained customers' SCADA data through an integrator
