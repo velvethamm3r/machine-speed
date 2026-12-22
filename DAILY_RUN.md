@@ -78,7 +78,7 @@ Concretely:
   strip … watchlist threads`) and confirm the counts match what you intended.
 - **Respect the fields that drive presentation.** Confidence must be one of the known tiers
   (`on-record`, `self-reported`, `confirmed`, `claimed`, `researchers`, `press`); lane must be
-  one of `cap | pol | def | atk | mkt`. An unknown value is a hard error, not a silent
+  one of `cap | pol | def | atk | mkt | ppl`. An unknown value is a hard error, not a silent
   mis-render. New tiers or lanes are a design change, not a daily run (see RUNBOOK →
   "Changing the design"), so do not introduce one to fit an awkward item — pick the closest
   existing tier and note the call.
@@ -290,7 +290,7 @@ instruction and the behaviour cannot drift apart again.
    cached or context-supplied date — a wrong run date fails the build's own checks.
 2. **Read** `dashboard-memory.md`, then `RUNBOOK.md` and `SCHEMA.md`. Note the current
    `coverageStart` / `coverageEnd` and what is already shown.
-3. **Research the five lanes** — `cap`, `pol`, `def`, `atk`, `mkt` — for everything since the last
+3. **Research the six lanes** — `cap`, `pol`, `def`, `atk`, `mkt`, `ppl` — for everything since the last
    `coverageEnd`, plus anything new-to-the-board that still falls inside the new window. Work from
    `SOURCES.md`, the canonical scan list, as the **floor, not the ceiling** — sweep every source on
    it and follow any lead it hands you past its edge. Open and read every source; see "Sourcing" below.
@@ -317,6 +317,11 @@ instruction and the behaviour cannot drift apart again.
    JetBrains, a venture round, and a reinsurer listed only as "when cited". A late item is almost
    never a slow run; it is a missing source. When you find one, add it to `SOURCES.md` in the same
    run and say so in `dashboard-memory.md`, rather than treating the catch as a lucky save.
+   **3c. The policy sweep — requests for comment and measures.** After the primary pass, sweep
+   `SOURCES.md` §13 for requests for public comment that have opened, changed or closed, and
+   for bills, orders and rules that have moved a stage. This pass edits
+   `editorial/policy.json`, not `data.json`; "The policy sweep" below has the rules. A day on
+   which nothing opened, closed or moved changes nothing in that file, and that is normal.
 4. **Edit `data.json`:**
    - `updatedISO` and `updatedDisplay` → now (ISO 8601 with the ET offset; display in `YYYY-MM-DD,
      h:MM AM/PM ET`).
@@ -359,6 +364,13 @@ instruction and the behaviour cannot drift apart again.
 ---
 
 ## Sourcing — the rules no script can enforce
+
+**Spelling: American English.** Write every headline, `core`, watchlist status, brief and policy
+record in American English: organization, defense, center, program, analyze, behavior, catalog,
+judgment, canceled, toward. Three things keep their original spelling: a direct quote, which is
+reproduced exactly as published; a proper name, such as the UK's National Cyber Security Centre or
+Ministry of Defence; and the official title of a non-US document. `tools/americanize.py` checks a
+file and lists what it would change (it changes nothing unless run with `--write`).
 
 These matter more than volume. **Fewer real items beats more shaky ones. Never pad a lane; an empty
 lane is a fine outcome.**
@@ -410,6 +422,62 @@ treat it as the floor and add to it whenever a new source proves worth keeping.
   board or in the notes.
 - De-duplicate hard: the same event arriving from three lanes is one item, filed once. Record the call
   in the notes and in `dashboard-memory.md`.
+
+---
+
+## The People lane — `ppl`
+
+Added 2026-12-10. The other five lanes are written for people whose job is security or policy.
+This one is for the people who end up responsible at home and in town: a parent, the relative who
+does everyone's tech support, the adult child of someone who was scammed, a neighbor at a zoning
+meeting. It feeds the consumer newsletter, so an item here has to make sense to a reader who has
+never seen the rest of the board.
+
+**What belongs.** An item is `ppl` when the person affected is an individual, a household or a
+town, and AI is part of what happened:
+
+- scams and impersonation aimed at individuals: cloned voices, deepfake video, AI-written fraud,
+  and what agencies, banks and carriers did about them;
+- children and teenagers: AI-generated abuse imagery, deepfakes in schools, companion chatbots,
+  and the rules, enforcement and research that follow;
+- household devices and accounts: products that listen, watch or share, and breaches written up
+  for the people whose data was taken rather than for the company;
+- consumer protection aimed at AI: FTC, CFPB, FCC and state attorney-general actions, and their
+  equivalents abroad;
+- local decisions: a data center's zoning, water, power and tax terms; a town, school district or
+  library choosing AI tools, including locally hosted or open-weight ones.
+
+**What stays where it is.** A breach of a company is `atk` even when customers are affected; file
+it `ppl` only if the source is addressed to those customers. A federal bill is `pol`. If an event
+fits two lanes, it is still one item: file it where the primary source's audience is, and say so
+in the notes.
+
+**The same sourcing rules, and four more.**
+
+1. **Say what was counted.** Complaint and report totals are not confirmed cases. A tipline
+   report with an "AI" box ticked is not proof the material was AI-generated; a "reported loss"
+   is self-reported by the victim. Write the unit the source used, and name who counted.
+2. **Do not name private people.** A victim, a child, a parent at a meeting: describe them as the
+   source does ("a woman in her seventies in Ohio") and leave the name out even when the press
+   printed it. Officials and companies are named as usual.
+3. **Describe, never instruct.** No detail that would help someone run the scam, defeat a
+   safeguard or produce abusive material. For anything involving the sexual abuse of children,
+   report what an agency, court or researcher found and stop there.
+4. **Guidance belongs to its source.** The board still does not recommend. When an agency or a
+   named organization publishes steps for the public, say that it did and link to it
+   ("The FTC's alert tells families to agree on a code word"); do not write steps of your own.
+
+**Labels.** The tiers mean what they mean everywhere else. An agency alert or enforcement action
+in its own name is `on-record`. An organization's own survey or dataset is `researchers`. A
+company describing its own safety feature is `self-reported`. A local news report with no
+document opened is `press`; for a zoning or utility decision, open the agenda, minutes or filing
+and cite that instead.
+
+**What it does not touch.** `ppl` items do not count as a problem or an answer on the Gap Map or
+in Findings, and they never carry `stage`. Tag `topics` only where one of the six existing topics
+truly fits; otherwise leave it empty and list the item in the closing note, because a pattern of
+untagged `ppl` items is how Daria decides whether a new topic is needed. Sources are in
+`SOURCES.md` section 14. **An empty People lane on a given day is an honest outcome.**
 
 ---
 
@@ -506,11 +574,60 @@ file no longer has.
 
 ---
 
-## Weekly picks — not a run's job
+## The weekly edition — a run drafts, Daria approves
 
-`weekly[]` in `data.json` is Daria's editorial choice. A run never adds or edits picks; it carries
-the array forward untouched like any other field. The build's weekly draft in `newsletter/` is
-where she chooses them; once the current week has picks, they lead the front page.
+Changed 2026-12-11. Until then picks were Daria's alone and this section said "not a run's job".
+The build handed her a list of candidates each week and she ran out of time to choose from it, so
+the first cut is now the run's. **The final say is still hers: nothing a run drafts is published
+until she sets `"ready": true`, and a run never sets it.**
+
+**When.** On the first run on or after **Thursday**, draft the edition for the current week
+(Monday to Sunday). On the first run of the following week, redraft it once with the full seven
+days. Do not draft at any other time unless Daria asks.
+
+**Hands off once she has started.** Before writing, open `editorial/editions/<monday>.json`. Leave
+the whole file alone, and say so in the closing note, if any of these is true: `ready` is `true`;
+`note` is not empty; any pick's `why` differs from its `_why_draft`; or the file has
+`"hands_off": true`. List what has arrived since instead.
+
+**How to choose.**
+
+1. Take every item dated in the week. Group items about the same event into one story; a story
+   rests on its first item.
+2. Score each story 1 to 3 on **impact** (who is affected, and how badly), **novelty** (a first, or
+   more of the same) and **realness** (3: confirmed by the organization or on the record; 2: an
+   independent researcher's own measurement; 1: a company's account of itself, or press with no
+   primary opened).
+3. A story needs **6 of 9 and realness of at least 2**. One story a week may run below the bar if
+   it is the thing readers will have heard about; give it an `exception` line saying why.
+4. Choose one **lead**, two to four **quick** stories, and one **personal** story if there is one:
+   the item most likely to touch the reader's own life, from the People lane where possible.
+   Spread the picks; do not run two stories about the same tool or company.
+5. Choose up to three claims for **Take these with salt**: things that made headlines but rest on
+   an unconfirmed attribution, an unnamed source, or a count no victim has confirmed.
+
+**What to write.** Add a `digest` block to the edition file (fields in `SCHEMA.md`, "The weekly
+digest"), and fill `picks` with each story's first item, its `why`, and the same text in
+`_why_draft`. Write in the voice set out in `VOICE.md`. For every story: `title`, `what` (75 words
+at most), `why` (why a reader with no technical background should care) and, for the lead, `who`
+(whose move it is). Also write `angle`, one sentence on what the week adds up to, as a prompt for
+Daria's opening. **Do not write the opening itself**; `note` is hers.
+
+**The rules that do not bend for a friendlier voice.**
+
+- Every sentence must be supported by the `core` of an item the story cites. No fact from memory.
+- A hook is allowed only if the body states its limits (a simulation, one firm's count, a company's
+  own figures). Say what was counted.
+- No "first ever", "unprecedented" or "at any price" unless an item says exactly that.
+- Describe; do not advise. "A site that tracks breaches has loaded the addresses" is description.
+  "Check whether yours is there" is advice.
+- A named company or person is never the punchline.
+- List in `check` every line you would want an editor to look at twice, and in `left_out` up to
+  three stories that scored well and did not run, with the reason.
+
+The build turns the block into `newsletter/digest-<monday>.md` and works out the "How sure are
+we?" word, the source labels, the deadlines and the counts from the board, so do not write those.
+Hand the edition file back (see "Deliver").
 
 ---
 
@@ -544,10 +661,15 @@ publishes; automation does not.
   4. `archive/machine-speed-YYYY-MM-DD.html` → **`archive/`** (new file, added alongside the others —
      never replacing one).
   5. `newsletter/machine-speed-YYYY-MM-DD.md` → **`newsletter/`** (new file; unpublished draft).
+     On a day the run drafted the weekly edition, also `editorial/editions/<monday>.json` →
+     **`editorial/editions/`** and `newsletter/digest-<monday>.md` → **`newsletter/`** (both drafts;
+     nothing is published until Daria sets `ready`).
   6. **`SOURCES.md`** → repo **root**, *only on a run that added a source* (see step 3). Most runs
      do not change it and do not hand it back.
   7. **`gap-map/data/items-snapshot.json`** → **`gap-map/data/`**, *only on a run that refreshed
      it* (see "The Gap Map"). About one run a month.
+  8. **`editorial/policy.json`** → **`editorial/`**, *only on a run that changed it* (see "The
+     policy sweep"). The pages, the feed and the calendar rebuild from it on upload.
 - Close with **one sentence on what changed since the previous run**, and name anything notable you
   omitted or held.
 - If the research turned up nothing worth adding, **say so and deliver nothing** rather than
@@ -593,6 +715,111 @@ file; **no `archives[]` entry for today**; or a lingering `dossiers` key (rename
 
 ---
 
+## The policy sweep — requests for comment and measures
+
+`editorial/policy.json` holds two lists (SCHEMA.md, "The policy layer"). The build turns them
+into **Open for comment** (`open-for-comment/`), the **Policy tracker** (`policy-tracker/`),
+a feed (`policy-watch.xml`), a calendar of deadlines (`policy-watch.ics`) and the records as
+data (`policy-watch.json`). A run keeps the file current in step 3c.
+
+**What belongs.** A record is in scope when it is about AI and cybersecurity together, or
+about cybersecurity rules that the board's items already bear on. A general AI consultation
+with no security element is out; so is a general privacy one.
+
+**Requests for comment** (`requests`): an RFI, a consultation, a call for evidence, a draft
+standard open for comment, from a government, a regulator, a standards body or an industry
+body, in any country.
+
+- **Open the official page before you write a date.** `closes` is copied from the page that
+  takes the responses, never from press or a law-firm note. If the official page cannot be
+  opened or states no date, leave `closes` out; the record then shows under "no confirmed
+  deadline", which is the honest place for it. Say in `summary` that the date is not confirmed.
+- **Never edit a record because time passed.** The build works out open, closed and days
+  left from `closes` and the run date. A request that closed yesterday needs no change.
+- **Do set `changed` to today** when you re-check a record with no date and it still has
+  none, so the build's staleness warning stays quiet for the right reason.
+- **A deadline that moved:** change `closes`, set `changed`, and say so in `summary`
+  ("Extended from December 18").
+- **An announced consultation that is not open yet:** `"status": "upcoming"`. When it opens,
+  remove `status` and add `opened` and `closes`.
+- **An outcome** (a response published, a final version issued): add `outcome` in one
+  sentence and `outcome_url`, and set `changed`. Do not delete closed records; the page drops
+  them from view on its own after about four months.
+- `who` and `how` say who may respond and how, in the official page's own terms, in under
+  twenty words each.
+
+**Measures** (`measures`): a bill, a law, an executive order, a government plan, a regulator's
+action or guidance that the board follows across more than one item, or that is binding.
+
+- `stage` is one of `proposed`, `moving`, `in-force`, `dropped`. `stage_text` says where it
+  is in under eight words, date first where there is one ("Passed the House July 22").
+- **When a measure moves:** change `stage` and `stage_text`, rewrite `summary` (rewrite, do
+  not append), and set `changed` to **the day it moved**, not the run date. The feed sends
+  one entry per stage reached, keyed on `stage` and `changed`.
+- **This is not the item-level `stage` field.** "Policy items: set `stage` on bills" above is
+  about `items[]` and the Gap Map; nothing in `editorial/policy.json` feeds the Gap Map, and
+  the trap described there does not apply here. Set both where both apply.
+
+**Link the board.** `items` lists the ids of the board items that report on the record. When
+a run adds an item about a request or a measure, append its id here in the same run. A record
+with no `items` shows as "Not yet on the board": that is a prompt to ask whether the board
+should carry it, not an error.
+
+**A new record** needs `id` (lowercase, hyphens), `added` (today) and an official `url`. A
+stop says only what the official page or a board item says. If the stage of a measure cannot
+be confirmed from an official source, say so in `summary` rather than guess.
+
+**Hand back** `editorial/policy.json` on any run that changed it (see "Deliver"), and note
+in the closing sentence what opened, what closes within fourteen days, and what moved.
+
+---
+
+#**An open request must be actionable (added 2026-12-21).** A reader should be able to respond
+from the record alone. For every request that is open: `url` points at the consultation document
+itself, on the issuing body's own site, not at a news release, a landing page or a law firm's
+summary; `how` says in one sentence what to send and where; `respond_email` lists the address or
+addresses from that document. If there is no public route (an invitation-only round table, an
+"engagement" with industry), it is not a request for comment: record it as a measure or a date, or
+mark it `closed` and say so in `how`. Set `changed` to the run date whenever a record is re-checked.
+
+## Hearings, nominations and court cases (added 2026-12-14)
+
+The sweep also keeps three things a reader cannot get from a list of bills.
+
+**Dates to watch — the `dates` list.** A scheduled event a reader could watch, attend or plan
+around: a hearing, a floor or committee vote, the day a rule takes effect, the day a law lapses.
+Add one **as soon as it is scheduled**, from the committee's or body's own calendar, not after the
+press has covered it. Each needs `type` (`hearing`, `vote`, `effective`, `expiry` or `other`), the
+`date`, the `body` holding it, and the official `url`. Put the hour and room in `time` and how to
+watch or submit a statement in `watch`, when the page gives them. When the event has happened,
+add `outcome` in one or two sentences and bump `changed`; never delete the record. If it is
+postponed, change `date` and say so in `summary`. Link it to a measure with `measure` when it
+belongs to one.
+
+Sweep, at least: the House and Senate committee schedules; Homeland Security, Commerce, Armed
+Services, Intelligence, Judiciary and Oversight in both chambers, and House Energy and Commerce
+and Science; and the equivalent committees abroad when a board item names one. Take a hearing
+when its stated subject is AI and cybersecurity together, or cybersecurity the board already
+covers. A general AI hearing is `pol` news if it produces any, not a date to track.
+
+**Nominations — a measure with `kind: "nomination"`.** A post the board covers: the National
+Cyber Director, the director of CISA, the heads of NSA and Cyber Command, the equivalent posts
+abroad. Stages: `proposed` when announced or sent to the Senate, `moving` once a committee has
+held a hearing or voted, `in-force` when confirmed, `dropped` when withdrawn, returned or voted
+down. Put holds, vote counts and what is next in `stage_text` and `summary`. Report what the
+nominee said and what senators did; do not characterize the nominee.
+
+**Court cases and investigations — a measure with `kind: "case"`.** A government suing or
+investigating over AI and cybersecurity, or a case that will decide who is liable. Stages:
+`proposed` when filed or announced, `moving` once a court has ruled on anything or set a date,
+`in-force` when decided or settled, `dropped` when dismissed or withdrawn. **Allegations are
+allegations**: say who alleges what, that no court has ruled when none has, and what the other
+side says. If the only source is a press report of an official's remarks, say so in `summary`.
+
+The same rule as everywhere in this file: a date, a vote count or a stage is copied from the
+official page. Where only press has it, write that in `summary` and replace it when the official
+record appears.
+
 ## Trackers — a run proposes, Daria approves
 
 `editorial/trackers.json` follows cases across items (SCHEMA.md, "The weekly layer"). A run keeps it
@@ -607,5 +834,6 @@ current so that nobody has to re-read the board to do it:
   three stops and `"reviewed": false`. It stays off the site until Daria approves it.
 
 A stop says only what an item on the board says. If no item states it, the stop stays off with
-"None reported" or "Not stated". Never mark a case `reviewed`, never edit `editorial/alerts.json` or
-`editorial/editions/`: those are Daria's.
+"None reported" or "Not stated". Never mark a case `reviewed` and never edit `editorial/alerts.json`: those are Daria's. The one
+thing a run writes in `editorial/editions/` is the weekly draft, under the rules in "The weekly
+edition"; it never sets `ready`.

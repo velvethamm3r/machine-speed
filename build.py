@@ -47,6 +47,9 @@ import forecasts as fcast
 import insights as ins_mod
 import layers as lay_mod
 import weekly as wk_mod
+import policy as pol_mod
+import digest as dg_mod
+import front as front_mod
 
 # ---------------------------------------------------------------------------
 # Configuration — edit these for your deployment
@@ -299,6 +302,12 @@ LEGACY_PATHS = {
 # a card per week, with Explore at EXPLORE_PAGE as the search view.
 LANDING = "home"
 
+# The redesigned front page and the Start here reader pages (front.py). False
+# restores the previous front page and removes the menu and the reader pages.
+FRONT_PAGE = True
+FRONT_FONT_URL = ("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;"
+                  "12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600;700&display=swap")
+
 # Explore was retired on 2026-09-30: the Watchlist (the six topics) and the
 # header search box replaced it, and /explore.html now redirects. Set this back
 # to "explore.html" to publish it again; board.js and its payload are intact.
@@ -428,6 +437,9 @@ LANES = {
     "mkt": {"name": "Markets", "var": "--mkt", "pill": "lp-mkt", "page": "markets/",
             "desc": "How the money prices the risk — cyber insurance, underwriting, "
                     "liability and the capital response."},
+    "ppl": {"name": "People", "var": "--ppl", "pill": "lp-ppl", "page": "people/",
+            "desc": "Where this lands at home and in town: scams, kids' safety, household "
+                    "devices, and local decisions about AI."},
 }
 
 # Lanes are a closed taxonomy, but the page furniture that counts them is not:
@@ -835,6 +847,10 @@ class Site:
         self.lay = None
         # The weekly layer (weekly.py): the hub, the editions and the full record.
         self.wk = None
+        # The policy layer (policy.py): Open for comment and the tracker. build()
+        # sets it; None, or an empty editorial/policy.json, leaves both pages, the
+        # nav link, the feed and the calendar out of the build.
+        self.pol = None
         self.lanes_meta = LANES
         # The So What pages that actually build this run, in display order.
         # A page is listed only when its URL is switched on and its hand-authored
@@ -960,13 +976,20 @@ class Site:
         # pages — an absolute URL here is the marker that it renders differently.
         if self.wk and LANDING == "home":
             links.append((ARCHIVE_URL, wk_mod.WEEKLY_NAV))
+        # Policy sits with the things to act on: requests for comment with a
+        # deadline, and where each bill, order and rule stands.
+        if self.pol and pol_mod.POLICY_URL:
+            links.append((pol_mod.POLICY_URL, pol_mod.POLICY_NAV))
         if SUBSTACK_URL:
             links.append((SUBSTACK_URL, SUBSTACK_NAV))
         # With the week cards on the front page, Archive moves to the footer.
         links += ([] if LANDING == "home" else [(ARCHIVE_URL, "Archive")]) + [(ABOUT_URL, "About")]
-        out = ['<nav class="nav" aria-label="Site">',
+        start = FRONT_PAGE and LANDING == "home"
+        out = [f'<nav class="nav{" has-start" if start else ""}" aria-label="Site">',
                f'<a class="logo" href="{self.home}"><b>Machine&nbsp;Speed</b>'
                f'<span>{escape(SITE_TAGLINE)}</span></a>']
+        if start:
+            out.append(front_mod.menu(self, active))
         for href, label in links:
             if href.startswith("http"):
                 newtab = SUBSTACK_NEW_TAB or not same_site(href)
@@ -984,7 +1007,7 @@ class Site:
         out.append('<span class="spacer"></span>')
         if self.lay:
             out.append(lay_mod.nav_search(self.prefix))
-        out.append(f'<a class="link" href="{self.prefix}feed.xml">RSS</a>')
+        out.append(f'<a class="link rss" href="{self.prefix}feed.xml">RSS</a>')
         out.append('<button class="themebtn" type="button" data-theme-toggle hidden>'
                    '<span class="ico">☀</span> <span class="lbl">Light</span></button>')
         out.append('</nav>')
@@ -1161,7 +1184,8 @@ class Site:
 
     # -- page shell ---------------------------------------------------------
     def page(self, *, path: str, title: str, description: str, body: str,
-             extra_head: str = "", asset_prefix: str = "", wrap: bool = True) -> str:
+             extra_head: str = "", asset_prefix: str = "", wrap: bool = True,
+             body_class: str = "") -> str:
         # wrap=False drops the .wrap container for a page that lays itself out
         # edge to edge (the Gap Map). Such a page is responsible for its own
         # max-width, and puts the shared nav and footer in their own .wrap so
@@ -1212,7 +1236,7 @@ document.documentElement.setAttribute("data-theme",t);}}catch(e){{}}}})();
 <link rel="stylesheet" href="{asset_prefix}style.css{asset_version('style.css')}">
 <link rel="icon" href="{asset_prefix}icon.svg{asset_version('icon.svg')}" type="image/svg+xml">
 {extra_head}</head>
-<body>
+<body{f' class="{body_class}"' if body_class else ''}>
 {'<div class="wrap">' if wrap else ''}
 
   {body}
@@ -1920,6 +1944,8 @@ document.documentElement.setAttribute("data-theme",t);}}catch(e){{}}}})();
         if SO_WHAT_URL and self.so_what:
             urls.append((SO_WHAT_URL, "weekly", "0.7"))
         urls += [(v["page"], "daily", "0.8") for v in LANES.values()]
+        if FRONT_PAGE and LANDING == "home":
+            urls += [(front_mod.reader_path(r["slug"]), "daily", "0.6") for r in front_mod.READERS]
         if EXPLORE_PAGE:
             # Whichever of the two is not the landing page needs its own entry — unless
             # it is not published, in which case there is nothing to point at.
@@ -1933,6 +1959,9 @@ document.documentElement.setAttribute("data-theme",t);}}catch(e){{}}}})();
             urls += [(f'brief/{x["slug"]}/', "weekly", "0.7") for x in self.briefs]
         if self.has_forecasts:
             urls.append((fcast.FORECASTS_URL, "weekly", "0.6"))
+        if self.pol and pol_mod.POLICY_URL:
+            # Daily: the days-left counts and the open/closed split move with the date.
+            urls += [(pol_mod.POLICY_URL, "daily", "0.8"), (pol_mod.TRACKER_URL, "daily", "0.7")]
         if self.lay:
             urls.append((lay_mod.TOPICS_URL, "weekly", "0.7"))
             urls += [(f'topic/{t["id"]}/', "daily", "0.7") for t in self.lay.topics if t["items"]]
@@ -2019,6 +2048,11 @@ def build(out_dir: Path, drafts: bool = False):
     wk_trackers, wk_alerts, wk_editions = wk_mod.load(root)
     data["weekly"], wk_lanes = wk_mod.merge_weekly(data.get("weekly", []), wk_editions)
 
+    # The policy layer's one file: requests for comment and tracked measures.
+    pol_raw = pol_mod.load(root)
+    # Editions that carry a run-drafted digest, ready or not (digest.py).
+    dg_editions = dg_mod.load(root)
+
     errors, warnings = validate(data)
     # Forecasts live in their own file and carry their own integrity lock; a
     # tampered or malformed forecast stops the build exactly as a bad item does.
@@ -2038,6 +2072,18 @@ def build(out_dir: Path, drafts: bool = False):
         we, ww = wk_mod.validate(data, topics, wk_trackers, wk_alerts, wk_lanes, LANES)
         errors += we
         warnings += ww
+        pe, pw = pol_mod.validate(pol_raw, data)
+        de, dw = dg_mod.validate(dg_editions, data)
+        errors += de
+        warnings += dw
+        # The policy pages must not land on a path another page already owns —
+        # "policy/" is the Policy lane page.
+        taken = {v["page"] for v in LANES.values()} | {ARCHIVE_URL, ABOUT_URL, BRIEFS_URL}
+        for u in (pol_mod.POLICY_URL, pol_mod.TRACKER_URL):
+            if u and u in taken:
+                pe.append(f"policy.py: {u} is already another page's path")
+        errors += pe
+        warnings += pw
     for w in warnings:
         print(f"  warning: {w}")
     if errors:
@@ -2055,6 +2101,7 @@ def build(out_dir: Path, drafts: bool = False):
     site.wk = wk_mod.Weekly(data, site.weeks, LANES, CONF, topics, wk_trackers, wk_alerts,
                             wk_lanes, drafts=drafts)
     wk_head = lambda prefix: wk_mod.head(prefix, asset_version("weekly.css"), asset_version("weekly.js"))
+    site.pol = pol_mod.Policy(pol_raw, data, LANES, fmt_date, SITE_URL) if pol_mod.POLICY_URL else None
 
     if out_dir.exists():
         shutil.rmtree(out_dir)
@@ -2072,6 +2119,8 @@ def build(out_dir: Path, drafts: bool = False):
     shutil.copy(root / "assets" / "theme.js", out_dir / "theme.js")
     shutil.copy(root / "assets" / "weekly.css", out_dir / "weekly.css")
     shutil.copy(root / "assets" / "weekly.js", out_dir / "weekly.js")
+    if site.pol:
+        shutil.copy(root / "assets" / "policy.css", out_dir / "policy.css")
     # The one request every browser makes without being asked. Without it the
     # server logs a 404 on every first page view — harmless, but it is the kind
     # of noise that hides a real missing asset the day one appears.
@@ -2087,6 +2136,8 @@ def build(out_dir: Path, drafts: bool = False):
         shutil.copy(root / "assets" / "board.css", out_dir / "board.css")
         shutil.copy(root / "assets" / "home.js", out_dir / "home.js")
         shutil.copy(root / "assets" / "search.js", out_dir / "search.js")
+        if FRONT_PAGE:
+            shutil.copy(root / "assets" / "front.css", out_dir / "front.css")
     og = og_image_path()
     if og:
         shutil.copy(og, out_dir / OG_IMAGE)
@@ -2344,7 +2395,32 @@ def build(out_dir: Path, drafts: bool = False):
 
     # front page and topic pages — layers.py
     lay = site.lay
-    if LANDING == "home":
+    if LANDING == "home" and FRONT_PAGE:
+        reader_urls = {"search": lay_mod.SEARCH_URL, "data": ins_mod.DATA_URL,
+                       "method": ins_mod.METHOD_URL, "corrections": ins_mod.CORRECTIONS_URL,
+                       "entities": ins_mod.ENTITIES_URL}
+        write("index.html", site.page(
+            path="index.html", title=f"{SITE_NAME} — AI-Cyber Intelligence",
+            description=SITE_DESCRIPTION, body_class="studio",
+            body=front_mod.home_body(site, lay, site.wk, site.pol, LANES, CONF, fmt_date,
+                                     name=SITE_NAME, description=SITE_DESCRIPTION,
+                                     substack=SUBSTACK_URL, sub_label="Subscribe on Substack",
+                                     briefs_url=BRIEFS_URL,
+                                     archive_url=ARCHIVE_URL),
+            extra_head=(f'<link rel="stylesheet" href="board.css{asset_version("board.css")}">\n'
+                        + front_mod.head("", asset_version("front.css"), FRONT_FONT_URL)
+                        + site.home_jsonld())))
+        site.prefix = "../../"
+        for r in front_mod.READERS:
+            rp = front_mod.reader_path(r["slug"])
+            write(rp + "index.html", site.page(
+                path=rp + "index.html", title=f'{r["name"]} — {SITE_NAME}',
+                description=r["sub"], body_class="studio", asset_prefix="../../",
+                body=front_mod.reader_body(site, lay, site.pol, LANES, CONF, fmt_date,
+                                           r["slug"], reader_urls),
+                extra_head=front_mod.head("../../", asset_version("front.css"), FRONT_FONT_URL)))
+        site.prefix = ""
+    elif LANDING == "home":
         write("index.html", site.page(
             path="index.html", title=f"{SITE_NAME} — AI-Cyber Intelligence",
             description=SITE_DESCRIPTION,
@@ -2399,6 +2475,29 @@ def build(out_dir: Path, drafts: bool = False):
               f'<body><p><a href="./{new}">Continue &#8594;</a></p></body>\n</html>\n')
 
     # RSS + crawl hints
+    # The policy layer — two pages, a feed, a calendar and the records as data.
+    # All five are written or none is: an empty editorial/policy.json builds a
+    # site with no Policy link and nothing at these paths.
+    if site.pol:
+        pol_head = lambda prefix: pol_mod.head(prefix, SITE_URL, asset_version("policy.css"))
+        site.prefix = "../"
+        write(pol_mod.POLICY_URL + "index.html", site.page(
+            path=pol_mod.POLICY_URL + "index.html", title=f"Open for comment — {SITE_NAME}",
+            description=("Live requests for public comment on AI and cybersecurity rules, "
+                         "soonest deadline first."),
+            body=pol_mod.open_body(site, site.pol), extra_head=pol_head("../"),
+            asset_prefix="../"))
+        write(pol_mod.TRACKER_URL + "index.html", site.page(
+            path=pol_mod.TRACKER_URL + "index.html", title=f"Policy tracker — {SITE_NAME}",
+            description=("Where each bill, executive order and rule on AI and cybersecurity "
+                         "stands, by jurisdiction."),
+            body=pol_mod.tracker_body(site, site.pol), extra_head=pol_head("../"),
+            asset_prefix="../"))
+        site.prefix = ""
+        write(pol_mod.POLICY_FEED, pol_mod.feed_xml(site, site.pol, rfc822))
+        write(pol_mod.POLICY_ICS, pol_mod.ics(site.pol))
+        write(pol_mod.POLICY_JSON, pol_mod.export_json(site.pol))
+
     write("feed.xml", site.feed())
     write(NEW_FEED, site.new_feed())
     write("sitemap.xml", site.sitemap())
@@ -2441,6 +2540,13 @@ def build(out_dir: Path, drafts: bool = False):
         for rel, text in [ins_mod.weekly_draft(ins, LANES, SITE_URL, CONF),
                           *ins_mod.quarterly_drafts(ins, LANES, SITE_URL, CONF)]:
             (root / rel).write_text(text, encoding="utf-8")
+            print(f"  wrote {rel}  (draft only — nothing is sent)")
+
+    # The weekly digest: a paste-ready draft rendered from each recent edition a run
+    # has drafted. Like every file in newsletter/, it is a draft and nothing is sent.
+    if snap_date:
+        for rel in dg_mod.write_drafts(root, dg_editions, data, LANES, CONF, SITE_URL, pol_raw,
+                                       pol_mod.POLICY_URL):
             print(f"  wrote {rel}  (draft only — nothing is sent)")
 
     # This week's edition file, pre-filled and switched off, for a person to finish.

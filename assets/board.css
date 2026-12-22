@@ -23,7 +23,7 @@
   --x-link:var(--accent,#7aa8e6);
   --x-mark:var(--accent-soft,#d7a83c);
   --x-cap:var(--cap,#57c08a); --x-pol:var(--pol,#d7a83c); --x-def:var(--def,#7aa8e6);
-  --x-atk:var(--atk,#e8705a); --x-mkt:var(--mkt,#b48ce6);
+  --x-atk:var(--atk,#e8705a); --x-mkt:var(--mkt,#b48ce6); --x-ppl:var(--ppl,#e58fbd);
   background:var(--x-bg);
   border:1px solid var(--x-line);
   border-radius:12px;

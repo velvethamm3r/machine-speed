@@ -18,7 +18,7 @@ the build reads: `build.py` only ever renders `data.json`. This list sits alongs
 - **Most of these do not move on a given day, and that is fine.** An empty lane is an honest
   outcome. Never pad a lane to fill the list.
 - The tags in brackets are the lanes a source most often feeds: `cap` capability · `pol`
-  policy · `def` defense · `atk` attacks · `mkt` markets. They are a hint, not a rule — a
+  policy · `def` defense · `atk` attacks · `mkt` markets · `ppl` people. They are a hint, not a rule — a
   lab can produce a `pol` item and an agency a `cap` one.
 - **The press tier in §12 is a discovery layer, not a citation layer.** Sweep it *first*, to find
   out what actually happened in the window; then source what it surfaces from the primary in
@@ -830,6 +830,105 @@ outlets give a figure differently, neither is the primary: say so on the card an
 `judgmentNote`, as the 2026-09-09 Patch Tuesday item does.
 
 ---
+
+## 13. Requests for comment and legislative trackers — the policy sweep (`editorial/policy.json`)
+
+Swept in step 3c of a run, after the primary pass. These are the places a request for
+comment is posted and a measure's stage is recorded. A deadline or a stage is taken from
+here, not from press.
+
+**United States, federal**
+- Federal Register — documents of type Notice or Proposed Rule mentioning artificial
+  intelligence and cybersecurity: https://www.federalregister.gov/
+- Regulations.gov — open dockets and their comment-due dates: https://www.regulations.gov/
+- NIST Computer Security Resource Center, drafts open for comment: https://csrc.nist.gov/publications/drafts-open-for-comment
+- NIST AI pages, including CAISI and its successor's requests for input: https://www.nist.gov/artificial-intelligence
+- CISA — requests for comment and proposed rules: https://www.cisa.gov/
+- Congress.gov — status of each bill in the board's Tracked bills thread: https://www.congress.gov/
+- White House presidential actions — executive orders and memoranda: https://www.whitehouse.gov/presidential-actions/
+
+**United States: hearings, nominations and courts** _(added 2026-12-14; open each link on the first run and fix any that has moved)_
+- Senate hearings and meetings, all committees: https://www.senate.gov/committees/hearings_meetings.htm
+- House committee calendar and documents: https://docs.house.gov/Committee/Committees.aspx
+- Senate Homeland Security and Governmental Affairs — hearings and nominations: https://www.hsgac.senate.gov/hearings/
+- House Homeland Security, including its cybersecurity subcommittee: https://homeland.house.gov/
+- House Oversight: https://oversight.house.gov/ · House Energy and Commerce: https://energycommerce.house.gov/ · House Science: https://science.house.gov/
+- Senate Commerce: https://www.commerce.senate.gov/ · Senate and House Armed Services: https://www.armed-services.senate.gov/ and https://armedservices.house.gov/ · Senate and House Intelligence: https://www.intelligence.senate.gov/ and https://intelligence.house.gov/ · Senate and House Judiciary: https://www.judiciary.senate.gov/ and https://judiciary.house.gov/
+- Nominations sent to the Senate, with each one's actions: https://www.congress.gov/nominations ; the White House list: https://www.whitehouse.gov/presidential-actions/
+- State attorneys general — the office's own press release and the complaint it links, starting with California: https://oag.ca.gov/news
+- Federal court dockets, free copies: https://www.courtlistener.com/ ; a state court's own case search for a state case.
+
+**United States, states**
+- California Legislative Information — bill status: https://leginfo.legislature.ca.gov/
+- New York State Senate — bill status: https://www.nysenate.gov/legislation
+- New York DFS — industry letters and proposed rules: https://www.dfs.ny.gov/
+- Other states as the board's items name them; add each here when it first appears.
+
+**United Kingdom**
+- GOV.UK — open consultations and calls for evidence: https://www.gov.uk/search/policy-papers-and-consultations
+- UK Parliament — bill stages: https://bills.parliament.uk/
+- Bank of England / PRA and FCA consultation papers: https://www.bankofengland.co.uk/ and https://www.fca.org.uk/
+- Ofcom consultations: https://www.ofcom.org.uk/consultations-and-statements
+- ICO consultations: https://ico.org.uk/about-the-ico/consultations/
+- NCSC — guidance in draft: https://www.ncsc.gov.uk/
+
+**European Union**
+- Have Your Say — open initiatives and feedback periods: https://ec.europa.eu/info/law/better-regulation/have-your-say_en
+- Shaping Europe's digital future — consultations: https://digital-strategy.ec.europa.eu/en/consultations
+- ENISA — consultations and draft schemes: https://www.enisa.europa.eu/
+- EUR-Lex / Legislative Observatory — stage of a proposal: https://oeil.secure.europarl.europa.eu/
+
+**Canada, Australia, Japan, Korea, India, Singapore**
+- Canada — consultations (ISED and Public Safety): https://www.canada.ca/en/government/system/consultations/consultingcanadians.html ; LEGISinfo for bill stages: https://www.parl.ca/legisinfo/
+- Australia — Department of Home Affairs and Department of Industry consultations: https://www.homeaffairs.gov.au/ and https://consult.industry.gov.au/ ; Parliament bills: https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation
+- Japan — e-Gov public comment and the communications ministry's English releases: https://public-comment.e-gov.go.jp/ and https://www.soumu.go.jp/main_sosiki/joho_tsusin/eng/
+- South Korea — Ministry of Science and ICT notices: https://www.msit.go.kr/eng/
+- India — MeitY and CERT-In consultations: https://www.meity.gov.in/ and https://www.cert-in.org.in/
+- Singapore — Cyber Security Agency and IMDA consultations: https://www.csa.gov.sg/ and https://www.imda.gov.sg/
+
+**International and industry bodies**
+- Frontier Model Forum: https://www.frontiermodelforum.org/
+- OECD.AI policy navigator, to find a national initiative and then open its official page: https://oecd.ai/
+- ISO/IEC, ETSI and CEN-CENELEC public comment stages on AI security standards, when a board item names one.
+
+A language other than English is not a reason to skip a portal: open the official page, use
+its own English summary where it has one, and say in `summary` when the date was read from a
+translated page.
+
+## 14. People: households, families and towns — `ppl`
+
+Added 2026-12-10 with the People lane. This is a starter list, kept short on purpose. **On the
+first run, open every link here and fix any that has moved.** The rules for this lane are in `DAILY_RUN.md`, "The People lane".
+
+**Scams and impersonation**
+
+- **FTC consumer alerts** — https://consumer.ftc.gov/consumer-alerts · press releases https://www.ftc.gov/news-events/news/press-releases · Data Spotlight and Consumer Sentinel figures. Alerts and actions are `on-record`; Sentinel totals are consumer reports, not confirmed cases. `ppl` `pol`
+- **FBI Internet Crime Complaint Center (IC3)** — public service announcements https://www.ic3.gov/PSA · annual and elder-fraud reports https://www.ic3.gov/AnnualReport. Losses are complainant-reported. `ppl` `atk`
+- **AARP Fraud Watch Network** — https://www.aarp.org/money/scams-fraud/. Helpline data and reporting on scams aimed at older adults; an advocacy organization, so its own figures are `researchers`. `ppl`
+- **CFPB** https://www.consumerfinance.gov/about-us/newsroom/ and **FCC consumer and enforcement notices** https://www.fcc.gov/news-events/headlines — bank and carrier duties, robocalls and cloned voices. `ppl` `pol`
+- **State attorneys general** — through NAAG https://www.naag.org/news-resources/ and the AG's own release. `ppl` `pol`
+
+**Children and teenagers**
+
+- **NCMEC** — generative AI page https://www.missingkids.org/theissues/generative-ai · CyberTipline data https://www.missingkids.org/cybertiplinedata. **Read the unit.** A report flagged as involving generative AI is not a count of AI-generated material; in 2025 one company's reports made up most of a headline total and, by its own account, none was AI-generated imagery (Stanford CIS letter to NCMEC: https://cyberlaw.stanford.edu/letter-to-ncmec-about-ai-csam-report-statistics). `ppl`
+- **Thorn** — research https://www.thorn.org/research/. `ppl`
+- **Internet Watch Foundation (UK)** — https://www.iwf.org.uk/news-media/. `ppl`
+- **Common Sense Media** — research https://www.commonsensemedia.org/research. Surveys of teenagers and AI; an advocacy organization, `researchers`. `ppl`
+- **eSafety Commissioner (Australia)** — newsroom https://www.esafety.gov.au/newsroom · research https://www.esafety.gov.au/research. A regulator, so its findings and notices are `on-record`. `ppl` `pol`
+- **Ofcom (UK), children's online safety** — https://www.ofcom.org.uk/online-safety. `ppl` `pol`
+
+**Household devices and accounts**
+
+- **Consumer Reports** https://www.consumerreports.org/electronics/privacy/ · **Wirecutter** https://www.nytimes.com/wirecutter/ · **Mozilla, Privacy Not Included** https://www.mozillafoundation.org/en/privacynotincluded/ — product testing; `researchers` when the method is published. `ppl`
+- **Electronic Frontier Foundation** — https://www.eff.org/deeplinks. `ppl` `pol`
+- **CISA, Secure Our World** — https://www.cisa.gov/secure-our-world. Public guidance; cite it, do not paraphrase it into advice. `ppl` `def`
+
+**Towns: data centers and local AI choices**
+
+- **Data Center Watch** — https://www.datacenterwatch.org/. Tracks local opposition to data center projects; a research group with a point of view, so `researchers`, and confirm any single project against the local record. `ppl`
+- **The local record** — planning commission and council agendas and minutes, and state public utility commission dockets. This is the primary source for a zoning, water, power or tax decision. `on-record`
+- **Inside Climate News** https://insideclimatenews.org/ · **Grist** https://grist.org/ · **Canary Media** https://www.canarymedia.com/ — discovery for data center stories; `press` until the local record is opened. `ppl`
+- **StateScoop** https://statescoop.com/ · **Route Fifty** https://www.route-fifty.com/ · **GovTech** https://www.govtech.com/ — which tools towns, school districts and libraries are adopting, including locally hosted and open-weight ones. Discovery; cite the procurement record or the agency's own announcement. `ppl` `pol`
 
 ## Extending this list
 

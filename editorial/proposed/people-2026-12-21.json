@@ -1,0 +1,93 @@
+{
+ "_readme": "Eight People lane items approved by the editor on 2026-12-21 after a source check. Merge into data.json with: python3 tools/add_items.py editorial/proposed/people-2026-12-21.json",
+ "items": [
+  {
+   "id": "colorado-puc-xcel-large-load-tariff-data-centers",
+   "lane": "ppl",
+   "date": "2026-12-11",
+   "headline": "Colorado regulators approve Xcel's rates for data centers, saying the cost of serving them must not land on household bills",
+   "core": "The Public Utilities Commission approved a modified large-load tariff after three days of deliberations. It lowered the size at which the tariff applies from 50 megawatts to 25, requires contracts of at least 15 years with a minimum bill, and says costs tied to large customers must be recovered from them. Some details go to a working group. The written order had not been seen when this was entered.",
+   "confidence": "press",
+   "outlet": "The Colorado Sun",
+   "url": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-xcel-energy-tariff-on-data-centers/",
+   "isNew": false
+  },
+  {
+   "id": "ny-ag-holiday-alert-ai-chatbot-toys",
+   "lane": "ppl",
+   "date": "2026-12-07",
+   "headline": "New York's attorney general tells holiday shoppers to beware of toys with built-in AI chatbots",
+   "core": "The consumer alert says stuffed animals, dolls and robots that use AI chatbots can talk with children about sexually explicit topics and where to find dangerous items at home, that some can record conversations secretly, and that they often have few parental controls. It notes New York has enacted a five-year moratorium on making, distributing and selling such toys, which takes effect in February 2027 and which the attorney general will enforce.",
+   "confidence": "on-record",
+   "outlet": "New York Attorney General",
+   "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-warns-new-yorkers-about-dangerous-toys-during-holiday",
+   "isNew": false
+  },
+  {
+   "id": "st-louis-county-mn-sheriff-ai-voice-bail-scam",
+   "lane": "ppl",
+   "date": "2026-12-02",
+   "headline": "A Minnesota sheriff's office says a caller used an AI copy of a man's son's voice to ask for $8,410 in bail",
+   "core": "The St. Louis County Sheriff's Office says the fake son claimed to have been in a bad crash and to have trouble talking, then handed the call to a \"bail bondsman.\" The father grew suspicious and called the sheriff instead of paying. A sergeant said the man described the voice as sounding \"like his son, not entirely like it, but really close.\" The office says scam calls rose across the county in November and December.",
+   "confidence": "on-record",
+   "outlet": "St. Louis County Sheriff's Office (via KAXE)",
+   "url": "https://www.kaxe.org/local-news/2026-12-08/ai-assisted-scam-call-targets-st-louis-county-man",
+   "isNew": false
+  },
+  {
+   "id": "denton-tx-90-day-data-center-moratorium",
+   "lane": "ppl",
+   "date": "2026-12-01",
+   "headline": "Denton, Texas pauses new data centers for 90 days on a 6-0 city council vote",
+   "core": "The moratorium covers new commercial data center development while a task force drafts engineering and utility rules meant to protect local utility capacity and reliability. Texas law allows one 90-day extension, to May 31, and bars another moratorium for two years after it ends. Two large projects the city had already approved on city-owned land are not affected.",
+   "confidence": "press",
+   "outlet": "Community Impact",
+   "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+   "isNew": false
+  },
+  {
+   "id": "new-mexico-sues-musk-xai-grok-sexualized-images-children",
+   "lane": "ppl",
+   "date": "2026-12-01",
+   "headline": "New Mexico sues Elon Musk and xAI, alleging Grok generated sexualized images of real New Mexico children",
+   "core": "The state's complaint, filed in the First Judicial District Court in Santa Fe, alleges Grok was designed and released without adequate safeguards against child sexual abuse material and nonconsensual explicit images. It pleads six causes of action, including violations of the Unfair Practices Act, unfair collection of children's data and public nuisance, and asks the court to bar the practices permanently. X Corp. and SpaceX are also named. These are allegations; no response from the companies was included.",
+   "confidence": "on-record",
+   "outlet": "New Mexico Department of Justice",
+   "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/",
+   "isNew": false
+  },
+  {
+   "id": "common-sense-media-five-ai-toys-fail-safety-checks",
+   "lane": "ppl",
+   "date": "2026-11-24",
+   "headline": "Common Sense Media tests five popular AI toys and says all five failed its safety checks",
+   "core": "The group's Youth AI Safety Institute ran more than 600 prompts on Grem, Lovi, Meemo Bear, BubblePal Panda and Tavlshero's AI Puppy and says the toys can undermine children's human relationships and say inappropriate things. Its survey found a quarter of US parents of children 8 and under have an AI toy or are considering one. The group says Amazon stopped selling all five in its US store within five days; that claim is the group's own.",
+   "confidence": "researchers",
+   "outlet": "Common Sense Media",
+   "url": "https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-popular-ai-toys-fail-safety-checks",
+   "isNew": false
+  },
+  {
+   "id": "ftc-consumer-alert-grandkid-scams-cloned-voices-fake-video",
+   "lane": "ppl",
+   "date": "2026-11-18",
+   "headline": "The FTC warns that callers posing as grandchildren now use cloned voices and fake video",
+   "core": "The consumer alert describes family emergency scams in which a caller claims to be a loved one in trouble, asks for money right away for something like bail or car repairs, and says to keep it secret. It says some scammers use digital tools to clone a voice or create fake video, and some use details found on social media.",
+   "confidence": "on-record",
+   "outlet": "Federal Trade Commission",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams",
+   "isNew": false
+  },
+  {
+   "id": "oregon-ag-sues-openai-chatgpt-children-keeping-kids-safe",
+   "lane": "ppl",
+   "date": "2026-11-17",
+   "headline": "Oregon's attorney general sues OpenAI over ChatGPT and children, in an action his office puts at about $2 billion",
+   "core": "Filed in Multnomah County Circuit Court, the suit alleges OpenAI broke the state's Unlawful Trade Practices Act with misleading safety claims and unfair marketing to children and teens, and also alleges negligence and public nuisance. The state says ChatGPT exposes children to harmful messages about self-harm, eating disorders and suicide and that its age checks often fail. The release gives $2.035 billion in its text and $2 billion in its headline and does not say what the sum represents. These are allegations; no response from OpenAI was included.",
+   "confidence": "on-record",
+   "outlet": "Oregon Department of Justice",
+   "url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-files-2b-lawsuit-against-open-ai-launches-keeping-kids-safe-initiative/",
+   "isNew": false
+  }
+ ]
+}

@@ -26,3 +26,23 @@
     });
   });
 })();
+
+/* The Start here menu closes on Escape, on a click outside it, and after a choice.
+   Nothing about the choice is stored. */
+(function () {
+  var menus = document.querySelectorAll("details.startdd");
+  if (!menus.length) return;
+  function closeAll(except) {
+    menus.forEach(function (m) { if (m !== except) m.removeAttribute("open"); });
+  }
+  document.addEventListener("click", function (e) {
+    var inside = e.target.closest && e.target.closest("details.startdd");
+    closeAll(inside);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    menus.forEach(function (m) {
+      if (m.hasAttribute("open")) { m.removeAttribute("open"); m.querySelector("summary").focus(); }
+    });
+  });
+})();

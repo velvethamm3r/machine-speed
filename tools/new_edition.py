@@ -23,7 +23,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANES = ["cap", "pol", "def", "atk", "mkt"]
+LANES = ["cap", "pol", "def", "atk", "mkt", "ppl"]
 
 
 def main():

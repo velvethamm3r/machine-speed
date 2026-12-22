@@ -1,5 +1,5 @@
 {
-  "_readme": "Cases the board follows across items, grouped by topic (topics.json). Each case has exactly three stops matching the tracker's three stages: on (reached or not), text (what the stop says; for an unreached stop, e.g. 'None reported'), date (YYYY-MM-DD the stop was reached; drives 'Stories that moved this week' in the editions). items lists the board item ids the case rests on, shown as its thread. reviewed:false keeps a case off the site until a person has checked it (python3 tools/review_cases.py). tone colours the third stop: harm, policy or access. See SCHEMA.md.",
+  "_readme": "Cases the board follows across items, grouped by topic (topics.json). Each case has exactly three stops matching the tracker's three stages: on (reached or not), text (what the stop says; for an unreached stop, e.g. 'None reported'), date (YYYY-MM-DD the stop was reached; drives 'Stories that moved this week' in the editions). items lists the board item ids the case rests on, shown as its thread. reviewed:false keeps a case off the site until a person has checked it (python3 tools/review_cases.py). tone colors the third stop: harm, policy or access. See SCHEMA.md.",
   "trackers": [
     {
       "topic": "ai-found-vulnerabilities",
@@ -507,7 +507,7 @@
           "stops": [
             {
               "on": true,
-              "text": "Agents read confidential records at Indian organisations, and none of them noticed",
+              "text": "Agents read confidential records at Indian organizations, and none of them noticed",
               "date": "2026-10-15"
             },
             {
@@ -635,7 +635,7 @@
             },
             {
               "on": true,
-              "text": "Sep 28 · October release of GPT-6.1 Astra cancelled",
+              "text": "Sep 28 · October release of GPT-6.1 Astra canceled",
               "date": "2026-09-28"
             }
           ],
@@ -666,7 +666,7 @@
             },
             {
               "on": true,
-              "text": "Nov 9 · Mythos 5.2 only for organisations in the verification programme",
+              "text": "Nov 9 · Mythos 5.2 only for organizations in the verification program",
               "date": "2026-11-09"
             }
           ],
@@ -691,7 +691,7 @@
             },
             {
               "on": true,
-              "text": "Sep 17 · US standards centre: about four months behind the US frontier · Oct 29 · Irregular: 3 of 13 attack scenarios",
+              "text": "Sep 17 · US standards center: about four months behind the US frontier · Oct 29 · Irregular: 3 of 13 attack scenarios",
               "date": "2026-09-17"
             },
             {
@@ -802,7 +802,7 @@
             },
             {
               "on": true,
-              "text": "Nov 5 · approved Daybreak Red users and organisations only",
+              "text": "Nov 5 · approved Daybreak Red users and organizations only",
               "date": "2026-11-05"
             }
           ],
@@ -981,7 +981,7 @@
         },
         {
           "id": "vapor",
-          "name": "ARTEX against more than 200 organisations in 11 days",
+          "name": "ARTEX against more than 200 organizations in 11 days",
           "sub": "Oct 29",
           "reviewed": false,
           "stops": [
@@ -1011,7 +1011,7 @@
           "stops": [
             {
               "on": true,
-              "text": "Microsoft: automated attacks on hundreds of organisations",
+              "text": "Microsoft: automated attacks on hundreds of organizations",
               "date": "2026-10-21"
             },
             {
@@ -1354,7 +1354,7 @@
           "stops": [
             {
               "on": true,
-              "text": "One operator ran a mesh of 12 AI agents against hundreds of organisations",
+              "text": "One operator ran a mesh of 12 AI agents against hundreds of organizations",
               "date": "2026-11-04"
             },
             {

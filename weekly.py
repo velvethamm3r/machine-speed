@@ -444,7 +444,7 @@ def hub_body(site, wk, archive_url: str) -> str:
   <header class="wk-head">
     <div class="wk-eyebrow">Archive</div>
     <h1>What happened after the headline.</h1>
-    <p>{len(wk.items)} source-verified items since {escape(_short(site.cov_start))}, {site.cov_start[:4]}, organised by what happened next.</p>
+    <p>{len(wk.items)} source-verified items since {escape(_short(site.cov_start))}, {site.cov_start[:4]}, organized by what happened next.</p>
     <div class="wk-jumps">{jumps}</div>
   </header>
 

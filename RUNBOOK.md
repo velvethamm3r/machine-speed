@@ -7,7 +7,7 @@ GitHub Actions does the rest. Live at **https://machinespeed.techpointe.ai**.
 
 1. Check the clock: `date "+%Y-%m-%d"` and `TZ=America/New_York date "+%H:%M"`. Never trust a cached date.
 2. Read `dashboard-memory.md`. Anything already listed there is not "new today."
-3. Research the five lanes for everything since `coverageEnd` in `data.json`, working from the scan list in `SOURCES.md` as the floor. Verify every item against a source you actually opened.
+3. Research the six lanes for everything since `coverageEnd` in `data.json`, working from the scan list in `SOURCES.md` as the floor. Verify every item against a source you actually opened.
 4. Edit `data.json` — the only file a normal run touches. Move `coverageEnd` to today, add the new items, and leave the older ones in place. Schema is in `SCHEMA.md`.
 5. Run `python3 build.py`. It validates first and refuses to write if the data is broken.
 6. Append this run to `dashboard-memory.md` and update the watchlist there.
@@ -298,6 +298,15 @@ tracker per topic, every edition), one edition per week (`weekly/<n>/`, numbered
 week on the board) and the full record (`week/<monday>/`, the old week page with summaries
 folded). `assets/weekly.css` and `assets/weekly.js` belong to those pages only; with JavaScript
 off every case, topic and summary is still on the page.
+
+**The weekly digest (since 2026-12-11).** From Thursday each week a run drafts the edition for
+you: it chooses the stories, writes the "why" lines and adds a `digest` block to this week's file in
+`editorial/editions/`. The build renders that as `newsletter/digest-<monday>.md`, a paste-ready
+newsletter in the voice set out in `VOICE.md`. Your part: read the draft and the notes under its
+CUT HERE line, write your opening in `note`, change any line you disagree with, and set
+`"ready": true`. Then paste the part above the cut into Substack. If you change a line for its
+tone, add the rule to `VOICE.md` so the next draft learns it. Once you have edited the file a run
+will not touch it again.
 
 **The weekly routine, about ten minutes:**
 

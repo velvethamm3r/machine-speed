@@ -26,7 +26,7 @@ A daily run rewrites this file and nothing else.
 ```jsonc
 {
   "id":         "kimi-k3-joint-eval",   // required, unique, kebab-case. Stable across runs; used as the RSS guid and the #anchor.
-  "lane":       "cap",                  // required. cap | pol | def | atk | mkt
+  "lane":       "cap",                  // required. cap | pol | def | atk | mkt | ppl
   "date":       "2026-07-23",           // required. YYYY-MM-DD. Publication or event date, not the run date.
   "headline":   "…",                    // required. One line, bold on the card.
   "core":       "…",                    // required. 1–2 factual sentences. No opinion, no adjectives doing work.
@@ -76,7 +76,10 @@ in the future is a hard error.
 `cap` — capability: what frontier models can now do. `pol` — policy: bills, rules, agency
 action. `def` — defense: tooling, guidance and mitigations. `atk` — attacks: incidents and
 intrusions. `mkt` — markets: how the money prices the risk, meaning cyber insurance,
-underwriting, liability and the capital response.
+underwriting, liability and the capital response. `ppl` — people: where this lands at home and in
+town, meaning scams on individuals, children's safety, household devices, consumer protection and
+local decisions about AI. `ppl` items sit outside the Gap Map and Findings counts; see
+`DAILY_RUN.md`, "The People lane".
 
 The lane set lives in `LANES` in `build.py` and nothing else hardcodes its size — the stats
 grid reflows, the lane bar generates itself, and prose that counts lanes derives the number.
@@ -385,3 +388,124 @@ The same shape as a `weekly[]` entry, in a file small enough to edit by hand, pl
 A file wins over the `weekly[]` entry for the same week. `"ready": false` makes the build ignore
 the file, so a half-written edition never breaks a deploy. Keys beginning with `_` are notes for
 the editor and are ignored. `python3 tools/new_edition.py` writes a pre-filled one.
+
+## The policy layer: editorial/policy.json
+
+Two lists. `requests` are requests for public comment; `measures` are bills, orders and rules.
+Both link to the board through `items`, as tracker cases do. The build (`policy.py`) renders
+`open-for-comment/`, `policy-tracker/`, `policy-watch.xml`, `policy-watch.ics` and
+`policy-watch.json` from this file. An empty or missing file removes all five and the nav link.
+
+Fields shared by both lists:
+
+| Field | Required | Meaning |
+|---|---|---|
+| `id` | yes | Lowercase letters, digits and hyphens. Unique across both lists. Never reused. |
+| `title` | yes | Plain-language name of the request or measure. |
+| `jurisdiction` | yes | One of `us`, `us-state`, `uk`, `eu`, `ca`, `au`, `jp`, `kr`, `in`, `sg`, `intl`, `other`. |
+| `summary` | yes | One or two sentences. Rewritten, not appended to, when the record changes. |
+| `url` | yes | The official page. Absolute http(s) link. |
+| `identifier` | no | Docket, bill or document number, e.g. `H.R. 8800`, `CP17/26`, `EO 14409`. |
+| `items` | no | Board item ids that report on this record. Each must exist in `data.json`. |
+| `added` | yes | `YYYY-MM-DD` the record was first logged. Never changed. |
+| `changed` | measures: yes | `YYYY-MM-DD` of the last real change: for a measure, the day it reached its current stage; for a request, the day a date, status or outcome was last changed or re-checked. |
+
+`requests[]` only:
+
+| Field | Required | Meaning |
+|---|---|---|
+| `body` | yes | Who is asking: the agency, regulator or body. |
+| `opened` | no | `YYYY-MM-DD` the request opened. |
+| `closes` | no | `YYYY-MM-DD` responses are due, copied from the official page. Leave out when not confirmed. |
+| `status` | no | Only `upcoming` (announced, not open) or `closed` (closed, with no exact date known). Leave out otherwise: open and closed-by-date are worked out from `closes`. |
+| `who` | no | Who may respond. |
+| `how` | no | How to respond. |
+| `respond_email` | no | List of addresses that take responses. Shown as one-tap buttons while the request is open. Copy them from the official document, never from a news report. |
+| `outcome` | no | One sentence on the result, once there is one. |
+| `outcome_url` | no | Link to the result. |
+
+`measures[]` only:
+
+| Field | Required | Meaning |
+|---|---|---|
+| `kind` | yes | One of `bill`, `law`, `order`, `plan`, `regulator`, `guidance`. |
+| `stage` | yes | One of `proposed`, `moving`, `in-force`, `dropped`. |
+| `stage_text` | yes | Where it stands, in under eight words, date first where there is one. |
+
+What the build derives and never stores: a request's state (`open`, `nodate`, `upcoming`,
+`closed`), its days left, and the feed's one-time "closing soon" entry, sent when a request
+comes within seven days of its deadline. `policy-watch.json` carries the derived `state` and
+`days_left` alongside the stored fields.
+
+This `stage` is separate from the optional `stage` on `items[]` (which the Gap Map reads).
+
+### Dates, nominations and court cases (added 2026-12-14)
+
+`editorial/policy.json` has a third list, `dates`, and two more values for a measure's `kind`.
+
+| `dates[]` field | Required | Meaning |
+|---|---|---|
+| `id` | yes | Lowercase letters, digits and hyphens; unique in the file |
+| `type` | yes | `hearing`, `vote`, `effective`, `expiry` or `other` |
+| `date` | yes | `YYYY-MM-DD`, from the official calendar |
+| `title`, `body`, `jurisdiction`, `url`, `summary`, `added` | yes | As for a request. `body` is who holds the event |
+| `time` | no | The hour and place, as the official page gives them |
+| `watch` | no | How to watch, attend or submit a statement |
+| `outcome`, `outcome_url` | no | What happened, once it has. A date with an outcome is shown under "Just happened" |
+| `measure` | no | The `id` of a measure in this file that the date belongs to |
+| `items` | no | Board item ids that report on it |
+
+The build shows dates on or after the run date under "Dates to watch", and those of the last 21
+days under "Just happened". Every date is an all-day event in `policy-watch.ics` and an entry in
+`policy-watch.xml`, with a second entry when an outcome is recorded.
+
+A measure's `kind` may now also be `nomination` or `case`. The stages keep their names; for a
+nomination `in-force` means confirmed, and for a case it means decided or settled.
+
+## The weekly digest: the `digest` block in `editorial/editions/<monday>.json`
+
+A run drafts this block (`DAILY_RUN.md`, "The weekly edition") and `digest.py` renders it to
+`newsletter/digest-<monday>.md`. It is ignored by the site. An edition file without it behaves
+exactly as before.
+
+```jsonc
+{
+  "week": "2026-11-30",
+  "ready": false,                 // only Daria sets this to true
+  "note": "",                     // Daria's opening. A run never writes it.
+  "picks": [                      // as before, plus _why_draft so an edit can be detected
+    {"item": "<item id>", "why": "…", "_why_draft": "…"}
+  ],
+  "digest": {
+    "drafted_on": "2026-12-04",
+    "angle": "One sentence on what the week adds up to. A prompt for the opening; not published.",
+    "stories": [
+      {
+        "slot": "lead",           // exactly one lead, 2 to 4 quick, at most one personal
+        "title": "…",
+        "items": ["<item id>", "…"],   // the first is the item the story rests on
+        "what": "…",              // 75 words at most
+        "why": "…",               // printed as "Why you care"
+        "who": "…",               // optional, "Whose move"; use it on the lead
+        "sure": "…",              // optional sentence after the How-sure word
+        "heading": "…",           // personal slot only: replaces "Did this one reach you?"
+        "score": {"impact": 3, "novelty": 2, "realness": 3},
+        "exception": "…"          // required if the score is under 6 or realness under 2
+      }
+    ],
+    "salt": [{"claim": "…", "because": "…", "item": "<item id>"}],
+    "ahead": "…", "behind": "…", "not_counted": "…",
+    "left_out": [{"item": "<item id>", "reason": "…"}],
+    "check": ["A line the editor should look at twice, and why."]
+  }
+}
+```
+
+The build works out, and a run must not write: the "How sure are we?" word (from the cited
+items' `confidence`), the labeled source links, the deadlines (open requests in
+`editorial/policy.json` closing within 21 days; a request's optional `plain` field is the
+one-line description used here), and the week's counts.
+
+A story citing an item that is not on the board, a missing lead, or a score under the bar with no
+`exception` is a hard error. A `what` over 75 words or an issue over 800 words is a warning.
+
