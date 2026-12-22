@@ -15630,6 +15630,24 @@
    "entered": "2026-12-21"
   },
   {
+   "id": "farm-bill-hr-11270-rural-water-cyber-circuit-rider",
+   "lane": "pol",
+   "date": "2026-12-18",
+   "headline": "Congress passes the farm bill with a $10 million-a-year cybersecurity programme for rural water and wastewater systems",
+   "core": "The Senate passed the Farm, Food, and National Security Act of 2026 (H.R. 11270) 88-9 on December 18, a week after the House voted 376-43. Section 6430 creates a cybersecurity circuit rider programme to help small and rural water and wastewater systems defend against cyber threats, authorised at $10 million a year through fiscal 2031 subject to appropriations, and Section 4107 has USDA pay half the cost of states' upgrades to more secure benefit cards. Other cyber provisions in the bill are not listed on this card, and whether the President has signed it was not confirmed on this run.",
+   "confidence": "on-record",
+   "outlet": "Senate Agriculture Committee section-by-section; votes via RFD-TV",
+   "url": "https://www.agriculture.senate.gov/imo/media/doc/new_section_farm_bill.pdf",
+   "topics": [
+    "critical-infrastructure"
+   ],
+   "stage": "passed-chamber",
+   "entities": [
+    "congress"
+   ],
+   "entered": "2026-12-21"
+  },
+  {
    "id": "1password-breach-suspected-ai-assisted-fake-interview",
    "lane": "atk",
    "date": "2026-12-18",

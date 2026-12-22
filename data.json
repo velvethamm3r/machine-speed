@@ -1,9 +1,24 @@
 {
   "updatedISO": "2026-12-21T06:10:00-05:00",
   "updatedDisplay": "2026-12-21, 6:10 AM ET",
-  "judgmentNote": "Twenty-seven items over a four-day Thursday-to-Monday window (the previous run stamped 6:09 AM ET on December 17). Twenty are dated December 16 to 18, before a quiet weekend; the newest are December 20 (the Senate votes and the Bangladesh banks) and nothing found is dated December 21. Every card was written from a page opened on this run; there was no second-reader pass. Grow mode: coverageStart stays at 2026-07-01 and nothing rolled off. Calls made by hand. Justice Department: the December 16 card moved from press to confirmed on the department's own statement; its headline had stated NemesIIS as the way in, and The Hacker News says the exact flaw has not been publicly identified, so that is gone and a correction is logged; SOCRadar's statement that it saw no successful breach of a department system is on the card. The item id still contains the flaw's name because ids are permanent. ENISA: its own page refuses automated reading, so the joint statement is carried via GRC Report; the January 21 comment deadline comes from the Cloud Security Alliance's briefing. CERT-EU's post was not opened either and is carried via ForkLog, dated December 16 from the Cloud Security Alliance's listing. AI labels: 1Password suspects AI help, Microsoft has lower confidence in naming a framework for DEUTZ, and Government News gives no evidence for its AI label; the cards say so. Storm-3358: the theft figures are the group's own and unconfirmed. AI-Hulud: 385 repositories in TechCrunch, more than 400 in Cybernews, both on the card; AIR's own report date was not found, so the card uses TechCrunch's date. KEV overlap: SecurityWeek's comparison, so press. Marsh: Insurance Business places the average of 13 in May, other accounts of the same Financial Times report say 2025, so the card says only that it is an earlier average. Bangladesh: the report contradicts itself on customer losses and the card gives both. Elliptic-curve preprint: self-reported, because no independent check exists; reports that OpenAI banned the author's account were left off because the page opened does not say who issued the ban. Irregular's tests are researchers tier: it measures other companies' models, and its disclosed work with developers is on the card. Keys: the EU joint statement and the Storm-3358 logs. Stages: the defense bill stays at introduced because it passed neither chamber; the Frontier Model Visibility Act is introduced. Lanes: LiteLLM's fixes and the Bangladesh suspensions are defense, ServiceNow's exploited flaw is attacks. No-AI significance cards: Orlen and Tauron, and ESET on NemesIIS. Held: a Wall Street Journal report that major US banks suspect China behind recent attacks (only a Crypto Times summary opened, anonymous sources); Anthropic's December 18 post blocking pretraining research on its next Opus model and Rep. Trahan's FRONTIER Act draft (neither has a cyber mechanism as its main point; the draft is noted on the bills thread); Mooncrack, a campaign against AI gateways (primary not found); NIST's deepfake-evidence request; Matters.AI's $12 million round. Not opened: exploited Mitel, SAP NetWeaver, Cisco, SonicWall, FortiWeb and Barracuda flaws, FreshBooks, Quest, Deloitte, malicious replies on Codex and Claude Code issues, and Have I Been Squatted's ARTEX chat logs. Blocked: therecord.media, securityweek.com, bleepingcomputer.com and openai.com index pages, and Microsoft's DEUTZ post.",
-  "internalNote": "Coverage extended to December 21 over a four-day window: 27 items added (atk 10, pol 7, cap 4, def 3, mkt 3), led by the EU agencies' statement that AI attack frameworks have been used in the EU, the recovered logs of the agent behind Storm-3358's bank intrusions, the defense bill's failure in the Senate and Marsh's 141 claims in a week; the Justice Department card upgraded to confirmed with a correction logged; ten watchlist threads rewritten.",
+  "judgmentNote": "Twenty-eight items over a four-day Thursday-to-Monday window (the previous run stamped 6:09 AM ET on December 17). Twenty-one are dated December 16 to 18, before a quiet weekend; the newest are December 20 (the Senate votes and the Bangladesh banks) and nothing found is dated December 21. Every card was written from a page opened on this run; there was no second-reader pass. Grow mode: coverageStart stays at 2026-07-01 and nothing rolled off. Calls made by hand. Justice Department: the December 16 card moved from press to confirmed on the department's own statement; its headline had stated NemesIIS as the way in, and The Hacker News says the exact flaw has not been publicly identified, so that is gone and a correction is logged; SOCRadar's statement that it saw no successful breach of a department system is on the card. The item id still contains the flaw's name because ids are permanent. ENISA: its own page refuses automated reading, so the joint statement is carried via GRC Report; the January 21 comment deadline comes from the Cloud Security Alliance's briefing. CERT-EU's post was not opened either and is carried via ForkLog, dated December 16 from the Cloud Security Alliance's listing. AI labels: 1Password suspects AI help, Microsoft has lower confidence in naming a framework for DEUTZ, and Government News gives no evidence for its AI label; the cards say so. Storm-3358: the theft figures are the group's own and unconfirmed. AI-Hulud: 385 repositories in TechCrunch, more than 400 in Cybernews, both on the card; AIR's own report date was not found, so the card uses TechCrunch's date. KEV overlap: SecurityWeek's comparison, so press. Marsh: Insurance Business places the average of 13 in May, other accounts of the same Financial Times report say 2025, so the card says only that it is an earlier average. Bangladesh: the report contradicts itself on customer losses and the card gives both. Elliptic-curve preprint: self-reported, because no independent check exists; reports that OpenAI banned the author's account were left off because the page opened does not say who issued the ban. Irregular's tests are researchers tier: it measures other companies' models, and its disclosed work with developers is on the card. Farm bill: added after delivery at Daria's request; the first pass had missed it. The $10 million a year through 2031 comes from the Senate Agriculture Committee's section-by-section; a trade report of the House version said four years. One trade group said on December 21 that the President had signed it while other reports that day said it was still awaiting signature, so the card does not claim enactment and carries stage passed-chamber. It takes the strip place of the Drupal card, which stays on the board. Keys: the EU joint statement and the Storm-3358 logs. Stages: the defense bill stays at introduced because it passed neither chamber; the Frontier Model Visibility Act is introduced. Lanes: LiteLLM's fixes and the Bangladesh suspensions are defense, ServiceNow's exploited flaw is attacks. No-AI significance cards: Orlen and Tauron, and ESET on NemesIIS. Held: a Wall Street Journal report that major US banks suspect China behind recent attacks (only a Crypto Times summary opened, anonymous sources); Anthropic's December 18 post blocking pretraining research on its next Opus model and Rep. Trahan's FRONTIER Act draft (neither has a cyber mechanism as its main point; the draft is noted on the bills thread); Mooncrack, a campaign against AI gateways (primary not found); NIST's deepfake-evidence request; Matters.AI's $12 million round. Not opened: exploited Mitel, SAP NetWeaver, Cisco, SonicWall, FortiWeb and Barracuda flaws, FreshBooks, Quest, Deloitte, malicious replies on Codex and Claude Code issues, and Have I Been Squatted's ARTEX chat logs. Blocked: therecord.media, securityweek.com, bleepingcomputer.com and openai.com index pages, and Microsoft's DEUTZ post.",
+  "internalNote": "Coverage extended to December 21 over a four-day window: 28 items added (atk 10, pol 8, cap 4, def 3, mkt 3), led by the EU agencies' statement that AI attack frameworks have been used in the EU, the recovered logs of the agent behind Storm-3358's bank intrusions, the defense bill's failure in the Senate and Marsh's 141 claims in a week; the Justice Department card upgraded to confirmed with a correction logged; eleven watchlist threads rewritten.",
   "items": [
+    {
+      "id": "farm-bill-hr-11270-rural-water-cyber-circuit-rider",
+      "lane": "pol",
+      "date": "2026-12-18",
+      "headline": "Congress passes the farm bill with a $10 million-a-year cybersecurity programme for rural water and wastewater systems",
+      "core": "The Senate passed the Farm, Food, and National Security Act of 2026 (H.R. 11270) 88-9 on December 18, a week after the House voted 376-43. Section 6430 creates a cybersecurity circuit rider programme to help small and rural water and wastewater systems defend against cyber threats, authorised at $10 million a year through fiscal 2031 subject to appropriations, and Section 4107 has USDA pay half the cost of states' upgrades to more secure benefit cards. Other cyber provisions in the bill are not listed on this card, and whether the President has signed it was not confirmed on this run.",
+      "confidence": "on-record",
+      "outlet": "Senate Agriculture Committee section-by-section; votes via RFD-TV",
+      "url": "https://www.agriculture.senate.gov/imo/media/doc/new_section_farm_bill.pdf",
+      "topics": [
+        "critical-infrastructure"
+      ],
+      "stage": "passed-chamber",
+      "isNew": true
+    },
     {
       "id": "flare-storm-3358-lola-agent-bank-intrusions",
       "lane": "atk",
@@ -59,7 +74,7 @@
       "topics": [
         "ai-found-vulnerabilities"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cisa-kev-22-flaws-italian-ai-agent-alert-overlap",
@@ -12339,7 +12354,7 @@
     },
     {
       "thread": "Tracked bills",
-      "status": "The defense bill has failed in both chambers. The Senate fell four votes short of advancing it on December 20, 56 to 42, after the House rejected it on December 16, both over limits on the Iran war; with it goes this year's vehicle for extending the 2015 information-sharing law to 2036 and for an AI bill of materials for Pentagon suppliers. The law itself runs to March 19, 2027 under the stopgap signed December 12. Sens. Banks and Kim introduced the Frontier Model Visibility Act on December 14: quarterly reports to Commerce on cybersecurity and theft, and temporary orders to halt risky models. Rep. Trahan released a new FRONTIER Act draft with evaluator access and incident reporting (December 16). Bills not passed must be reintroduced after January 3. Also open: Schiff's MONITOR Act (S. 5856), the UK cyber resilience bill, California's AB 24 and SB 27, the four House Homeland AI-cyber bills, New York's S.10731, the AI Cyber Defense Act, the AI Agent Accountability Act and Markey's S.5541. The full ledger is in dashboard-memory.md.",
+      "status": "The defense bill has failed in both chambers. The Senate fell four votes short of advancing it on December 20, 56 to 42, after the House rejected it on December 16, both over limits on the Iran war; with it goes this year's vehicle for extending the 2015 information-sharing law to 2036 and for an AI bill of materials for Pentagon suppliers. The law itself runs to March 19, 2027 under the stopgap signed December 12. The farm bill cleared Congress on December 18 with a $10 million-a-year cyber programme for rural water systems; a signing was not confirmed. Sens. Banks and Kim introduced the Frontier Model Visibility Act on December 14: quarterly reports to Commerce on cybersecurity and theft, and temporary orders to halt risky models. Rep. Trahan released a new FRONTIER Act draft with evaluator access and incident reporting (December 16). Bills not passed must be reintroduced after January 3. Also open: Schiff's MONITOR Act (S. 5856), the UK cyber resilience bill, California's AB 24 and SB 27, the four House Homeland AI-cyber bills, New York's S.10731, the AI Cyber Defense Act, the AI Agent Accountability Act and Markey's S.5541. The full ledger is in dashboard-memory.md.",
       "changed": "2026-12-20",
       "items": [
         "cruz-blocks-ai-risk-management-security-act",
@@ -12379,7 +12394,8 @@
         "house-rejects-ndaa-third-time-205-216",
         "trump-signs-stopgap-cisa-2015-through-march-19",
         "senate-ndaa-cloture-fails-56-42",
-        "frontier-model-visibility-act-banks-kim"
+        "frontier-model-visibility-act-banks-kim",
+        "farm-bill-hr-11270-rural-water-cyber-circuit-rider"
       ]
     },
     {
@@ -12507,8 +12523,8 @@
     },
     {
       "thread": "Water-sector control systems",
-      "status": "The July attacks now have a named malware and group. Dragos says TURNTAG, which it calls the tenth known ICS malware, was run against over 300 CompactLogix controllers from July 28 to 31 after a first wave hit nearly 2,000 MicroLogix controllers at over a hundred US water utilities, with victims reporting manual operation, boil-water advisories and plant shutdowns; its profile of the group, STRUVITE, says it \"uses LLM assistance for reconnaissance and tool generation\", and Dragos has not corroborated a link to Iran-linked CyberAv3ngers (December 9). SpyCloud found 1,787 of about 10,000 EPA-registered water organisations with active infostealer exposure, 258 holding OT or remote-access credentials. CISA and the FBI described actors who compromised a US automation company serving utilities. Colorado said two small utilities were breached in late August with settings changed and alarms disabled. CSIS mapped at least 12 states and 100 facilities; the AI element first entered through the August 19 joint advisory on exposed Siemens S7 PLCs. The earlier record is in dashboard-memory.md.",
-      "changed": "2026-12-09",
+      "status": "Congress has passed money for small systems' cyber defence. The farm bill, which cleared the Senate 88-9 on December 18, authorises $10 million a year through 2031 for a USDA programme to help rural water and wastewater systems with cybersecurity. Dragos says TURNTAG, which it calls the tenth known ICS malware, was run against over 300 CompactLogix controllers from July 28 to 31 after a first wave hit nearly 2,000 MicroLogix controllers at over a hundred US water utilities, with victims reporting manual operation, boil-water advisories and plant shutdowns; its profile of the group, STRUVITE, says it \"uses LLM assistance for reconnaissance and tool generation\", and Dragos has not corroborated a link to Iran-linked CyberAv3ngers (December 9). SpyCloud found 1,787 of about 10,000 EPA-registered water organisations with active infostealer exposure, 258 holding OT or remote-access credentials. CISA and the FBI described actors who compromised a US automation company serving utilities. Colorado said two small utilities were breached in late August with settings changed and alarms disabled. The earlier record is in dashboard-memory.md.",
+      "changed": "2026-12-18",
       "topic": "critical-infrastructure",
       "items": [
         "anthropic-cyber-mission-critical-infrastructure-oss-scanner",
@@ -12520,7 +12536,8 @@
         "csis-iran-water-mapping",
         "fbi-epa-alert-water-wastewater-plc-targeting",
         "iran-plc",
-        "dragos-turntag-tenth-ics-malware-struvite-llm-assistance"
+        "dragos-turntag-tenth-ics-malware-struvite-llm-assistance",
+        "farm-bill-hr-11270-rural-water-cyber-circuit-rider"
       ]
     },
     {
@@ -13043,8 +13060,8 @@
     {
       "date": "2026-12-21",
       "file": "archive/machine-speed-2026-12-21.html",
-      "items": 930,
-      "note": "Grow mode. EU cyber agencies and Europol say AI attack frameworks have already been used in the EU; Flare recovers the logs of the agent behind Storm-3358's bank intrusions; the Justice Department confirms an attack on a legacy system; the Senate fails to advance the defense bill and leaves the National Cyber Director nominee unconfirmed; a second Drupal flaw found by Anthropic's scanner is exploited; Irregular puts open-weight models three to four months behind; Marsh takes 141 US cyber claims in a week; Bangladeshi banks suspend digital services."
+      "items": 931,
+      "note": "Grow mode. EU cyber agencies and Europol say AI attack frameworks have already been used in the EU; Flare recovers the logs of the agent behind Storm-3358's bank intrusions; the Justice Department confirms an attack on a legacy system; the Senate fails to advance the defense bill and leaves the National Cyber Director nominee unconfirmed; a second Drupal flaw found by Anthropic's scanner is exploited; Irregular puts open-weight models three to four months behind and Congress passes the farm bill with a cyber programme for rural water systems; Marsh takes 141 US cyber claims in a week; Bangladeshi banks suspend digital services."
     },
     {
       "date": "2026-12-17",
