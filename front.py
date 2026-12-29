@@ -1,8 +1,8 @@
 """The redesigned front page and the "Start here" reader pages.
 
-Step one of the redesign (December 2026). The front page stops being a feed and
-becomes a briefing: what needs attention this week, who the site is for, what is
-changing, and where to go deeper. Four reader pages sit behind a "Start here"
+The front page presents the intelligence question first, including a static
+report-count snapshot alongside the interactive Gap Map. The record and the
+reader pages still come from the existing board data. Four reader pages sit behind a "Start here"
 menu in the header, which reads "I am: ..." on those pages. Nothing is stored
 about the reader: the menu is a set of links, and the label comes from the page.
 
@@ -132,22 +132,64 @@ def _level(L, t):
 # Front page sections
 # ---------------------------------------------------------------------------
 
-def _hero(site, name: str, description: str, substack: str, sub_label: str) -> str:
+def _gap_snapshot(site, L, fmt) -> str:
+    """Report counts, not the Gap Map's case-matching or weighted pace scores."""
+    gap = next((p for p in site.so_what if "gap-map" in p["url"]), None)
+    if not gap or not L.topics:
+        return ""
+    rows = [(t, *lay_mod.pace_count(L, t)) for t in L.topics]
+    rows.sort(key=lambda r: (r[1] - r[2], r[1]), reverse=True)
+    # Titles and counts remain visible without JavaScript and at all widths.
+    maximum = max([max(p, a) for _, p, a in rows] + [1])
+    more = sum(p > a for _, p, a in rows)
+    bars = "".join(
+        f'<li class="fx-gaprow"><span class="fx-gapname">{escape(t["name"])}</span>'
+        f'<span class="fx-bars" aria-hidden="true">'
+        f'<i class="problem" style="width:{p / maximum * 100:.2f}%"></i>'
+        f'<i class="response" style="width:{a / maximum * 100:.2f}%"></i></span>'
+        f'<span class="fx-pair"><b class="problem-value" aria-hidden="true">{p}</b>'
+        f'<span aria-hidden="true"> / </span><b class="response-value" aria-hidden="true">{a}</b>'
+        f'<span class="fx-sr">{p} problem reports; {a} response reports</span></span></li>'
+        for t, p, a in rows)
+    return f"""<aside class="fx-snapshot" aria-labelledby="gap-snapshot-title">
+      <div class="fx-snapshot-head"><span class="fx-eyebrow">The Gap Map</span>
+        <span class="fx-snapshot-date">Four weeks · {fmt(L.run.isoformat())}</span></div>
+      <h2 id="gap-snapshot-title">Is defense keeping pace?</h2>
+      <div class="fx-snapshot-kpi"><strong>{more}<span> / {len(rows)}</span></strong>
+        <span>topics with more problem reports than responses</span></div>
+      <div class="fx-legend"><span><i class="problem"></i> Problems</span><span><i class="response"></i> Responses</span></div>
+      <ul class="fx-gaprows" aria-label="Reported problems and responses by topic">{bars}</ul>
+      <p class="fx-method">Counts of capability and attack items versus policy, defense and market items by topic. Not resolved cases or the Gap Map's weighted pace scores.</p>
+      <a class="fx-snapshot-link" href="{site.prefix}{gap['url']}">Explore the interactive Gap Map <span aria-hidden="true">↗</span></a>
+    </aside>"""
+
+
+def _hero(site, L, fmt, name: str, description: str, substack: str, sub_label: str) -> str:
+    snapshot = _gap_snapshot(site, L, fmt)
+    return f"""<section class="fx-hero{' has-snapshot' if snapshot else ''}" aria-labelledby="home-title">
+      <div class="fx-intro">
+        <p class="fx-eyebrow"><span class="fx-source-dot"></span> Source-verified intelligence</p>
+        <h1 id="home-title">AI is moving at machine speed. Can defense keep up?</h1>
+        <p class="fx-lede">{escape(description)}</p>
+        <div class="fx-cta"><a class="fx-btn" href="#latest-intelligence">Read the latest intelligence <span aria-hidden="true">↓</span></a>
+          <a class="fx-btn ghost" href="{site.prefix}{lay_mod.SEARCH_URL}">Search the board</a></div>
+        <div class="fx-trust"><span><strong>{len(site.d["items"]):,}</strong> source-linked items</span>
+          <span><strong>{len(L.topics)}</strong> topics tracked</span>
+          <a href="{site.prefix}methodology/">How we source ↗</a></div>
+        <p class="fx-updated">Last updated <time datetime="{escape(site.as_of, quote=True)}">{escape(site.d.get("updatedDisplay", ""))}</time></p>
+      </div>
+      {snapshot}
+    </section>"""
+
+
+def _audiences(site) -> str:
     doors = "".join(
-        f'<a class="fx-door" href="{site.prefix}{reader_path(r["slug"])}"><b>{escape(r["name"])}</b>'
+        f'<a class="fx-door" href="{site.prefix}{reader_path(r["slug"])}"><b>{escape(r["name"])} <span aria-hidden="true">↗</span></b>'
         f'<span>{escape(r["say"])}</span></a>' for r in READERS)
-    sub = (f'<a class="fx-btn" href="{escape(substack, quote=True)}" target="_blank" rel="noopener">'
-           f'{escape(sub_label)}</a>') if substack else ""
-    return f"""<section class="fx-hero">
-    <p class="fx-eyebrow"><span class="dot"></span>Updated
-      <time datetime="{site.as_of}">{escape(site.d.get("updatedDisplay", ""))}</time>
-      · {len(site.d["items"])} source-verified items</p>
-    <h1>The capability-vs-defense gap, tracked daily</h1>
-    <p class="fx-lede">{escape(description)}</p>
-    <div class="fx-cta">{sub}<a class="fx-btn ghost" href="{site.prefix}{lay_mod.SEARCH_URL}">Search the board</a></div>
-    <p class="fx-eyebrow" style="margin-top:28px">Start here: I am</p>
-    <div class="fx-doors">{doors}</div>
-  </section>"""
+    return f"""<section class="fx-section fx-audience" aria-labelledby="audience-title">
+      <div class="fx-sech"><h2 id="audience-title">Intelligence for you</h2></div>
+      <div class="fx-doors">{doors}</div>
+    </section>"""
 
 
 def _week(site, L, wk, lanes, conf, fmt) -> str:
@@ -175,41 +217,27 @@ def _week(site, L, wk, lanes, conf, fmt) -> str:
             f'{_lane(site, lanes, it)}<time datetime="{it["date"]}">{fmt(it["date"])}</time></div>'
             f'<h3><a href="{_board(site, lanes, it)}">{escape(a["why"])}</a></h3>'
             f'<div class="fx-meta">{_conf(conf, it)}{_src(it)}</div></article>')
-    side = (f'<div class="fx-card"><div class="fx-sech"><h2>Flagged by the editor</h2></div>'
+    side = (f'<aside class="fx-editor"><div class="fx-sech"><h2>Flagged by the editor</h2></div>'
             f'<p class="fx-sub">A real-world effect, or a first of its kind. The newest {len(alerts)}.</p>'
-            f'{"".join(alerts)}</div>') if alerts else ""
-    return f"""<section class="fx-bento{"" if side else " one"}">
-    <div class="fx-card"><div class="fx-sech"><h2>This week in three</h2>
-      <a href="{site.prefix}{w["path"][:-len("index.html")]}">All {len(w["items"])} items this week →</a></div>
+            f'{"".join(alerts)}</aside>') if alerts else ""
+    return f"""<section class="fx-bento{"" if side else " one"}" id="latest-intelligence" aria-label="Latest intelligence">
+    <div class="fx-news"><div class="fx-sech"><h2>Latest intelligence</h2>
+      <a href="{site.prefix}{w["path"][:-len("index.html")]}">All {len(w["items"])} items →</a></div>
       <p class="fx-sub">{escape(w["label"])} · {source}</p>{note}{"".join(rows)}</div>
     {side}
   </section>"""
 
 
 def _deeper(site, L, pol, briefs_url: str) -> str:
-    rows = []
-    for t in L.topics:
-        p, a = lay_mod.pace_count(L, t)
-        rows.append((t["name"], p, a))
-    rows.sort(key=lambda r: r[2] - r[1])
-    top = max([max(p, a) for _, p, a in rows] + [1])
-    mini = "".join(
-        f'<div class="fx-gm"><span>{escape(n)}</span><div><i class="p" style="width:{max(2, p / top * 100):.0f}%"></i>'
-        f'<i class="a" style="width:{max(2, a / top * 100):.0f}%"></i></div><b>{p} / {a}</b></div>'
-        for n, p, a in rows)
     feats = []
     for pg in site.so_what:
-        gap = "gap-map" in pg["url"]
+        if "gap-map" in pg["url"]:
+            continue
         feats.append(
-            f'<a class="fx-card fx-res{" gap" if gap else ""}" href="{site.prefix}{pg["url"]}">'
-            f'<span class="fx-eyebrow">{escape(pg["kicker"])}</span><h3>{escape(pg["title"])}</h3>'
-            f'<p class="fx-sub">{escape(pg["blurb"])}</p>'
-            + (f'<div class="fx-gapmini" role="img" aria-label="Problems and answers per story, last four weeks">'
-               f'{mini}<div class="fx-gmkey"><span><i class="p"></i>Problems reported</span>'
-               f'<span><i class="a"></i>Answers reported</span><span>Last four weeks</span></div></div>'
-               if gap else "")
-            + '<span class="fx-go">Open →</span></a>')
-    feats.sort(key=lambda h: 0 if " gap" in h[:40] else 1)
+            f'<a class="fx-feature" href="{site.prefix}{pg["url"]}">'
+            f'<div class="fx-feature-copy"><span class="fx-eyebrow">{escape(pg["kicker"].split(" · ")[0])}</span>'
+            f'<h3>{escape(pg["title"])}</h3><p>{escape(pg["blurb"])}</p>'
+            f'<span class="fx-go">Read the analysis →</span></div></a>')
 
     def tile(href, eye, title, say, n=None, unit=""):
         num = f'<div class="fx-num">{n}<small>{unit}</small></div>' if n is not None else ""
@@ -224,17 +252,17 @@ def _deeper(site, L, pol, briefs_url: str) -> str:
     if pol and pol_mod.POLICY_URL:
         live = pol.in_state("open")
         nxt = live[0] if live else None
-        say = (f'Next deadline: {escape(nxt["body"])}, {pol.fmt(nxt["closes"])}.' if nxt
-               else "Nothing with a deadline is open today.")
+        say = (f'Next recorded deadline: {escape(nxt["body"])}, {pol.fmt(nxt["closes"])}.' if nxt
+               else "No open deadlines at the last board update.")
         tiles.append(tile(site.prefix + pol_mod.POLICY_URL, "Have your say", "Open for comment",
-                          say, len(live), "open now"))
+                          say, len(live), "open at update"))
         tiles.append(tile(site.prefix + pol_mod.TRACKER_URL, "Policy", "Policy tracker",
                           "Bills, orders, nominations and court cases, by stage.",
                           len(pol.measures), "tracked"))
     threads = len(site.d.get("watchlist", []))
     tiles.append(tile(site.prefix + lay_mod.TOPICS_URL, "Watchlist", "Threads still moving",
                       "Stories that are not finished, and where each one stands.", threads, "threads"))
-    return f"""<section><div class="fx-sech"><h2>Go deeper</h2></div>
+    return f"""<section class="fx-section"><div class="fx-sech"><h2>Research &amp; analysis</h2></div>
     <div class="fx-feat">{"".join(feats)}</div>
     <div class="fx-tiles">{"".join(tiles)}</div></section>"""
 
@@ -265,10 +293,11 @@ def _dates(site, pol) -> str:
     if not rows:
         return ""
     lis = "".join(
-        f'<a class="fx-date" href="{href}"><b>{pol.fmt(d)}</b><span><small>{escape(kind)} · {escape(body)}</small>'
-        f'{escape(title)}</span></a>' for d, kind, title, body, href in rows[:4])
+        f'<a class="fx-date" href="{href}" data-fx-date="{escape(d, quote=True)}"><b><time datetime="{escape(d, quote=True)}">{pol.fmt(d)}</time></b><span><small>{escape(kind)} · {escape(body)}</small>'
+        f'{escape(title)}<small class="fx-date-passed" hidden>Recorded date passed · confirm status</small></span></a>' for d, kind, title, body, href in rows[:4])
     return (f'<section class="fx-card"><div class="fx-sech"><h2>Dates and deadlines</h2>'
-            f'<a href="{site.prefix}{pol_mod.POLICY_URL}">Everything open →</a></div>'
+            f'<a href="{site.prefix}{pol_mod.POLICY_URL}">Policy &amp; deadlines →</a></div>'
+            f'<p class="fx-sub fx-asof">Status at the last board update · {pol.fmt(pol.as_of)}. Check the linked notice for the current deadline.</p>'
             f'<div class="fx-dates">{lis}</div></section>')
 
 
@@ -286,16 +315,17 @@ def _stories(site, L) -> str:
             f'<div class="fx-meta"><span class="fx-level l{lv}"><span class="fx-dots">{dots}</span>{escape(label)}</span>'
             f'<span>{len(t["items"])} items</span></div><h3>{escape(t["name"])}</h3>'
             f'<p class="fx-sub">{escape(t["definition"])}</p>{status}'
-            f'<p class="fx-count">Last four weeks: {p} problems, {a} answers</p></a>')
+            f'<p class="fx-count">Four weeks: {p} problem reports · {a} response reports</p></a>')
     return (f'<section><div class="fx-sech"><h2>The stories we follow</h2>'
             f'<a href="{site.prefix}{lay_mod.TOPICS_URL}">The Watchlist →</a></div>'
+            f'<p class="fx-sub fx-asof">Topic ratings use the editor’s assessment when available; the report counts are not a measure of resolved cases.</p>'
             f'<div class="fx-grid3">{"".join(cards)}</div></section>')
 
 
 def _weeks(site, L, archive_url: str) -> str:
     cards = "".join(lay_mod.week_card(site, L, x) for x in L.weeks[:lay_mod.FRONT_WEEK_CARDS])
-    return (f'<section class="block"><p class="blockhead rw">Recent weeks '
-            f'<a href="{site.prefix}{archive_url}">All {len(L.weeks)} weeks in the Archive &#8594;</a></p>'
+    return (f'<section class="block"><h2 class="blockhead rw">Recent weeks '
+            f'<a href="{site.prefix}{archive_url}">All {len(L.weeks)} weeks in the Archive &#8594;</a></h2>'
             f'<div class="wgrid front">{cards}</div></section>')
 
 
@@ -303,20 +333,19 @@ def home_body(site, L, wk, pol, lanes, conf, fmt, *, name, description, substack
               sub_label, briefs_url, archive_url) -> str:
     if not L.this_week:
         return f'{site.nav("index.html", lanes=False)}<p class="lede">Nothing on the board yet.</p>{site.footer()}'
-    return f"""{site.nav("index.html", lanes=False)}
+    return f"""<a class="fx-skip" href="#main-content">Skip to content</a>{site.nav("index.html", lanes=False)}
 
-  <div class="fx">
-  {_hero(site, name, description, substack, sub_label)}
+  <main class="fx fx-home" id="main-content">
+  {_hero(site, L, fmt, name, description, substack, sub_label)}
   {_week(site, L, wk, lanes, conf, fmt)}
   {_deeper(site, L, pol, briefs_url)}
-  {_people(site, lanes, conf, fmt)}
+  {_audiences(site)}
   {_dates(site, pol)}
   {_stories(site, L)}
-  </div>
-
+  {_people(site, lanes, conf, fmt)}
   {_weeks(site, L, archive_url)}
-
   {site.subscribe_block(compact=True)}
+  </main>
 
   {site.footer()}"""
 

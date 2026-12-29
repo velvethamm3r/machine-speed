@@ -345,7 +345,7 @@ def open_body(site, p) -> str:
             acts = f'<p class="pol-acts">{acts}</p>'
         return f'<p>{escape(r["summary"])}</p><p class="pol-how">{" ".join(bits)}</p>{acts}'
 
-    secs = [f'<section class="pol-sec"><div class="pol-sechead"><h2>Open now '
+    secs = [f'<section class="pol-sec"><div class="pol-sechead"><h2>Open at board update '
             f'<span>{len(live)}</span></h2></div>'
             + ("".join(_request_row(site, p, r, _due(p, r), how(r)) for r in live)
                or '<p class="pol-empty">Nothing with a deadline is open right now.</p>')
@@ -421,7 +421,8 @@ def open_body(site, p) -> str:
     <h1>Open for comment</h1>
     <p>Governments and standards bodies ask the public what they think before they set
     rules. These are the live requests on AI and cybersecurity, soonest deadline first,
-    followed by the hearings and votes worth watching. Whose move: yours.</p>
+    followed by the hearings and votes worth watching. Check the official notice before acting.</p>
+    <div class="stamp">Board updated {p.long_date(p.as_of)}</div>
   </header>
   {_tabs(site, POLICY_URL)}
   {_filters(codes)}
@@ -469,6 +470,7 @@ def tracker_body(site, p) -> str:
     <h1>Policy tracker</h1>
     <p>Where each bill, order, rule, nomination and court case on AI and cybersecurity
     stands. Three stages: proposed, moving, and decided or in force.</p>
+    <div class="stamp">Board updated {p.long_date(p.as_of)}</div>
   </header>
   {_tabs(site, TRACKER_URL)}
   {_filters(set(groups))}

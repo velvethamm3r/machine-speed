@@ -256,8 +256,8 @@ GAP_MAP_DESC = ("Is defense keeping pace with AI attacks and capability jumps? "
 # kicker. Set SO_WHAT_URL to "" and the index page and its nav link go; the
 # pages themselves still build at their own URLs.
 SO_WHAT_URL = "so-what/"
-SO_WHAT_NAV = "So What"
-SO_WHAT_TITLE = "So What"
+SO_WHAT_NAV = "Analysis"
+SO_WHAT_TITLE = "Analysis"
 SO_WHAT_DESC = ("What the Machine Speed record adds up to: where the money and the "
                 "rules go, what has precedent, and which failures are still getting worse.")
 
@@ -305,8 +305,7 @@ LANDING = "home"
 # The redesigned front page and the Start here reader pages (front.py). False
 # restores the previous front page and removes the menu and the reader pages.
 FRONT_PAGE = True
-FRONT_FONT_URL = ("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;"
-                  "12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600;700&display=swap")
+FRONT_FONT_URL = ""  # shared Newsreader face plus system sans; no extra font request
 
 # Explore was retired on 2026-09-30: the Watchlist (the six topics) and the
 # header search box replaced it, and /explore.html now redirects. Set this back
@@ -370,7 +369,7 @@ CNAME = SITE_URL.split("//", 1)[1]
 # same_site() below.
 SUBSTACK_URL = "https://newsletter.techpointe.ai"
 SUBSTACK_CTA = "The analysis, on Substack"
-SUBSTACK_NAV = "Newsletter"             # sits in the destinations group, between Briefs and Archive.
+SUBSTACK_NAV = "Subscribe"             # sits in the destinations group, between Briefs and Archive.
 # One line under the subscribe heading. Keep it true to what actually goes out:
 # the board updates daily, the Substack is an occasional longer analysis.
 SUBSTACK_BLURB = ("About once a month, a longer piece in the editor's own words on what the board "
@@ -947,6 +946,8 @@ class Site:
         """
         if LANDING == "home":
             links = [("index.html", "The Board")]
+            if any(p["url"] == GAP_MAP_URL for p in self.so_what):
+                links.append((GAP_MAP_URL, GAP_MAP_NAV))
             if self.lay:
                 links.append((lay_mod.TOPICS_URL, "Watchlist"))
         elif LANDING == "explore" and EXPLORE_PAGE:
@@ -963,10 +964,12 @@ class Site:
         # other things to read, after Briefs and before the newsletter. Its
         # pages (the Gap Map, the Water page) light the same tab up.
         if SO_WHAT_URL and self.so_what:
+            if any(p["url"] == GAP_MAP_URL for p in self.so_what) and not any(h == GAP_MAP_URL for h, _ in links):
+                links.append((GAP_MAP_URL, GAP_MAP_NAV))
             links.append((SO_WHAT_URL, SO_WHAT_NAV))
-            if active in {p["url"] for p in self.so_what}:
+            if active in {p["url"] for p in self.so_what if p["url"] != GAP_MAP_URL}:
                 active = SO_WHAT_URL
-        elif GAP_MAP_URL:
+        elif GAP_MAP_URL and any(p["url"] == GAP_MAP_URL for p in self.so_what) and not any(h == GAP_MAP_URL for h, _ in links):
             links.append((GAP_MAP_URL, GAP_MAP_NAV))
         if self.ins and SHOW_FINDINGS:
             links.append((ins_mod.FINDINGS_URL, "Findings"))
@@ -975,11 +978,11 @@ class Site:
         # The newsletter sits with the things people read, ahead of the reference
         # pages — an absolute URL here is the marker that it renders differently.
         if self.wk and LANDING == "home":
-            links.append((ARCHIVE_URL, wk_mod.WEEKLY_NAV))
+            links.append((ARCHIVE_URL, "Archive"))
         # Policy sits with the things to act on: requests for comment with a
         # deadline, and where each bill, order and rule stands.
         if self.pol and pol_mod.POLICY_URL:
-            links.append((pol_mod.POLICY_URL, pol_mod.POLICY_NAV))
+            links.append((pol_mod.POLICY_URL, "Policy & deadlines"))
         if SUBSTACK_URL:
             links.append((SUBSTACK_URL, SUBSTACK_NAV))
         # With the week cards on the front page, Archive moves to the footer.
@@ -1003,7 +1006,7 @@ class Site:
             # page's identity everywhere else in the build — but it is not what
             # gets written into the link.
             url = self.home if href == "index.html" else self.prefix + href
-            out.append(f'<a class="{cls}" href="{url}"{aria}>{label}</a>')
+            out.append(f'<a class="{cls}" href="{url}"{aria}>{escape(label)}</a>')
         out.append('<span class="spacer"></span>')
         if self.lay:
             out.append(lay_mod.nav_search(self.prefix))
@@ -1013,7 +1016,7 @@ class Site:
         out.append('</nav>')
         if lanes:
             out.append(self.lanebar(active))
-        return "\n    ".join(out)
+        return "\n    ".join(out) + "\n<!-- ms-content-start -->"
 
     def lanebar(self, active: str) -> str:
         """The lane taxonomy as its own row, under the site nav."""
@@ -1054,7 +1057,7 @@ class Site:
                 f'<li>{escape(i["headline"])} — <span class="outlet">{escape(i["outlet"])}, '
                 f'{fmt_date(i["date"])}.</span> '
                 f'<a href="{escape(i["url"], quote=True)}" target="_blank" rel="noopener">{escape(host)} ↗</a></li>')
-        return (f'<section class="block"><h2 class="blockhead">{escape(heading)}</h2>'
+        return (f'<section class="block" id="sources"><h2 class="blockhead">{escape(heading)}</h2>'
                 '<ol class="sources">' + "\n".join(rows) + "</ol></section>")
 
     def watchlist_block(self) -> str:
@@ -1137,7 +1140,7 @@ class Site:
             if SUBSTACK_URL:
                 links.append(f'<a href="{escape(SUBSTACK_URL, quote=True)}">Newsletter</a>')
             family = f'<p class="footlinks">{PARENT_MARK}' + " · ".join(links) + "</p>"
-        return (f'<footer><div class="legend">{legend}</div>{refs}{note}{family}'
+        return (f'<!-- ms-content-end --><footer><div class="legend">{legend}</div>{refs}{note}{family}'
                 f'<p style="margin-top:8px">{SITE_NAME}{mark}{tag} · © {year}</p></footer>')
 
     # -- charts (pure HTML/CSS, computed at build time) ---------------------
@@ -1182,10 +1185,62 @@ class Site:
                 f'<div class="dlegend" aria-hidden="true">{"".join(legend)}</div>'
                 f'</div></div>')
 
+    def related_intelligence(self, path: str) -> str:
+        """Useful next steps, selected by the reader's current page."""
+        family = path.split("/")[0]
+        options = []
+        gap = (GAP_MAP_URL, "Compare response pace", "Case-based Gap Map")
+        watch = (lay_mod.TOPICS_URL, "Follow evolving stories", "Topic Watchlist")
+        archive = (ARCHIVE_URL, "Trace the record", "Weekly archive")
+        brief = (BRIEFS_URL, "See the full sequence", "Incident briefs")
+        method = (ins_mod.METHOD_URL, "Check how we count", "Methodology")
+        if family in ("watchlist", "topic"):
+            options = [gap, brief, method]
+        elif family in ("briefs", "brief", "archive", "week", "weekly", "edition"):
+            options = [watch, gap, archive if family != "archive" else brief]
+        elif family in ("open-for-comment", "policy-tracker"):
+            options = [watch, gap, method]
+        elif family in ("so-what", "gap-map", "water"):
+            options = [watch, brief, method]
+        elif family in {v["page"].rstrip("/") for v in LANES.values()}:
+            options = [watch, gap, brief]
+        elif family in ("data", "entities", "entity", "methodology", "about", "corrections"):
+            options = [watch, gap, archive]
+        else:
+            return ""
+        cards = []
+        for url, title, label in options:
+            if not url or url.rstrip("/") == family:
+                continue
+            if url == GAP_MAP_URL and not any(p["url"] == url for p in self.so_what):
+                continue
+            if url == lay_mod.TOPICS_URL and not self.lay:
+                continue
+            if url == BRIEFS_URL and not self.briefs:
+                continue
+            if url == ins_mod.METHOD_URL and not self.ins:
+                continue
+            cards.append(f'<a href="{self.prefix}{url}"><span>{escape(label)}</span>'
+                         f'<b>{escape(title)} <i aria-hidden="true">→</i></b></a>')
+        return ('<aside class="ms-next" aria-label="Continue exploring">'
+                '<h2>Continue exploring</h2><div class="ms-next-grid">'
+                + "".join(cards) + '</div></aside>') if cards else ""
+
     # -- page shell ---------------------------------------------------------
     def page(self, *, path: str, title: str, description: str, body: str,
              extra_head: str = "", asset_prefix: str = "", wrap: bool = True,
              body_class: str = "") -> str:
+        # Apply the shared editorial shell to interior pages only; the approved
+        # front page and custom full-width studies keep their own landmarks.
+        start, end = "<!-- ms-content-start -->", "<!-- ms-content-end -->"
+        if (wrap and path != "index.html" and "<main" not in body
+                and start in body and end in body):
+            body_class = (body_class + " ms-interior-page").strip()
+            body = '<a class="ms-skip" href="#main-content">Skip to content</a>' + body
+            body = body.replace(start, '<main class="ms-interior" id="main-content">', 1)
+            body = body.replace(end, self.related_intelligence(path) + '</main>', 1)
+        else:
+            body = body.replace(start, "").replace(end, "")
         # wrap=False drops the .wrap container for a page that lays itself out
         # edge to edge (the Gap Map). Such a page is responsible for its own
         # max-width, and puts the shared nav and footer in their own .wrap so
@@ -1453,6 +1508,7 @@ document.documentElement.setAttribute("data-theme",t);}}catch(e){{}}}})();
     def lane_body(self, key: str) -> str:
         v = LANES[key]
         items = self.lane_items(key)
+        watch_link = f'<a href="{self.prefix}{lay_mod.TOPICS_URL}">Follow the Watchlist →</a>' if self.lay else ""
         return f"""{self.nav(v["page"])}
 
   <header class="pagehead">
@@ -1460,6 +1516,7 @@ document.documentElement.setAttribute("data-theme",t);}}catch(e){{}}}})();
     <div class="sub">{escape(v["desc"])} {escape(self.coverage)} · {len(items)} items.</div>
     <div class="stamp"><span class="dot"></span>Last updated:
       <time datetime="{self.as_of}">{escape(self.d.get("updatedDisplay", ""))}</time></div>
+    <div class="ms-jumps">{watch_link}<a href="#sources">Sources ↓</a></div>
   </header>
 
   <div class="lanes lanes-single">
@@ -1741,7 +1798,7 @@ document.documentElement.setAttribute("data-theme",t);}}catch(e){{}}}})();
       <span><b>Span:</b> {escape(fmt_span(dos.get("opened", ""), dos.get("updated", "")))}</span>
       {stat}
     </div>
-    <div class="stamp"><a href="{self.prefix}{BRIEFS_URL}">← All briefs</a></div>
+    <div class="stamp ms-jumps"><a href="{self.prefix}{BRIEFS_URL}">← All briefs</a><a href="#sources">Sources cited in this brief ↓</a></div>
   </header>
 
   {main}
@@ -2401,7 +2458,7 @@ def build(out_dir: Path, drafts: bool = False):
                        "entities": ins_mod.ENTITIES_URL}
         write("index.html", site.page(
             path="index.html", title=f"{SITE_NAME} — AI-Cyber Intelligence",
-            description=SITE_DESCRIPTION, body_class="studio",
+            description=SITE_DESCRIPTION, body_class="studio intelligence-home",
             body=front_mod.home_body(site, lay, site.wk, site.pol, LANES, CONF, fmt_date,
                                      name=SITE_NAME, description=SITE_DESCRIPTION,
                                      substack=SUBSTACK_URL, sub_label="Subscribe on Substack",
@@ -2446,7 +2503,7 @@ def build(out_dir: Path, drafts: bool = False):
             continue
         write(f'topic/{t["id"]}/index.html', site.page(
             path=f'topic/{t["id"]}/index.html', title=f'{t["name"]} — {SITE_NAME}',
-            description=t["definition"], body=lay_mod.topic_body(site, lay, t),
+            description=t["definition"], body=lay_mod.topic_body(site, lay, t, CONF),
             asset_prefix="../../"))
     site.prefix = ""
 

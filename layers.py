@@ -419,12 +419,12 @@ def so_what_body(site) -> str:
     """/so-what/: the pages that step back from the record."""
     return f"""{site.nav("so-what/", lanes=False)}
   <header class="pagehead">
-    <h1>So What</h1>
+    <h1>Analysis</h1>
     <p class="sub wide">The board, the weeks, the Watchlist and the Briefs are the record: an item, a week,
       a story, an incident. These pages step back from it and ask what it adds up to, where the money and
       the rules actually go, and what has precedent.</p>
   </header>
-  <div class="swgrid tall">{so_what_cards(site)}</div>
+  <div class="swgrid tall ms-analysis-grid">{so_what_cards(site)}</div>
   {site.footer()}"""
 
 
@@ -605,13 +605,30 @@ def scale_strip(L) -> str:
         cells.append(f'<div class="sc-cell"><svg class="emblem lv{n}" viewBox="0 0 64 64" aria-hidden="true">'
                      f'<circle class="bd" cx="32" cy="32" r="24"/>{face(n, 32, 31, 1.3)}</svg>'
                      f'<span class="sc-n">{n}</span><span class="sc-name">{name}</span><span class="sc-what">{what}</span></div>')
-    return (f'<div class="scale" role="img" aria-label="The scale: {"; ".join(f"{n} {a}" for n, (a, _) in enumerate(SCALE))}">'
+    return ('<div class="scale" role="group" aria-label="Five assessment levels">'
             + "".join(cells) + "</div>")
 
 
-def story_entry(site, L, t) -> str:
-    """One of the six stories on the Watchlist page: its emblem, its name, one
-    line on what it is, and the latest thing that moved."""
+def assessment_label(rd):
+    who = "Editorial assessment" if rd["editor"] else "Report-count assessment"
+    if rd["editor"] and rd["asOf"]:
+        who += " · " + _short(_d(rd["asOf"]))
+    return who
+
+
+def pace_pair(rd, maximum):
+    """Compare report volume with a common scale; not matched/closed cases."""
+    maximum = max(1, maximum)
+    return ('<div class="ms-pace"><span class="ms-pace-label">'
+            f'Reports · last {PACE_WEEKS} weeks</span>'
+            + "".join(f'<div class="ms-pace-row {kind}"><span>{label}</span>'
+                      f'<span class="ms-track" aria-hidden="true"><i style="width:{n/maximum*100:.2f}%"></i></span>'
+                      f'<b>{n}</b></div>'
+                      for kind, label, n in (("problem", "Problems", rd["p"]), ("answer", "Answers", rd["a"])))
+            + '</div>')
+
+
+def story_entry(site, L, t, maximum) -> str:
     latest = t["watch"][0] if t["watch"] else None
     moved = (f'last moved <time datetime="{latest["changed"]}">{_short(_d(latest["changed"]))}</time>'
              if latest and latest.get("changed") else "")
@@ -619,44 +636,45 @@ def story_entry(site, L, t) -> str:
               if latest else "")
     rd = reading(L, t)
     level = rd["level"]
-    who = (f'editor, {_short(_d(rd["asOf"]))}' if rd["editor"] and rd["asOf"] else "editor" if rd["editor"]
-           else "board count")
-    count = (f'Board, last {PACE_WEEKS} weeks: {rd["p"]} problem{"" if rd["p"] == 1 else "s"}, '
-             f'{rd["a"]} answer{"" if rd["a"] == 1 else "s"}.')
-    why = f'<span class="why">{escape(rd["why"])} <em>{count}</em></span>' if rd["why"] else f'<span class="why"><em>{count}</em></span>'
-    return (f'<a class="story lv{level}" href="{site.prefix}topic/{t["id"]}/">'
-            f'{emblem(L, t, level)}'
-            f'<span class="kick"><span class="rd">{level} · {SCALE[level][0]}</span><span>{who}</span></span>'
+    why = f'<span class="why">{escape(rd["why"])}</span>' if rd["why"] else ""
+    return (f'<a class="story ms-story lv{level}" href="{site.prefix}topic/{t["id"]}/">'
+            f'<div class="ms-story-top">{emblem(L, t, level)}<div>'
+            f'<span class="ms-assessment">{escape(assessment_label(rd))}</span>'
+            f'<span class="ms-reading rd"><i></i>{level} · {escape(SCALE[level][0])}</span></div></div>'
             f'<span class="sn">{escape(t["name"])}</span>'
-            f'{why}'
-            f'<span class="sd">{escape(t["definition"])}</span>{status}'
-            f'<span class="smeta">{len(t["items"])} items{" · " + moved if moved else ""}</span></a>')
+            f'<span class="sd">{escape(t["definition"])}</span>{why}'
+            f'{pace_pair(rd, maximum)}{status}'
+            f'<span class="smeta">{len(t["items"])} items{" · " + moved if moved else ""}</span>'
+            '<span class="ms-story-action">Follow the story <span aria-hidden="true">→</span></span></a>')
 
 
 def topics_body(site, L) -> str:
     live = [t for t in L.topics if t["items"]]
     live.sort(key=lambda t: (reading(L, t)["level"], t["watch"][0].get("changed", "") if t["watch"] else ""), reverse=True)
-    entries = "".join(story_entry(site, L, t) for t in live)
+    maximum = max((max(pace_count(L, t)) for t in live), default=1)
+    entries = "".join(story_entry(site, L, t, maximum) for t in live)
     other = also_watching(site, L, L.other_watch)
+    gap_link = f'<a href="{site.prefix}gap-map/">Compare case-based response pace →</a>' if any(p["url"] == "gap-map/" for p in site.so_what) else ""
     return f"""{site.nav(TOPICS_URL)}
 
-  <header class="pagehead">
+  <header class="pagehead ms-watch-head">
     <h1>Watchlist</h1>
-    <div class="sub wide">The {_words(len(live))} stories the board is following, worst first. Each face is a reading of
-      whether the answers are keeping up with the problems: the editor's call where there is one, dated, and the
-      board's own four-week count otherwise. The count is printed under every face. Open a story for everything on it.</div>
+    <div class="sub wide">The {_words(len(live))} stories shaping AI and cybersecurity, ordered by how far the response appears to be falling behind. Assessments are editorial where available; otherwise they use the board's four-week report counts.</div>
+    <div class="stamp">Board updated <time datetime="{L.run.isoformat()}">{_short(L.run)}</time></div>
   </header>
 
-  {scale_strip(L)}
+  <div class="ms-watch-context"><p>Report counts show activity, not matched cases or verified resolutions. Bars use the same scale across all stories.</p>
+    {gap_link}</div>
+  <details class="ms-scale"><summary>How to read the five-level assessment</summary>{scale_strip(L)}</details>
 
-  <div class="stories">{entries}</div>
+  <div class="stories ms-stories">{entries}</div>
 
-  {f'<section class="block alsow"><p class="blockhead">Also watching</p><p class="lede">Running threads outside the {_words(len(live))} stories. Open one for its items and their original sources.</p>{other}</section>' if other else ""}
+  {f'<section class="block alsow"><h2 class="blockhead">Also watching</h2><p class="lede">Running threads outside the {_words(len(live))} stories. Open one for its items and their original sources.</p>{other}</section>' if other else ""}
 
   {site.footer()}"""
 
 
-def topic_body(site, L, t) -> str:
+def topic_body(site, L, t, conf_labels) -> str:
     lanes = L.lanes
     by_week = {}
     for it in t["items"]:
@@ -666,11 +684,15 @@ def topic_body(site, L, t) -> str:
         its = by_week[mon]
         rows = "".join(
             f'<li class="crow{" key" if it.get("key") else ""}"><time datetime="{it["date"]}">{_short(_d(it["date"]))}</time>'
-            f'{_pill(lanes, it["lane"])}<a href="{_item_link(site, it)}">{escape(it["headline"])}</a></li>'
+            f'{_pill(lanes, it["lane"])}<div class="ms-record"><a href="{_item_link(site, it)}">{escape(it["headline"])}</a>'
+            f'<span class="ms-record-meta">{escape(conf_labels.get(it["confidence"], it["confidence"]))} · '
+            f'<a href="{escape(it["url"], quote=True)}" target="_blank" rel="noopener">{escape(it["outlet"])} ↗</a></span></div></li>'
             for it in its)
         blocks.append(f'<h4 class="weekhead">Week of {_short(mon)}<span>{len(its)}</span></h4>'
                       f'<ul class="crows">{rows}</ul>')
-    r = t["lag"]
+    rd = reading(L, t)
+    level = rd["level"]
+    gap_link = f' <a href="{site.prefix}gap-map/">Explore the Gap Map</a>.' if any(p["url"] == "gap-map/" for p in site.so_what) else ""
     # Response-lag tiles are held back with the Findings page; the numbers are
     # still computed (insights.py) and return with SHOW_FINDINGS.
     tiles = [(str(len(t["items"])), "Items"),
@@ -686,11 +708,20 @@ def topic_body(site, L, t) -> str:
     <p class="note" style="margin-top:8px"><a href="{site.prefix}{TOPICS_URL}">Back to the Watchlist</a></p>
   </header>
 
+  <section class="ms-topic-reading lv{level}" aria-label="Current assessment">
+    <div><span class="ms-assessment">{escape(assessment_label(rd))}</span>
+      <h2 class="ms-reading"><i></i>{level} · {escape(SCALE[level][0])}</h2>
+      {f'<p>{escape(rd["why"])}</p>' if rd["why"] else ""}
+      <p class="ms-assessment-note">Counts reflect reports, not one-to-one case resolutions.{gap_link}</p>
+    </div>
+    {pace_pair(rd, max(rd["p"], rd["a"], 1))}
+  </section>
   <div class="stats">{tiles_html}</div>
+  <div class="ms-jumps"><a href="#topic-evidence">Jump to the evidence ↓</a></div>
 
   {f'<section class="block"><h2 class="blockhead">Threads in this topic</h2>{also_watching(site, L, t["watch"])}</section>' if t["watch"] else ""}
 
-  <section class="block"><h2 class="blockhead">Items, newest week first</h2>
+  <section class="block" id="topic-evidence"><h2 class="blockhead">The evidence, week by week</h2>
     <div class="lanes lanes-single"><section class="lane tlist">{"".join(blocks) or '<p class="lede">No items yet.</p>'}</section></div>
   </section>
 

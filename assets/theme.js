@@ -46,3 +46,18 @@
     });
   });
 })();
+
+/* A static snapshot may be read long after publishing. Flag elapsed calendar
+   dates, but do not infer that a consultation actually closed (extensions
+   and time zones are possible). The recorded date and source stay visible. */
+(function () {
+  var now = new Date();
+  var today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, "0"),
+    String(now.getDate()).padStart(2, "0")].join("-");
+  document.querySelectorAll("[data-fx-date]").forEach(function (row) {
+    if (row.getAttribute("data-fx-date") < today) {
+      var note = row.querySelector(".fx-date-passed");
+      if (note) note.hidden = false;
+    }
+  });
+})();

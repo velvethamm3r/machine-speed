@@ -10,13 +10,13 @@
 <div class="water">
 <style>
 .water{
-  --paper:#f5f7f6; --surface:#ffffff; --ink:#15202b; --ink-2:#47535f; --ink-3:#6f7a86; --rule:#dde3e4; --land:#e6eceb;
+  --paper:#f7f8fa; --surface:#ffffff; --ink:#132035; --ink-2:#43566a; --ink-3:#5a6c80; --rule:#d8e0e9; --land:#e6eceb;
   --atk:#c4314b; --atk-soft:#f6dde1; --heal:#21778a; --heal-soft:#d8ecef; --pol:#b07316; --pol-soft:#f5e8d2;
   --l0:#e6eceb; --l1:#c6dfe3; --l2:#8fc2cc; --l3:#4f97a6; --l4:#1d5f6e;
-  --display:"Schibsted Grotesk",ui-sans-serif,system-ui,sans-serif; --serif:"Newsreader",Georgia,serif;
+  --display:var(--ui,system-ui,sans-serif); --serif:"Newsreader",Georgia,serif;
 }
 :root[data-theme="dark"] .water{
-  --paper:#0f1519; --surface:#161e24; --ink:#e7edf0; --ink-2:#a9b5bd; --ink-3:#8793a0; --rule:#27323a; --land:#1f2a31;
+  --paper:#101824; --surface:#192638; --ink:#eef3fa; --ink-2:#c2cedd; --ink-3:#a1b2c6; --rule:#36485e; --land:#1f2a31;
   --atk:#f0697e; --atk-soft:#3a1c23; --heal:#5bb7ca; --heal-soft:#173039; --pol:#e0a84d; --pol-soft:#33281a;
   --l0:#1f2a31; --l1:#1d3a42; --l2:#28606d; --l3:#3d8b9b; --l4:#7cc6d4; color-scheme:dark}
 .water *{box-sizing:border-box}
@@ -267,9 +267,16 @@
 .water .lagaxis div{margin-right:120px}
 
 }
+/* Shared editorial hierarchy; map-specific colours remain intact. */
+.water h1{font-family:var(--serif);font-size:clamp(36px,5.1vw,60px);font-weight:500;line-height:1.06;letter-spacing:-.035em;margin:16px 0}
+.water h2{font-family:var(--serif);font-weight:500;letter-spacing:-.02em}
+.water .panel,.water .grid2{border-radius:5px}
+.water .kpi .v{font-family:var(--mono,monospace);font-weight:600;letter-spacing:-.055em}
+.water .ms-water-path{font:600 13px/1.5 var(--display);margin:0 0 18px}
 </style>
 <main>
   <div class="col">
+    <p class="ms-water-path"><a href="../so-what/">← Analysis</a></p>
     <h1>America's water fails most where people can least afford it.</h1>
     <p class="lede">The country has let its water systems run down, and when one gives out it is usually in a poor town. Every failure on this record that left residents without safe water happened in a community earning under three-quarters of the national median.
       The repair money and the rules have gone elsewhere. And the one threat that is still getting worse, cyberattacks on the plants themselves, has no federal rule at all. This page counts what that neglect has cost, and makes the case for paying to end it.</p>
