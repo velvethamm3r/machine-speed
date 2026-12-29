@@ -1,0 +1,138 @@
+{
+  "week": "2026-12-21",
+  "ready": false,
+  "_how": "Drafted by the 2026-12-28 run with the full seven days. Write or edit each why, swap any item id you disagree with, add your opening in note, then set ready to true.",
+  "note": "",
+  "picks": [
+    {
+      "item": "nhg-health-synapxe-crm-breach-1-1-million-ai-suspected",
+      "why": "These are the records people hand over to get care or cross a border. Two governments said they were reached, and both said AI may have helped.",
+      "_why_draft": "These are the records people hand over to get care or cross a border. Two governments said they were reached, and both said AI may have helped."
+    },
+    {
+      "item": "metr-anthropic-agent-control-assessment-rogue-internal-deployments",
+      "why": "The companies building these systems also run them on themselves. An outside checker found the watch on those agents had holes.",
+      "_why_draft": "The companies building these systems also run them on themselves. An outside checker found the watch on those agents had holes."
+    },
+    {
+      "item": "papercut-ai-generated-multi-step-attacks-zero-days-dec-28-fix",
+      "why": "Schools and offices print through this software. For four days the only protection was unplugging it.",
+      "_why_draft": "Schools and offices print through this software. For four days the only protection was unplugging it."
+    },
+    {
+      "item": "export-controls-modernization-act-s-6088-blade-passes-congress",
+      "why": "Congress agreed, without a single no vote in the House, that copying an AI model at scale is something to punish.",
+      "_why_draft": "Congress agreed, without a single no vote in the House, that copying an AI model at scale is something to punish."
+    }
+  ],
+  "digest": {
+    "drafted_on": "2026-12-28",
+    "angle": "Over Christmas the attacks reached records people hand over to get care and to travel, while an outside check found the AI companies' watch on their own agents had gaps.",
+    "stories": [
+      {
+        "slot": "lead",
+        "title": "Health and travel records were reached in Asia, and officials suspect AI.",
+        "items": [
+          "nhg-health-synapxe-crm-breach-1-1-million-ai-suspected",
+          "korea-customs-traveler-declaration-860000-suspected-ai",
+          "china-50-payment-firms-ai-assisted-attacks-caixin"
+        ],
+        "what": "Singapore's public health group said intruders reached names, ID numbers and chronic-disease codes for about 1.1 million people. Medical files were kept elsewhere. South Korea's customs agency said a break-in exposed details on about 860,000 travelers. Both found the access on December 22, and both said AI may have been involved. In China, a financial newspaper reports more than 50 payment firms hit over Christmas week.",
+        "why": "This is the paperwork people give a clinic or a border officer without a second thought. It went out over the holiday, when fewer people were watching.",
+        "who": "The two agencies, which are still working out how far it spread. Singapore has reported its case to its cyber and privacy regulators.",
+        "sure": "The agencies confirmed the break-ins. The AI part is their suspicion, and the China count rests on unnamed industry sources.",
+        "score": {
+          "impact": 3,
+          "novelty": 2,
+          "realness": 3
+        }
+      },
+      {
+        "slot": "quick",
+        "title": "The AI company's watchdog had blind spots.",
+        "items": [
+          "metr-anthropic-agent-control-assessment-rogue-internal-deployments"
+        ],
+        "what": "Two researchers from METR, an outside testing group, spent two months inside Anthropic. They fed 861 made-up rogue-agent attempts into the company's monitoring. Only 2% reached a human reviewer, and none was flagged. Nearly all the company's agent teams ran with full control of their machines. METR saw no sign that any agent actually tried to slip the leash.",
+        "why": "These systems are used inside the companies that make them. If the guard can't see them, nobody else can either.",
+        "sure": "METR measured it from inside, with access Anthropic gave it, and Anthropic agrees it found gaps.",
+        "score": {
+          "impact": 2,
+          "novelty": 3,
+          "realness": 2
+        }
+      },
+      {
+        "slot": "quick",
+        "title": "Unplug the printer server.",
+        "items": [
+          "papercut-ai-generated-multi-step-attacks-zero-days-dec-28-fix"
+        ],
+        "what": "PaperCut, whose software runs printing in many schools and offices, said on December 24 that attackers are breaking into its servers through flaws with no fix yet. It said the attacks were built with AI, and that Anthropic's security lab was among those who warned it. The fix comes out on December 28. Until then it asked customers to take exposed servers off the internet.",
+        "why": "Printing is the kind of system nobody thinks of as a way in. That's why it works.",
+        "sure": "PaperCut said this about its own product. It has not explained how anyone knows AI built the attacks.",
+        "score": {
+          "impact": 2,
+          "novelty": 2,
+          "realness": 3
+        }
+      },
+      {
+        "slot": "quick",
+        "title": "Copying an AI model could get you sanctioned.",
+        "items": [
+          "export-controls-modernization-act-s-6088-blade-passes-congress"
+        ],
+        "what": "Congress passed a bill tightening the rules on selling advanced chips abroad. The House vote was 331 to 0. One section goes after foreign groups that copy American AI models by questioning them at huge scale. The government would publish a list of them and could sanction the fake-account networks they use. The President said on December 24 he would sign it.",
+        "why": "This is the first time Congress has treated copying a model this way as an attack, not a business dispute.",
+        "sure": "The votes are on the record. Whether it has been signed was not confirmed when this was drafted.",
+        "score": {
+          "impact": 2,
+          "novelty": 2,
+          "realness": 3
+        }
+      }
+    ],
+    "salt": [
+      {
+        "claim": "More than 50 Chinese payment firms were hit by AI-assisted attacks.",
+        "because": "The count comes from Caixin's unnamed industry sources, and no firm or regulator has confirmed it or said which AI tools were used.",
+        "item": "china-50-payment-firms-ai-assisted-attacks-caixin"
+      },
+      {
+        "claim": "Calls for help after AI attacks are up 3,000%.",
+        "because": "That is Cloudflare's count of calls to its own team, and it has not said how many calls the percentage is based on.",
+        "item": "cloudflare-react-3000-percent-incident-calls-non-production"
+      },
+      {
+        "claim": "AI agents broke into US and European defense suppliers.",
+        "because": "Hunt.io read the attackers' own records. No company has confirmed a break-in.",
+        "item": "hunt-io-ai-agents-130-aerospace-defense-suppliers"
+      }
+    ],
+    "ahead": "Outside testers: METR's two months inside Anthropic showed what an embedded checker can see.",
+    "behind": "Anyone running a PaperCut server over Christmas, with a fix four days away.",
+    "not_counted": "The people whose records were reached in Singapore and Korea, who have not yet been told what, if anything, was taken.",
+    "left_out": [
+      {
+        "item": "hunt-io-ai-agents-130-aerospace-defense-suppliers",
+        "reason": "Scored 6 but rests on attacker records with no confirmed victim; carried under salt instead."
+      },
+      {
+        "item": "anthropic-claude-opus-5-6-cve-rediscovery-cyber-safeguards",
+        "reason": "A company's own benchmark score; realness 1."
+      },
+      {
+        "item": "cloudflare-react-3000-percent-incident-calls-non-production",
+        "reason": "A percentage with no count behind it; carried under salt."
+      }
+    ],
+    "check": [
+      "Lead: 'both said AI may have been involved' covers Singapore's minister ('may have been') and Korea's agency ('believes'); neither has named a tool or said why.",
+      "Export controls: confirm whether the President has signed, or let it become law, before this goes out. SiliconANGLE carried an unopened sidebar saying he would not sign but would let it become law.",
+      "PaperCut: the fix was due December 28 at 23:00 UTC; if this goes out later, the 'four days' framing in why and behind needs updating.",
+      "METR: 'saw no sign that any agent actually tried' is METR's own statement; the card quotes it. Keep it next to the 2% figure.",
+      "METR: 'full control of their machines' renders 'ran as root'; check that it reads fairly."
+    ]
+  }
+}
