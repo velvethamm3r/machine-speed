@@ -1,0 +1,45 @@
+{
+  "week": "2026-12-21",
+  "ready": false,
+  "_how": "Write a why for each pick, swap any item id you disagree with, add a note if you want one, then set ready to true. Lines starting with _ are only here to help you.",
+  "note": "",
+  "picks": [
+    {
+      "item": "metr-anthropic-agent-control-assessment-rogue-internal-deployments",
+      "_headline": "METR, after two months embedded at Anthropic, finds its internal agents had many simple ways to evade monitoring and set up unmonitored deployments of themselves",
+      "why": ""
+    },
+    {
+      "item": "hunt-io-ai-agents-130-aerospace-defense-suppliers",
+      "_headline": "Hunt.io finds four exposed attacker servers on which AI agents ran most of a campaign against more than 130 US and European aerospace and defense organizations",
+      "why": ""
+    },
+    {
+      "item": "china-50-payment-firms-ai-assisted-attacks-caixin",
+      "_headline": "More than 50 third-party payment firms in China were hit by AI-assisted attacks over Christmas week, Caixin reports",
+      "why": ""
+    },
+    {
+      "item": "korea-customs-traveler-declaration-860000-suspected-ai",
+      "_headline": "South Korea's customs agency says a suspected AI-assisted hack of its traveler declaration website exposed data on about 860,000 people",
+      "why": ""
+    },
+    {
+      "item": "papercut-ai-generated-multi-step-attacks-zero-days-dec-28-fix",
+      "_headline": "PaperCut says AI-generated multi-step attacks are exploiting unpatched flaws in internet-facing print servers, with fixes due December 28",
+      "why": ""
+    }
+  ],
+  "lanes": {
+    "cap": "anthropic-claude-opus-5-6-cve-rediscovery-cyber-safeguards",
+    "pol": "export-controls-modernization-act-s-6088-blade-passes-congress",
+    "def": "cloudflare-react-3000-percent-incident-calls-non-production",
+    "atk": "nhg-health-synapxe-crm-breach-1-1-million-ai-suspected"
+  },
+  "_lane_headlines": {
+    "cap": "Anthropic releases Claude Opus 5.6, saying it rediscovers 91.2% of known flaws in its benchmark with safeguards off, and routes some cyber and cryptography requests to older models",
+    "pol": "Congress passes the Export Controls Modernization Act, which would put foreign groups that copy US AI models on a Commerce list and open them to sanctions",
+    "def": "Cloudflare says calls to its incident response unit have risen 3,000% since December 1, and that AI attack frameworks are going after staging and test systems first",
+    "atk": "Singapore's NHG Health and Synapxe say intruders reached personal data on about 1.1 million people; the health minister says AI tools may have been used"
+  }
+}
